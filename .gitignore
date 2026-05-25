@@ -1,0 +1,17 @@
+01_genomes_raw/
+legacy/
+.snakemake/
+__pycache__/
+*.pyc
+
+04_annotation/kofam/
+04_annotation/kofam_targeted/*.h3*
+04_annotation/kofam_targeted/target_panel.hmm
+
+05_pangenome/panaroo_input_gff_clean/
+05_pangenome/panaroo_output/*
+!05_pangenome/panaroo_output/summary_statistics.txt
+
+*.swp
+.DS_Store
+Thumbs.db

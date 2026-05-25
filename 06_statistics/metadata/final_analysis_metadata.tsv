@@ -1,0 +1,113 @@
+accession	organism_name	species_clean	environment_group	salinity_tier	geo_loc_name	host	assembly_level	total_sequence_length
+GCF_022816825.1	Bacillus velezensis	Bacillus velezensis	saline	tier_b_saline_associated	India: Kerala		Chromosome	3849077
+GCF_045865105.1	Bacillus velezensis	Bacillus velezensis	saline	tier_b_saline_associated	Viet Nam:Khanh Hoa, Cam Ranh sea	Carcinoscorpius rotundicauda	Contig	3845260
+GCF_001692115.1	Bacillus velezensis	Bacillus velezensis	saline	tier_b_saline_associated	China: Tianjin		Contig	3886008
+GCF_979914115.1	Bacillus velezensis	Bacillus velezensis	saline	tier_b_saline_associated	Greece	Tetraena alba	Complete Genome	3991280
+GCF_033809795.1	Bacillus velezensis	Bacillus velezensis	saline	tier_b_saline_associated	Pacific Ocean		Complete Genome	4000699
+GCF_000444805.1	Bacillus safensis	Bacillus safensis	saline	tier_b_saline_associated	Brazil		Contig	3844811
+GCF_018128845.1	Bacillus safensis	Bacillus safensis	saline	tier_b_saline_associated	China:South Sea		Contig	3773527
+GCF_030159195.1	Bacillus safensis	Bacillus safensis	saline	tier_b_saline_associated	Japan		Scaffold	3652374
+GCF_002077215.1	Bacillus safensis	Bacillus safensis	saline	tier_b_saline_associated	Brazil: Paranagua		Complete Genome	3740842
+GCF_020524595.1	Bacillus safensis	Bacillus safensis	saline	tier_b_saline_associated	China:Shenzhen		Contig	3733318
+GCF_000735115.1	Bacillus subtilis	Bacillus subtilis	saline	tier_b_saline_associated	China: Guangxi Zhuang Autonomous Region		Contig	4261419
+GCF_019969135.1	Bacillus subtilis	Bacillus subtilis	saline	tier_b_saline_associated	Indian Ocean		Contig	3983910
+GCF_041862035.1	Bacillus subtilis	Bacillus subtilis	saline	tier_b_saline_associated	South Africa: kwazulu natal		Contig	4082667
+GCF_000982455.1	Bacillus subtilis	Bacillus subtilis	saline	tier_b_saline_associated	Thailand		Contig	4078877
+GCF_036231745.1	Bacillus subtilis	Bacillus subtilis	saline	tier_b_saline_associated	Viet Nam: Hai Phong		Contig	4129723
+GCF_018128525.1	Bacillus altitudinis C16B11	Bacillus altitudinis	saline	tier_b_saline_associated	Pacific Ocean		Contig	3675079
+GCF_018128635.1	Bacillus altitudinis A23-8	Bacillus altitudinis	saline	tier_b_saline_associated	Indian Ocean		Contig	3835941
+GCF_002042895.1	Bacillus altitudinis	Bacillus altitudinis	saline	tier_b_saline_associated	Southern Ocean: Indian Sector		Contig	3692443
+GCF_057444915.1	Bacillus altitudinis	Bacillus altitudinis	saline	tier_b_saline_associated	Thailand		Contig	3673584
+GCF_031854405.1	Bacillus altitudinis	Bacillus altitudinis	saline	tier_b_saline_associated	India: West Bengal, Sundarban,Jambu island		Contig	3722046
+GCF_019931595.1	Bacillus paralicheniformis	Bacillus paralicheniformis	saline	tier_a_high_confidence	Mexico		Chromosome	4527785
+GCF_002026335.1	Bacillus paralicheniformis	Bacillus paralicheniformis	saline	tier_a_high_confidence	Algeria: Ain Baida-Ouargla		Scaffold	4028325
+GCF_048146425.1	Bacillus paralicheniformis	Bacillus paralicheniformis	saline	tier_b_saline_associated	India: Arabian Sea		Contig	4152512
+GCF_057369605.1	Bacillus paralicheniformis	Bacillus paralicheniformis	saline	tier_a_high_confidence	United Arab Emirates		Contig	4219976
+GCF_015953145.1	Bacillus paralicheniformis	Bacillus paralicheniformis	saline	tier_b_saline_associated	India: Arabian Sea		Contig	4281962
+GCF_040779305.1	Bacillus pumilus	Bacillus pumilus	saline	tier_a_high_confidence	Mexico: Yavaros, Sonora		Contig	3598321
+GCF_014489355.1	Bacillus pumilus	Bacillus pumilus	saline	tier_b_saline_associated	Ukraine		Complete Genome	3737918
+GCF_057196605.1	Bacillus pumilus	Bacillus pumilus	saline	tier_b_saline_associated	USA: Isle of Palms, South Carolina		Contig	3598418
+GCF_018128685.1	Bacillus pumilus sxm20-2	Bacillus pumilus	saline	tier_b_saline_associated	Indian Ocean		Contig	3760511
+GCF_018128715.1	Bacillus pumilus	Bacillus pumilus	saline	tier_b_saline_associated	Arctic Ocean		Contig	3660291
+GCF_057368675.1	Bacillus licheniformis	Bacillus licheniformis	saline	tier_b_saline_associated	Turkey: Trabzon		Contig	4128049
+GCF_007830795.1	Bacillus licheniformis	Bacillus licheniformis	saline	tier_b_saline_associated	missing		Contig	4142407
+GCF_017338795.1	Bacillus licheniformis	Bacillus licheniformis	saline	tier_b_saline_associated	South Korea: 86, Jungnim 3-ro, Gwangdo-myeon, Tongyeong-si, Gyeongsangnam-do		Complete Genome	4316909
+GCF_003583315.1	Bacillus licheniformis	Bacillus licheniformis	saline	tier_b_saline_associated	India	Sargassum polycystum	Contig	4265203
+GCF_000258125.2	Bacillus licheniformis WX-02	Bacillus licheniformis	saline	needs_manual_review	China: Hubei Province		Chromosome	4286821
+GCF_001866745.1	Bacillus amyloliquefaciens	Bacillus amyloliquefaciens	saline	tier_b_saline_associated	Thailand: Bankajao, Samut Prakan		Contig	3926774
+GCF_002024555.1	Bacillus amyloliquefaciens	Bacillus amyloliquefaciens	saline	tier_a_high_confidence	Algeria: Ain Baida-Ouargla		Scaffold	4016659
+GCF_000465655.1	Bacillus amyloliquefaciens EGD-AQ14	Bacillus amyloliquefaciens	saline	tier_a_high_confidence	India: Gujarat, Kuchch		Contig	4222588
+GCF_003312895.1	Bacillus amyloliquefaciens	Bacillus amyloliquefaciens	saline	tier_b_saline_associated	China		Complete Genome	4103824
+GCF_030520205.1	Bacillus amyloliquefaciens	Bacillus amyloliquefaciens	saline	tier_b_saline_associated	China:huanghai		Complete Genome	3988289
+GCF_004006435.1	Bacillus halotolerans	Bacillus halotolerans	saline	needs_manual_review	China: Inner Mongolia		Complete Genome	4154245
+GCF_002914545.1	Bacillus halotolerans	Bacillus halotolerans	saline	tier_a_high_confidence	Mexico: San Luis Potosi, Santo Domingo		Contig	4074281
+GCF_047782635.1	Bacillus halotolerans	Bacillus halotolerans	saline	tier_b_saline_associated	Italy: Gulf of Naples, Canyon Dohrn		Complete Genome	4197037
+GCF_016773235.1	Bacillus halotolerans	Bacillus halotolerans	saline	tier_b_saline_associated	Spain: Formentera, Pityuses, Balearic Islands		Contig	4086802
+GCF_030718045.1	Bacillus halotolerans	Bacillus halotolerans	saline	tier_b_saline_associated	France: Rade de Villefranche-sur-Mer		Scaffold	4094543
+GCF_050312195.1	Bacillus inaquosorum	Bacillus inaquosorum	saline	tier_a_high_confidence	Mexico: Coahuila, Cuatro Cienegas		Scaffold	4490699
+GCF_057369635.1	Bacillus inaquosorum	Bacillus inaquosorum	saline	tier_a_high_confidence	United Arab Emirates		Contig	4342643
+GCF_034427495.1	Bacillus inaquosorum	Bacillus inaquosorum	saline	tier_b_saline_associated	China: Jiaozhou Bay		Scaffold	4191974
+GCF_055597285.1	Bacillus inaquosorum	Bacillus inaquosorum	saline	tier_a_high_confidence	United Arab Emirates		Contig	4342643
+GCF_027477615.1	Bacillus pacificus	Bacillus pacificus	saline	tier_b_saline_associated	India: Kanyakumari Coast		Contig	5438193
+GCF_033345485.1	Bacillus pacificus	Bacillus pacificus	saline	tier_b_saline_associated	China		Contig	5226475
+GCF_001884025.1	Bacillus pacificus	Bacillus pacificus	saline	tier_b_saline_associated	Pacific Ocean		Contig	5416792
+GCF_029193565.1	Bacillus pacificus	Bacillus pacificus	saline	needs_manual_review	Pakistan: Salt Range Kohat		Contig	5189869
+GCF_002811125.1	Bacillus vallismortis	Bacillus vallismortis	saline	tier_a_high_confidence	India: Tuticorin, Tamilnadu		Scaffold	3912114
+GCF_023955395.1	Bacillus vallismortis	Bacillus vallismortis	saline	tier_b_saline_associated	Brazil: Northeast Brazilian mangrove		Contig	3938504
+GCF_965276365.1	Bacillus vallismortis	Bacillus vallismortis	saline	needs_manual_review	Pakistan		Contig	3983269
+GCF_029504255.1	Bacillus velezensis	Bacillus velezensis	non_saline		USA: River Falls, WI	not applicable	Contig	3959738
+GCF_977019115.1	Bacillus velezensis	Bacillus velezensis	non_saline		Viet Nam		Contig	3908491
+GCF_054903475.1	Bacillus velezensis	Bacillus velezensis	non_saline		China: Hubei Province		Contig	3902965
+GCF_043754615.1	Bacillus velezensis	Bacillus velezensis	non_saline		China:Beijing		Complete Genome	3973405
+GCF_028752855.1	Bacillus velezensis	Bacillus velezensis	non_saline		India: Diphu, Assam		Chromosome	3904600
+GCF_053291865.1	Bacillus safensis	Bacillus safensis	non_saline		China:Beijing		Complete Genome	3663256
+GCF_027497635.1	Bacillus safensis	Bacillus safensis	non_saline		Guatemala: Cubilhuitz		Scaffold	3798090
+GCF_029930515.1	Bacillus safensis	Bacillus safensis	non_saline		Romania: Iasi	Zea mays	Contig	3667318
+GCF_056777025.1	Bacillus safensis	Bacillus safensis	non_saline		Serbia: Smederevska Palanka		Contig	3621484
+GCF_046566865.1	Bacillus safensis	Bacillus safensis	non_saline		Brazil		Contig	3713024
+GCF_020859605.1	Bacillus subtilis	Bacillus subtilis	non_saline		China: Fuzhou		Scaffold	4125559
+GCF_905319145.1	Bacillus subtilis	Bacillus subtilis	non_saline		United Kingdom		Contig	4135906
+GCF_055754995.1	Bacillus subtilis	Bacillus subtilis	non_saline		Bangladesh: Bagerhat		Contig	4380107
+GCF_002142595.1	Bacillus subtilis	Bacillus subtilis	non_saline		Algeria: Tlemcen		Complete Genome	3923177
+GCF_041537785.1	Bacillus subtilis	Bacillus subtilis	non_saline		China: Inner Mongolia		Contig	4043370
+GCF_001191605.1	Bacillus altitudinis	Bacillus altitudinis	non_saline		China		Complete Genome	3681784
+GCF_001548215.1	Bacillus altitudinis	Bacillus altitudinis	non_saline		Japan:Tokyo, Fuchu	Oryza sativa	Complete Genome	3723433
+GCF_030011555.1	Bacillus altitudinis	Bacillus altitudinis	non_saline		Malaysia		Complete Genome	3950658
+GCF_013131835.1	Bacillus altitudinis	Bacillus altitudinis	non_saline		India: West Bengal		Contig	3883973
+GCF_019311265.1	Bacillus altitudinis	Bacillus altitudinis	non_saline		Nigeria: Lagos		Contig	3705556
+GCF_026672655.1	Bacillus paralicheniformis	Bacillus paralicheniformis	non_saline		India: Himalayan Mountain Ranges, Arunachal Pradesh	medicinal plant	Contig	4495932
+GCF_020042645.1	Bacillus paralicheniformis	Bacillus paralicheniformis	non_saline		Pakistan: Karak		Chromosome	4397844
+GCF_007831395.1	Bacillus paralicheniformis	Bacillus paralicheniformis	non_saline		USA: Pennsylvania		Contig	4389930
+GCF_029590455.1	Bacillus paralicheniformis	Bacillus paralicheniformis	non_saline		China:Shandong		Complete Genome	4288118
+GCF_007830945.1	Bacillus paralicheniformis	Bacillus paralicheniformis	non_saline		missing		Scaffold	4338707
+GCF_020535425.1	Bacillus pumilus	Bacillus pumilus	non_saline		Belarus		Complete Genome	3821535
+GCF_049534475.1	Bacillus pumilus	Bacillus pumilus	non_saline		Lithuania	Prunus domestica	Contig	3944696
+GCF_038736375.1	Bacillus pumilus	Bacillus pumilus	non_saline		Norway:Trondheim, Bymarka		Complete Genome	3621790
+GCF_053877955.1	Bacillus pumilus	Bacillus pumilus	non_saline		USA		Contig	4067923
+GCF_029222365.1	Bacillus pumilus	Bacillus pumilus	non_saline		Greece		Contig	3638165
+GCF_007831665.1	Bacillus licheniformis	Bacillus licheniformis	non_saline		Denmark: Hvidovre		Scaffold	4095353
+GCF_057178125.1	Bacillus licheniformis	Bacillus licheniformis	non_saline		USA	Environment	Contig	4794362
+GCF_055754835.1	Bacillus licheniformis	Bacillus licheniformis	non_saline		Bangladesh: Bagerhat		Contig	4227402
+GCF_007831245.1	Bacillus licheniformis	Bacillus licheniformis	non_saline		missing		Scaffold	4308622
+GCF_051810305.1	Bacillus licheniformis	Bacillus licheniformis	non_saline		China: Nanjing		Scaffold	4163385
+GCF_030517795.1	Bacillus amyloliquefaciens	Bacillus amyloliquefaciens	non_saline		China	pigeon	Complete Genome	4162601
+GCF_001596755.1	Bacillus amyloliquefaciens	Bacillus amyloliquefaciens	non_saline		China:Xinjiang	grape	Complete Genome	4006754
+GCF_035600155.1	Bacillus amyloliquefaciens	Bacillus amyloliquefaciens	non_saline		Serbia: Donje Vidovo		Chromosome	4007389
+GCF_014854735.1	Bacillus amyloliquefaciens	Bacillus amyloliquefaciens	non_saline		China		Complete Genome	4037030
+GCF_018502525.1	Bacillus amyloliquefaciens	Bacillus amyloliquefaciens	non_saline		China:Shanghai		Complete Genome	3974408
+GCF_024706235.1	Bacillus halotolerans	Bacillus halotolerans	non_saline		Peru	Phaseolus vulgaris	Contig	4048647
+GCF_030123205.1	Bacillus halotolerans	Bacillus halotolerans	non_saline		China: Longnan, Gansu Province		Complete Genome	4252134
+GCF_051788185.1	Bacillus halotolerans	Bacillus halotolerans	non_saline		China:Xinjiang		Complete Genome	4194164
+GCF_040900605.1	Bacillus halotolerans	Bacillus halotolerans	non_saline		China:Shenyang		Contig	4181879
+GCF_018417515.1	Bacillus halotolerans	Bacillus halotolerans	non_saline		USA: Arkansas, Arkadelphia		Complete Genome	4225863
+GCF_030128945.2	Bacillus inaquosorum	Bacillus inaquosorum	non_saline		Mexico: Reynosa		Complete Genome	4200707
+GCF_051487605.1	Bacillus inaquosorum	Bacillus inaquosorum	non_saline		Saudi Arabia: Jizan	Indigofera argentea Burm.f.	Contig	4355302
+GCF_045834105.1	Bacillus inaquosorum	Bacillus inaquosorum	non_saline		Mexico: Nuevo Leon, Mina.		Contig	4269870
+GCF_019598985.1	Bacillus inaquosorum	Bacillus inaquosorum	non_saline		Pakistan: Cholistan desert, Bahawalpur	Cenchrus ciliaris	Chromosome	4136264
+GCF_013284485.1	Bacillus pacificus	Bacillus pacificus	non_saline		Viet Nam: Hoai Duc, Ha Noi		Contig	5695940
+GCF_036543265.1	Bacillus pacificus	Bacillus pacificus	non_saline		Turkey: Trabzon		Contig	5285402
+GCF_003858675.1	Bacillus pacificus	Bacillus pacificus	non_saline		China: Guangdong Province		Contig	5377552
+GCF_047345785.1	Bacillus pacificus	Bacillus pacificus	non_saline		Bangladesh: Pabna		Contig	5404860
+GCF_004116955.1	Bacillus vallismortis	Bacillus vallismortis	non_saline		USA		Complete Genome	4286362
+GCF_040784915.1	Bacillus vallismortis	Bacillus vallismortis	non_saline		China: Shangdong		Complete Genome	4251766
+GCF_043673665.1	Bacillus vallismortis	Bacillus vallismortis	non_saline		Pakistan: Hawke's Bay Beach, Karachi	Arthrocaulon macrostachyum	Contig	4128106

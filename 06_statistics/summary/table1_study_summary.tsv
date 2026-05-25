@@ -1,0 +1,20 @@
+Metric	Value
+Final genomes analyzed	112
+Saline-associated genomes	56
+Non-saline genomes	56
+Shared species represented	12
+Panaroo: Core genes	46
+Panaroo: Soft core genes	0
+Panaroo: Shell genes	11507
+Panaroo: Cloud genes	20669
+Panaroo: Total genes	32222
+PERMANOVA environment R2	0.0002574686533026
+PERMANOVA environment p	1.0
+PERMANOVA species R2	0.9684985852845652
+PERMANOVA species p	0.001
+Stratified PERMANOVA environment R2	0.0002574686533028
+Stratified PERMANOVA environment p	0.901
+Targeted adaptive KOs evaluated	23
+Significant targeted KOs after FDR correction	0
+IQ-TREE model	GTR+F+I+R5
+IQ-TREE log-likelihood	-1518889.9104 (s.e. 4204.3337)

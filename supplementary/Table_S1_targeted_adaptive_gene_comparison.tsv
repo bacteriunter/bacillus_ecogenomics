@@ -1,0 +1,24 @@
+KEGG_Ortholog	Functional_annotation	Panaroo_gene_clusters	Saline_genomes_positive	Non_saline_genomes_positive	Saline_frequency	Non_saline_frequency	Frequency_difference	Odds_ratio	P_value	FDR_q_value
+K02484	two-component system, OmpR family, sensor kinase [EC:2.7.13.3]	2	17	16	0.3035714285714285	0.2857142857142857	0.0178571428571428	1.0897435897435896	1.0	1.0
+K02000	glycine betaine/proline transport system ATP-binding protein [EC:7.6.2.9]	4	56	56	1.0	1.0	0.0		1.0	1.0
+K02001	glycine betaine/proline transport system permease protein	4	56	56	1.0	1.0	0.0		1.0	1.0
+K02002	glycine betaine/proline transport system substrate-binding protein	5	56	56	1.0	1.0	0.0		1.0	1.0
+K02036	phosphate transport system ATP-binding protein [EC:7.3.2.1]	7	56	56	1.0	1.0	0.0		1.0	1.0
+K02040	phosphate transport system substrate-binding protein	5	56	56	1.0	1.0	0.0		1.0	1.0
+K02410	flagellar motor switch protein FliG	4	56	56	1.0	1.0	0.0		1.0	1.0
+K02483	two-component system, OmpR family, response regulator	38	56	56	1.0	1.0	0.0		1.0	1.0
+K02556	chemotaxis protein MotA	5	56	56	1.0	1.0	0.0		1.0	1.0
+K02557	chemotaxis protein MotB	8	56	56	1.0	1.0	0.0		1.0	1.0
+K03386	peroxiredoxin 2/4 [EC:1.11.1.24]	2	42	42	0.75	0.75	0.0	1.0	1.0	1.0
+K03671	thioredoxin	3	56	56	1.0	1.0	0.0		1.0	1.0
+K03704	cold shock protein	11	56	56	1.0	1.0	0.0		1.0	1.0
+K04043	molecular chaperone DnaK	2	56	56	1.0	1.0	0.0		1.0	1.0
+K04077	chaperonin GroEL [EC:5.6.1.7]	4	56	56	1.0	1.0	0.0		1.0	1.0
+K04078	chaperonin GroES	3	56	56	1.0	1.0	0.0		1.0	1.0
+K04565	superoxide dismutase, Cu-Zn family [EC:1.15.1.1]	4	56	56	1.0	1.0	0.0		1.0	1.0
+K05375	MbtH protein	5	51	51	0.9107142857142856	0.9107142857142856	0.0	1.0	1.0	1.0
+K05845	osmoprotectant transport system substrate-binding protein	6	52	52	0.9285714285714286	0.9285714285714286	0.0	1.0	1.0	1.0
+K05846	osmoprotectant transport system permease protein	14	56	56	1.0	1.0	0.0		1.0	1.0
+K05847	osmoprotectant transport system ATP-binding protein [EC:7.6.2.9]	8	56	56	1.0	1.0	0.0		1.0	1.0
+K07636	two-component system, OmpR family, phosphate regulon sensor histidine kinase PhoR [EC:2.7.13.3]	11	56	56	1.0	1.0	0.0		1.0	1.0
+K01546	potassium-transporting ATPase potassium-binding subunit	3	9	11	0.1607142857142857	0.1964285714285714	-0.0357142857142857	0.7833655705996132	0.805686486251733	1.0

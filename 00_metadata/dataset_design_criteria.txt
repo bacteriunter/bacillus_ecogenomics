@@ -1,0 +1,65 @@
+Project: Comparative ecogenomics of Bacillus environmental adaptation
+
+Initial target dataset:
+- 150 Bacillus genomes
+- 75 saline-associated
+- 75 non-saline environmental
+- Source: NCBI RefSeq
+- Taxonomic scope: Bacillus taxid 1386
+- Strategy: conservative metadata filtering + taxonomic matching
+
+Accepted saline-associated terms:
+saline
+salinity
+hypersaline
+salt lake
+salt pan
+saltern
+brine
+seawater
+marine sediment
+salt marsh
+soda lake
+alkaline saline
+saline soil
+sodic soil
+solar saltern
+halophilic
+halotolerant
+
+Ambiguous terms excluded unless explicitly saline-associated:
+soil
+sediment
+rhizosphere
+plant root
+compost
+lake sediment
+marine
+ocean
+water
+wetland
+mud
+pond
+estuary
+
+Excluded contexts:
+clinical
+human
+animal
+blood
+wound
+feces
+gut
+food
+fermentation
+industrial
+bioreactor
+mutant
+lab strain
+engineered
+patent
+
+Main scientific question:
+Does whole-genome accessory content reveal phylogenetically informed signatures of environmental adaptation in Bacillus?
+
+This project must remain independent from previous targeted PGPR analyses.

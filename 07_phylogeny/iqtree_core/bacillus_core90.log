@@ -1,0 +1,417 @@
+IQ-TREE version 3.1.2 for Linux x86 64-bit built May 17 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    GWCC51416 (AVX512, FMA3, 3 GB RAM)
+Command: iqtree -s 05_pangenome/panaroo_output/core_gene_alignment_filtered.aln -m MFP -B 1000 -T 4 --prefix 07_phylogeny/iqtree_core/bacillus_core90
+Seed:    58187 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sat May 23 20:14:57 2026
+Kernel:  AVX+FMA - 4 threads (8 CPU cores detected)
+
+Reading alignment file 05_pangenome/panaroo_output/core_gene_alignment_filtered.aln ... Fasta format detected
+Reading fasta file: done in 0.331915 secs using 55.25% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.261219 secs using 281.3% CPU
+WARNING: 1 sites contain only gaps or ambiguous characters.
+Alignment has 112 sequences with 198094 columns, 50277 distinct patterns
+80211 parsimony-informative, 2983 singleton sites, 114900 constant sites
+                 Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0301349 secs using 382.5% CPU
+   1  GCF_026672655.1    1.96%    failed      0.00%
+   2  GCF_050312195.1    1.86%    failed      0.31%
+   3  GCF_001548215.1    2.03%    failed      0.00%
+   4  GCF_049534475.1    1.91%    failed      0.00%
+   5  GCF_057444915.1    1.96%    failed      0.00%
+   6  GCF_057178125.1    2.10%    failed      0.00%
+   7  GCF_038736375.1    1.94%    failed      0.00%
+   8  GCF_051810305.1    4.57%    failed      0.00%
+   9  GCF_016773235.1    1.88%    failed      0.00%
+  10  GCF_028752855.1    1.96%    failed      0.00%
+  11  GCF_018128685.1    2.18%    failed      0.00%
+  12  GCF_030517795.1    1.96%    failed      0.00%
+  13  GCF_019598985.1    8.86%    failed      0.02%
+  14  GCF_007830945.1    1.91%    failed      0.00%
+  15  GCF_053291865.1    1.99%    failed      0.00%
+  16  GCF_002077215.1    2.04%    failed      0.00%
+  17  GCF_031854405.1    2.08%    failed      0.00%
+  18  GCF_019311265.1    1.93%    failed      0.00%
+  19  GCF_000982455.1    1.88%    failed      0.00%
+  20  GCF_002142595.1    2.54%    failed      0.00%
+  21  GCF_000465655.1    1.89%    failed      0.00%
+  22  GCF_002026335.1    3.23%    failed      0.00%
+  23  GCF_029590455.1    1.96%    failed      0.00%
+  24  GCF_018502525.1    2.16%    failed      0.00%
+  25  GCF_019969135.1    1.87%    failed      0.00%
+  26  GCF_030128945.2    1.90%    failed      0.53%
+  27  GCF_007831245.1    1.95%    failed      0.00%
+  28  GCF_027477615.1   83.51%    failed      0.00%
+  29  GCF_022816825.1    1.98%    failed      0.00%
+  30  GCF_013284485.1   83.51%    failed      0.00%
+  31  GCF_055597285.1    1.87%    failed      0.26%
+  32  GCF_979914115.1    1.92%    failed      0.00%
+  33  GCF_004116955.1    1.95%    passed      5.28%
+  34  GCF_001191605.1    1.92%    failed      0.00%
+  35  GCF_036543265.1   83.51%    failed      0.00%
+  36  GCF_030520205.1    1.98%    failed      0.00%
+  37  GCF_030123205.1    1.84%    failed      0.00%
+  38  GCF_029930515.1    2.04%    failed      0.00%
+  39  GCF_030718045.1    1.86%    failed      0.00%
+  40  GCF_034427495.1    1.95%    failed      0.58%
+  41  GCF_014854735.1    2.11%    failed      0.00%
+  42  GCF_040900605.1    1.88%    failed      0.00%
+  43  GCF_045834105.1    1.93%    failed      0.51%
+  44  GCF_041862035.1    1.85%    failed      0.00%
+  45  GCF_045865105.1    1.96%    failed      0.00%
+  46  GCF_024706235.1    1.98%    failed      0.00%
+  47  GCF_004006435.1    1.89%    failed      0.00%
+  48  GCF_001692115.1    1.98%    failed      0.00%
+  49  GCF_057369635.1    1.87%    failed      0.26%
+  50  GCF_048146425.1    1.96%    failed      0.00%
+  51  GCF_018128525.1    1.93%    failed      0.00%
+  52  GCF_030159195.1    2.08%    failed      0.00%
+  53  GCF_027497635.1    2.37%    failed      0.00%
+  54  GCF_000444805.1    2.01%    failed      0.00%
+  55  GCF_007831665.1    2.03%    failed      0.00%
+  56  GCF_054903475.1    2.00%    failed      0.00%
+  57  GCF_040784915.1    1.96%    failed      0.16%
+  58  GCF_033809795.1    1.96%    failed      0.00%
+  59  GCF_057368675.1    1.95%    failed      0.00%
+  60  GCF_041537785.1    1.88%    failed      0.00%
+  61  GCF_013131835.1    1.93%    failed      0.00%
+  62  GCF_019931595.1    1.96%    failed      0.00%
+  63  GCF_056777025.1    2.07%    failed      0.00%
+  64  GCF_051487605.1    1.83%    failed      0.22%
+  65  GCF_017338795.1    1.90%    failed      0.00%
+  66  GCF_020535425.1    1.90%    failed      0.00%
+  67  GCF_020859605.1    2.41%    failed      0.00%
+  68  GCF_003312895.1    2.09%    failed      0.00%
+  69  GCF_029193565.1   83.51%    failed      0.00%
+  70  GCF_002024555.1    1.91%    failed      0.00%
+  71  GCF_057369605.1    1.83%    failed      0.00%
+  72  GCF_905319145.1    2.49%    failed      0.00%
+  73  GCF_015953145.1    1.96%    failed      0.00%
+  74  GCF_046566865.1    2.04%    failed      0.00%
+  75  GCF_018128845.1    1.99%    failed      0.00%
+  76  GCF_030011555.1    1.90%    failed      0.00%
+  77  GCF_040779305.1    1.99%    failed      0.00%
+  78  GCF_003858675.1   83.51%    failed      0.00%
+  79  GCF_029504255.1    2.61%    failed      0.00%
+  80  GCF_001866745.1    1.95%    failed      0.00%
+  81  GCF_043754615.1    1.95%    failed      0.00%
+  82  GCF_057196605.1    2.01%    failed      0.00%
+  83  GCF_020042645.1    1.96%    failed      0.00%
+  84  GCF_055754995.1    1.86%    failed      0.00%
+  85  GCF_003583315.1    1.95%    failed      0.00%
+  86  GCF_053877955.1    2.01%    failed      0.00%
+  87  GCF_043673665.1    1.98%    failed      0.48%
+  88  GCF_014489355.1    1.94%    failed      0.00%
+  89  GCF_035600155.1    1.94%    failed      0.00%
+  90  GCF_047782635.1    1.83%    failed      0.00%
+  91  GCF_002811125.1    1.91%    failed      2.58%
+  92  GCF_029222365.1    1.93%    failed      0.00%
+  93  GCF_018128715.1    1.97%    failed      0.00%
+  94  GCF_977019115.1    2.00%    failed      0.00%
+  95  GCF_055754835.1    1.95%    failed      0.00%
+  96  GCF_018128635.1    1.95%    failed      0.00%
+  97  GCF_051788185.1    1.89%    failed      0.00%
+  98  GCF_001884025.1   83.51%    failed      0.00%
+  99  GCF_047345785.1   83.51%    failed      0.00%
+ 100  GCF_000735115.1    1.81%    failed      0.00%
+ 101  GCF_023955395.1    1.91%    failed      0.79%
+ 102  GCF_018417515.1    2.46%    failed      0.00%
+ 103  GCF_002914545.1    1.78%    failed      0.00%
+ 104  GCF_001596755.1    1.98%    failed      0.00%
+ 105  GCF_000258125.2    1.95%    failed      0.00%
+ 106  GCF_033345485.1   83.51%    failed      0.00%
+ 107  GCF_007831395.1    1.96%    failed      0.00%
+ 108  GCF_002042895.1    2.52%    failed      0.00%
+ 109  GCF_965276365.1    1.95%    failed      3.90%
+ 110  GCF_036231745.1    1.82%    failed      0.00%
+ 111  GCF_020524595.1    2.07%    failed      0.00%
+ 112  GCF_007830795.1    2.31%    failed      0.00%
+WARNING: 8 sequences contain more than 50% gaps/ambiguity
+****  TOTAL              7.91%  111 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: minimal branch length is reduced to 0.000000504811 for long alignment
+NOTE: GCF_057369635.1 is identical to GCF_055597285.1 but kept for subsequent analysis
+NOTE: GCF_003858675.1 is identical to GCF_036543265.1 but kept for subsequent analysis
+NOTE: GCF_047345785.1 is identical to GCF_029193565.1 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.057888 secs using 402.8% CPU
+
+NOTE: Restoring information from model checkpoint file 07_phylogeny/iqtree_core/bacillus_core90.model.gz
+
+CHECKPOINT: Initial tree restored
+Perform fast likelihood tree search using GTR+I+G model...
+CHECKPOINT: Tree restored, LogL: -1575445.603
+NOTE: ModelFinder requires 2017 MB RAM!
+ModelFinder will test up to 968 DNA models (sample size: 198094 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  JC            1697469.332  221 3395380.664  3395381.160  3397634.090
+  2  JC+I          1599067.345  222 3198578.690  3198579.190  3200842.312
+  3  JC+G4         1580492.774  222 3161429.548  3161430.048  3163693.170
+  4  JC+I+G4       1577376.125  223 3155198.250  3155198.755  3157472.069
+  5  JC+R2         1584061.840  223 3168569.680  3168570.185  3170843.499
+  6  JC+R3         1575814.181  225 3152078.362  3152078.876  3154372.574
+  7  JC+R4         1575385.633  227 3151225.267  3151225.790  3153539.871
+  8  JC+R5         1575361.548  229 3151181.095  3151181.628  3153516.093
+  9  JC+R6         1575345.279  231 3151152.558  3151153.100  3153507.949
+ 10  JC+R7         1575328.311  233 3151122.622  3151123.173  3153498.406
+ 11  JC+R8         1575328.305  235 3151126.610  3151127.171  3153522.787
+ 14  JC+I+R2       1577087.131  224 3154622.263  3154622.772  3156906.278
+ 15  JC+I+R3       1575481.499  226 3151414.999  3151415.517  3153719.407
+ 16  JC+I+R4       1575248.577  228 3150953.154  3150953.681  3153277.955
+ 17  JC+I+R5       1575229.750  230 3150919.499  3150920.036  3153264.694
+ 18  JC+I+R6       1575227.092  232 3150918.185  3150918.731  3153283.772
+ 39  JC+I+R5       1575229.750  230 3150919.500  3150920.037  3153264.694
+ 61  F81+I+R5      1575229.410  230 3150918.819  3150919.356  3153264.014
+ 83  F81+F+I+R5    1573184.610  233 3146835.221  3146835.772  3149211.005
+105  K2P+I+R5      1524627.993  231 3049717.986  3049718.528  3052073.377
+127  K2P+I+R5      1524627.993  231 3049717.986  3049718.528  3052073.377
+149  HKY+I+R5      1524627.845  231 3049717.690  3049718.232  3052073.081
+171  HKY+F+I+R5    1521700.034  234 3043868.068  3043868.624  3046254.048
+193  TNe+I+R5      1524125.841  232 3048715.681  3048716.227  3051081.268
+215  TNe+I+R5      1524125.841  232 3048715.682  3048716.228  3051081.269
+237  TN+I+R5       1524125.720  232 3048715.440  3048715.986  3051081.027
+259  TN+F+I+R5     1519183.374  235 3038836.748  3038837.309  3041232.925
+281  K3P+I+R5      1524620.469  232 3049704.937  3049705.483  3052070.524
+303  K3P+I+R5      1524620.469  232 3049704.938  3049705.484  3052070.525
+325  K3Pu+I+R5     1524620.232  232 3049704.463  3049705.009  3052070.050
+347  K3Pu+F+I+R5   1521675.922  235 3043821.845  3043822.406  3046218.022
+369  TPM2+I+R5     1523707.588  232 3047879.176  3047879.722  3050244.763
+391  TPM2+I+R5     1523707.588  232 3047879.176  3047879.722  3050244.763
+413  TPM2u+I+R5    1523707.343  232 3047878.685  3047879.232  3050244.273
+435  TPM2u+F+I+R5  1521486.791  235 3043443.581  3043444.142  3045839.758
+457  TPM3+I+R5     1524547.919  232 3049559.838  3049560.385  3051925.426
+479  TPM3+I+R5     1524547.919  232 3049559.838  3049560.384  3051925.425
+501  TPM3u+I+R5    1524547.691  232 3049559.381  3049559.927  3051924.968
+523  TPM3u+F+I+R5  1521689.651  235 3043849.303  3043849.863  3046245.479
+545  TIMe+I+R5     1524118.334  233 3048702.668  3048703.219  3051078.452
+567  TIMe+I+R5     1524118.334  233 3048702.668  3048703.219  3051078.452
+589  TIM+I+R5      1524118.238  233 3048702.476  3048703.028  3051078.260
+611  TIM+F+I+R5    1519159.197  236 3038790.393  3038790.959  3041196.767
+633  TIM2e+I+R5    1523221.874  233 3046909.747  3046910.299  3049285.531
+655  TIM2e+I+R5    1523221.874  233 3046909.748  3046910.299  3049285.532
+677  TIM2+I+R5     1523221.763  233 3046909.525  3046910.076  3049285.309
+699  TIM2+F+I+R5   1518964.043  236 3038400.086  3038400.652  3040806.459
+721  TIM3e+I+R5    1524036.288  233 3048538.576  3048539.127  3050914.360
+743  TIM3e+I+R5    1524036.288  233 3048538.576  3048539.127  3050914.360
+765  TIM3+I+R5     1524036.171  233 3048538.343  3048538.894  3050914.127
+787  TIM3+F+I+R5   1519172.453  236 3038816.906  3038817.471  3041223.279
+809  TVMe+I+R5     1523592.100  234 3047652.201  3047652.757  3050038.181
+831  TVMe+I+R5     1523592.100  234 3047652.200  3047652.756  3050038.180
+853  TVM+I+R5      1523591.980  234 3047651.959  3047652.515  3050037.939
+875  TVM+F+I+R5    1521444.646  237 3043363.293  3043363.863  3045779.863
+897  SYM+I+R5      1523104.180  235 3046678.360  3046678.921  3049074.537
+919  SYM+I+R5      1523104.180  235 3046678.360  3046678.921  3049074.537
+941  GTR+I+R5      1523104.102  235 3046678.204  3046678.764  3049074.380
+963  GTR+F+I+R5    1518920.399  238 3038316.798  3038317.373  3040743.565
+Akaike Information Criterion:           GTR+F+I+R5
+Corrected Akaike Information Criterion: GTR+F+I+R5
+Bayesian Information Criterion:         GTR+F+I+R5
+Best-fit model: GTR+F+I+R5 chosen according to BIC
+
+All model information printed to 07_phylogeny/iqtree_core/bacillus_core90.model.gz
+CPU time for ModelFinder: 25426.438 seconds (7h:3m:46s)
+Wall-clock time for ModelFinder: 6424.270 seconds (1h:47m:4s)
+Generating 1000 samples for ultrafast bootstrap (seed: 58187)...
+
+NOTE: 1104 MB RAM (1 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -1518920.399
+2. Current log-likelihood: -1518920.264
+Optimal log-likelihood: -1518920.166
+Rate parameters:  A-C: 1.24850  A-G: 3.95779  A-T: 1.12363  C-G: 0.94289  C-T: 6.60207  G-T: 1.00000
+Base frequencies:  A: 0.310  C: 0.201  G: 0.244  T: 0.245
+Proportion of invariable sites: 0.447
+Site proportion and rates:  (0.269,0.378) (0.088,1.650) (0.117,2.165) (0.074,5.742) (0.006,14.043)
+Parameters optimization took 2 rounds (16.646 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.359578 secs using 400% CPU
+Computing ML distances took 0.401904 sec (of wall-clock time) 1.607668 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.00254107 secs using 305.2% CPU
+Constructing RapidNJ tree: done in 0.00983405 secs using 456.1% CPU
+Computing RapidNJ tree took 0.017754 sec (of wall-clock time) 0.076315 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -1522037.414
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 130.780 second
+Computing log-likelihood of 98 initial trees ... 121.071 seconds
+Current best score: -1518920.166
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -1518919.934
+Iteration 10 / LogL: -1518937.434 / Time: 1h:56m:2s
+Iteration 20 / LogL: -1518937.435 / Time: 1h:59m:57s
+Finish initializing candidate tree set (5)
+Current best tree score: -1518919.934 / CPU time: 727.301
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 24: -1518902.484
+Iteration 30 / LogL: -1518944.518 / Time: 2h:6m:10s (1h:1m:55s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 33: -1518898.451
+Iteration 40 / LogL: -1518908.142 / Time: 2h:11m:29s (0h:58m:14s left)
+Iteration 50 / LogL: -1518943.279 / Time: 2h:16m:3s (0h:49m:5s left)
+Log-likelihood cutoff on original alignment: -1519109.010
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 55: -1518895.868
+Iteration 60 / LogL: -1519692.628 / Time: 2h:21m:23s (0h:55m:15s left)
+Iteration 70 / LogL: -1518900.668 / Time: 2h:26m:19s (0h:48m:21s left)
+Iteration 80 / LogL: -1518961.322 / Time: 2h:31m:12s (0h:41m:53s left)
+Iteration 90 / LogL: -1518912.566 / Time: 2h:36m:12s (0h:35m:52s left)
+Iteration 100 / LogL: -1519718.887 / Time: 2h:41m:19s (0h:30m:8s left)
+Log-likelihood cutoff on original alignment: -1519109.010
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+Iteration 110 / LogL: -1518905.015 / Time: 2h:45m:52s (0h:48m:33s left)
+Iteration 120 / LogL: -1518904.809 / Time: 2h:50m:49s (0h:42m:51s left)
+Iteration 130 / LogL: -1518920.512 / Time: 2h:55m:36s (0h:37m:11s left)
+Iteration 140 / LogL: -1519255.680 / Time: 3h:0m:22s (0h:31m:38s left)
+Iteration 150 / LogL: -1518921.164 / Time: 3h:5m:0s (0h:26m:9s left)
+Log-likelihood cutoff on original alignment: -1519109.010
+TREE SEARCH COMPLETED AFTER 156 ITERATIONS / Time: 3h:7m:42s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -1518895.868
+2. Current log-likelihood: -1518895.741
+3. Current log-likelihood: -1518895.644
+4. Current log-likelihood: -1518895.556
+5. Current log-likelihood: -1518895.476
+6. Current log-likelihood: -1518895.389
+7. Current log-likelihood: -1518895.327
+8. Current log-likelihood: -1518895.274
+9. Current log-likelihood: -1518895.240
+10. Current log-likelihood: -1518895.166
+11. Current log-likelihood: -1518895.083
+12. Current log-likelihood: -1518895.023
+13. Current log-likelihood: -1518894.990
+14. Current log-likelihood: -1518894.938
+15. Current log-likelihood: -1518894.851
+16. Current log-likelihood: -1518894.790
+17. Current log-likelihood: -1518894.757
+18. Current log-likelihood: -1518894.685
+19. Current log-likelihood: -1518894.639
+20. Current log-likelihood: -1518894.579
+21. Current log-likelihood: -1518894.507
+22. Current log-likelihood: -1518894.447
+23. Current log-likelihood: -1518894.395
+24. Current log-likelihood: -1518894.343
+25. Current log-likelihood: -1518894.310
+26. Current log-likelihood: -1518894.243
+27. Current log-likelihood: -1518894.160
+28. Current log-likelihood: -1518894.102
+29. Current log-likelihood: -1518894.069
+30. Current log-likelihood: -1518894.003
+31. Current log-likelihood: -1518893.920
+32. Current log-likelihood: -1518893.861
+33. Current log-likelihood: -1518893.828
+34. Current log-likelihood: -1518893.777
+35. Current log-likelihood: -1518893.690
+36. Current log-likelihood: -1518893.628
+37. Current log-likelihood: -1518893.596
+38. Current log-likelihood: -1518893.525
+39. Current log-likelihood: -1518893.478
+40. Current log-likelihood: -1518893.418
+41. Current log-likelihood: -1518893.386
+42. Current log-likelihood: -1518893.326
+43. Current log-likelihood: -1518893.274
+44. Current log-likelihood: -1518893.222
+45. Current log-likelihood: -1518893.190
+46. Current log-likelihood: -1518893.116
+47. Current log-likelihood: -1518893.034
+48. Current log-likelihood: -1518892.983
+49. Current log-likelihood: -1518892.931
+50. Current log-likelihood: -1518892.899
+51. Current log-likelihood: -1518892.848
+52. Current log-likelihood: -1518892.761
+53. Current log-likelihood: -1518892.700
+54. Current log-likelihood: -1518892.668
+55. Current log-likelihood: -1518892.596
+56. Current log-likelihood: -1518892.550
+57. Current log-likelihood: -1518892.491
+58. Current log-likelihood: -1518892.459
+59. Current log-likelihood: -1518892.400
+60. Current log-likelihood: -1518892.348
+61. Current log-likelihood: -1518892.296
+62. Current log-likelihood: -1518892.264
+63. Current log-likelihood: -1518892.190
+64. Current log-likelihood: -1518892.146
+65. Current log-likelihood: -1518892.096
+66. Current log-likelihood: -1518892.045
+67. Current log-likelihood: -1518892.012
+68. Current log-likelihood: -1518891.962
+69. Current log-likelihood: -1518891.834
+70. Current log-likelihood: -1518891.772
+71. Current log-likelihood: -1518891.729
+72. Current log-likelihood: -1518891.677
+73. Current log-likelihood: -1518891.581
+74. Current log-likelihood: -1518891.538
+75. Current log-likelihood: -1518891.487
+76. Current log-likelihood: -1518891.389
+77. Current log-likelihood: -1518891.354
+78. Current log-likelihood: -1518891.293
+79. Current log-likelihood: -1518891.214
+80. Current log-likelihood: -1518891.153
+81. Current log-likelihood: -1518891.055
+82. Current log-likelihood: -1518891.012
+83. Current log-likelihood: -1518890.960
+84. Current log-likelihood: -1518890.860
+85. Current log-likelihood: -1518890.817
+86. Current log-likelihood: -1518890.764
+87. Current log-likelihood: -1518890.664
+88. Current log-likelihood: -1518890.620
+89. Current log-likelihood: -1518890.567
+90. Current log-likelihood: -1518890.425
+91. Current log-likelihood: -1518890.387
+92. Current log-likelihood: -1518890.333
+93. Current log-likelihood: -1518890.297
+94. Current log-likelihood: -1518890.223
+95. Current log-likelihood: -1518890.174
+96. Current log-likelihood: -1518890.111
+97. Current log-likelihood: -1518890.075
+98. Current log-likelihood: -1518890.012
+99. Current log-likelihood: -1518889.910
+Optimal log-likelihood: -1518889.910
+Rate parameters:  A-C: 1.25087  A-G: 3.96697  A-T: 1.12606  C-G: 0.94569  C-T: 6.61980  G-T: 1.00000
+Base frequencies:  A: 0.310  C: 0.201  G: 0.244  T: 0.245
+Proportion of invariable sites: 0.444
+Site proportion and rates:  (0.264,0.364) (0.096,1.494) (0.121,2.309) (0.069,5.938) (0.005,14.830)
+Parameters optimization took 99 rounds (594.432 sec)
+BEST SCORE FOUND : -1518889.910
+Creating bootstrap support values...
+Split supports printed to NEXUS file 07_phylogeny/iqtree_core/bacillus_core90.splits.nex
+Total tree length: 3.455
+
+Total number of iterations: 156
+CPU time used for tree search: 18767.948 sec (5h:12m:47s)
+Wall-clock time used for tree search: 4792.494 sec (1h:19m:52s)
+Total CPU time used: 46704.561 sec (12h:58m:24s)
+Total wall-clock time used: 11857.603 sec (3h:17m:37s)
+
+Computing bootstrap consensus tree...
+Reading input file 07_phylogeny/iqtree_core/bacillus_core90.splits.nex...
+112 taxa and 283 splits.
+Consensus tree written to 07_phylogeny/iqtree_core/bacillus_core90.contree
+Reading input trees file 07_phylogeny/iqtree_core/bacillus_core90.contree
+Log-likelihood of consensus tree: -1518890.647
+
+Analysis results written to: 
+  IQ-TREE report:                07_phylogeny/iqtree_core/bacillus_core90.iqtree
+  Maximum-likelihood tree:       07_phylogeny/iqtree_core/bacillus_core90.treefile
+  Likelihood distances:          07_phylogeny/iqtree_core/bacillus_core90.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          07_phylogeny/iqtree_core/bacillus_core90.splits.nex
+  Consensus tree:                07_phylogeny/iqtree_core/bacillus_core90.contree
+  Screen log file:               07_phylogeny/iqtree_core/bacillus_core90.log
+
+Date and Time: Sat May 23 23:33:08 2026

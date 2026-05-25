@@ -1,0 +1,963 @@
+K00006	302.40	full	all	0.932163	3277	3019	4063	533	4.53	0.590	glycerol-3-phosphate dehydrogenase (NAD+) [EC:1.1.1.8]
+K00009	159.13	full	trim	0.997466	1972	1579	1356	481	4.60	0.590	mannitol-1-phosphate 5-dehydrogenase [EC:1.1.1.17]
+K00036	367.37	full	all	0.995503	11643	10027	6721	613	3.95	0.590	glucose-6-phosphate 1-dehydrogenase [EC:1.1.1.49 1.1.1.363]
+K00057	280.87	domain	all	0.943622	9771	8107	2422	560	7.29	0.590	glycerol-3-phosphate dehydrogenase (NAD(P)+) [EC:1.1.1.94]
+K00068	275.33	domain	all	0.993677	920	558	618	271	1.62	0.590	sorbitol-6-phosphate 2-dehydrogenase [EC:1.1.1.140]
+K00085	662.33	full	all	1.000000	7	7	310	310	0.43	0.589	aldose-6-phosphate reductase (NADPH2) [EC:1.1.1.200]
+K00094	466.47	full	all	0.975508	230	126	388	347	0.83	0.588	galactitol-1-phosphate 5-dehydrogenase [EC:1.1.1.251]
+K00096	168.87	full	trim	0.996971	1496	1323	1281	504	7.36	0.590	glycerol-1-phosphate dehydrogenase [NAD(P)+] [EC:1.1.1.261]
+K00097	420.90	domain	all	0.859050	4617	4069	2225	533	4.10	0.590	4-hydroxythreonine-4-phosphate dehydrogenase [EC:1.1.1.262]
+K00099	225.87	full	all	0.999652	8234	7190	2514	513	3.10	0.590	1-deoxy-D-xylulose-5-phosphate reductoisomerase [EC:1.1.1.267]
+K00105	561.80	domain	all	0.984663	282	226	971	609	0.81	0.591	alpha-glycerophosphate oxidase [EC:1.1.3.21]
+K00111	157.43	full	all	0.930445	11477	10156	8680	766	9.19	0.590	glycerol-3-phosphate dehydrogenase [EC:1.1.5.3]
+K00112	120.53	full	all	0.993931	941	737	1075	456	4.83	0.590	glycerol-3-phosphate dehydrogenase subunit B [EC:1.1.5.3]
+K00113	297.13	full	all	0.995115	1185	927	1335	530	3.36	0.590	glycerol-3-phosphate dehydrogenase subunit C
+K00131	470.33	domain	all	0.994022	1463	1264	1081	499	2.03	0.590	glyceraldehyde-3-phosphate dehydrogenase (NADP+) [EC:1.2.1.9]
+K00134	408.93	full	all	0.751956	17144	14120	6466	485	6.69	0.590	glyceraldehyde 3-phosphate dehydrogenase (phosphorylating) [EC:1.2.1.12]
+K00145	138.57	domain	trim	0.907699	8647	7648	2405	424	3.78	0.590	N-acetyl-gamma-glutamyl-phosphate reductase [EC:1.2.1.38]
+K00150	304.83	domain	all	0.773344	1464	1226	2101	517	3.29	0.590	glyceraldehyde-3-phosphate dehydrogenase (NAD(P)+) (phosphorylating) [EC:1.2.1.59]
+K00275	31.30	full	all	0.936151	8499	7481	3921	368	12.90	0.590	pyridoxamine 5'-phosphate oxidase [EC:1.4.3.5]
+K00318	173.70	domain	all	0.678437	4382	4011	5339	506	7.19	0.590	proline dehydrogenase [EC:1.5.5.2]
+K00479	564.83	full	trim	0.905905	1083	891	750	418	1.38	0.591	glycine betaine monooxygenase A [EC:1.14.13.251]
+K00518	81.87	full	all	0.998073	624	522	421	288	2.43	0.590	nickel superoxide dismutase [EC:1.15.1.1]
+K00525	355.60	domain	all	0.809527	13579	11605	16072	761	5.54	0.590	ribonucleoside-diphosphate reductase alpha chain [EC:1.17.4.1]
+K00526	309.03	domain	all	0.828998	10125	7645	2482	510	10.74	0.590	ribonucleoside-diphosphate reductase beta chain [EC:1.17.4.1]
+K00527	640.33	domain	trim	0.990868	123	109	1143	681	1.53	0.591	ribonucleoside-triphosphate reductase (thioredoxin) [EC:1.17.4.2]
+K00569	116.43	full	all	0.999213	2060	1907	1972	363	6.99	0.590	thiopurine S-methyltransferase [EC:2.1.1.67]
+K00575	292.67	domain	all	0.711076	8917	7734	5385	527	14.22	0.590	chemotaxis protein methyltransferase CheR [EC:2.1.1.80]
+K00592	244.90	full	all	0.988442	231	219	1169	487	2.36	0.590	[ribulose-bisphosphate carboxylase]/[fructose-bisphosphate aldolase]-lysine N-methyltransferase [EC:2.1.1.127 2.1.1.259]
+K00621	111.97	domain	all	0.980718	1474	1257	1926	321	6.19	0.590	glucosamine-phosphate N-acetyltransferase [EC:2.3.1.4]
+K00625	391.40	domain	all	0.741243	3391	2793	1168	427	5.02	0.590	phosphate acetyltransferase [EC:2.3.1.8]
+K00629	413.10	full	all	0.996771	1271	1243	5347	863	4.38	0.590	glycerol-3-phosphate O-acyltransferase 1/2 [EC:2.3.1.15]
+K00630	266.37	full	all	1.000000	408	301	1297	523	2.10	0.589	glycerol-3-phosphate O-acyltransferase [EC:2.3.1.15]
+K00631	452.10	full	all	0.953432	2414	1957	2422	886	6.40	0.590	glycerol-3-phosphate O-acyltransferase [EC:2.3.1.15]
+K00634	393.20	domain	trim	0.467187	1024	842	878	309	3.01	0.590	phosphate butyryltransferase [EC:2.3.1.19]
+K00649	479.87	full	all	0.989864	999	985	3662	1018	4.05	0.590	glyceronephosphate O-acyltransferase [EC:2.3.1.42]
+K00655	118.20	domain	all	0.709222	13916	11820	4918	378	24.49	0.590	1-acyl-sn-glycerol-3-phosphate acyltransferase [EC:2.3.1.51]
+K00696	318.30	full	all	1.000000	1209	1168	3008	1023	2.59	0.590	sucrose-phosphate synthase [EC:2.4.1.14]
+K00697	515.80	domain	all	0.601022	3846	3287	3940	609	4.26	0.590	trehalose 6-phosphate synthase [EC:2.4.1.15 2.4.1.347]
+K00712	184.77	full	all	0.934888	632	485	1403	606	7.93	0.590	poly(glycerol-phosphate) alpha-glucosyltransferase [EC:2.4.1.52]
+K00721	179.10	full	all	0.954834	5425	5021	5125	474	12.05	0.590	dolichol-phosphate mannosyltransferase [EC:2.4.1.83]
+K00728	212.03	full	all	0.963603	4273	4117	10677	1096	9.87	0.590	dolichyl-phosphate-mannose-protein mannosyltransferase [EC:2.4.1.109]
+K00729	199.63	full	all	0.962829	1415	1355	2440	374	3.32	0.590	dolichyl-phosphate beta-glucosyltransferase [EC:2.4.1.117]
+K00787	147.70	full	all	0.995666	2050	1964	5038	800	6.39	0.590	farnesyl diphosphate synthase [EC:2.5.1.1 2.5.1.10]
+K00788	164.87	full	all	0.750218	9746	8621	4607	376	19.82	0.590	thiamine-phosphate pyrophosphorylase [EC:2.5.1.3]
+K00795	399.03	full	all	0.660010	3659	3020	1803	550	4.14	0.590	farnesyl diphosphate synthase [EC:2.5.1.1 2.5.1.10]
+K00801	155.13	full	all	0.904252	1894	1756	2841	576	5.93	0.590	farnesyl-diphosphate farnesyltransferase [EC:2.5.1.21]
+K00803	310.23	domain	trim	0.997887	2316	2135	3674	712	4.24	0.590	alkyldihydroxyacetonephosphate synthase [EC:2.5.1.26]
+K00804	229.50	full	all	0.967363	1306	1156	2905	470	4.03	0.590	geranylgeranyl diphosphate synthase, type III [EC:2.5.1.1 2.5.1.10 2.5.1.29]
+K00805	57.57	full	all	1.000000	674	504	496	254	5.87	0.590	heptaprenyl diphosphate synthase component 1 [EC:2.5.1.30]
+K00806	331.80	domain	all	0.847593	9605	7819	1989	354	4.96	0.590	undecaprenyl diphosphate synthase [EC:2.5.1.31]
+K00817	287.43	full	all	0.923759	15568	13946	7188	581	14.45	0.590	histidinol-phosphate aminotransferase [EC:2.6.1.9]
+K00820	183.97	full	all	0.984977	14593	12738	8203	778	6.11	0.590	glutamine---fructose-6-phosphate transaminase (isomerizing) [EC:2.6.1.16]
+K00862	536.17	full	all	0.904884	416	365	849	504	2.26	0.590	erythritol kinase (D-erythritol 1-phosphate-forming) [EC:2.7.1.215]
+K00886	208.33	domain	all	0.930778	2130	1899	1226	586	3.65	0.590	polyphosphate glucokinase [EC:2.7.1.63]
+K00889	347.33	full	all	0.961918	4673	4480	19288	654	5.08	0.590	1-phosphatidylinositol-4-phosphate 5-kinase [EC:2.7.1.68]
+K00895	221.70	full	trim	0.932913	1528	1334	2795	922	3.52	0.590	diphosphate-dependent phosphofructokinase [EC:2.7.1.90]
+K00911	210.77	full	all	0.997053	2128	2042	7972	552	3.07	0.590	1D-myo-inositol-triphosphate 3-kinase [EC:2.7.1.127]
+K00913	212.63	full	all	0.989358	1969	1850	3754	456	4.45	0.590	inositol-1,3,4-trisphosphate 5/6-kinase / inositol-tetrakisphosphate 1-kinase [EC:2.7.1.159 2.7.1.134]
+K00915	256.83	domain	all	0.876686	1440	1377	4690	437	6.41	0.590	inositol-polyphosphate multikinase [EC:2.7.1.140 2.7.1.151]
+K00917	337.97	full	all	0.857995	719	585	754	321	3.83	0.590	tagatose 6-phosphate kinase [EC:2.7.1.144]
+K00920	302.83	domain	all	0.956911	1938	1481	3178	488	1.64	0.590	1-phosphatidylinositol-5-phosphate 4-kinase [EC:2.7.1.149]
+K00921	307.93	full	all	0.993122	2127	2099	20550	1608	5.03	0.590	1-phosphatidylinositol-3-phosphate 5-kinase [EC:2.7.1.150]
+K00922	993.37	full	all	0.971439	2313	1985	8474	1182	3.06	0.590	phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha/beta/delta [EC:2.7.1.153]
+K00923	897.40	full	all	0.993909	1750	1733	11112	1581	2.91	0.590	phosphatidylinositol-4-phosphate 3-kinase [EC:2.7.1.154]
+K00937	258.73	full	all	0.999845	7406	6467	5617	809	2.85	0.590	polyphosphate kinase [EC:2.7.4.1]
+K00940	143.10	domain	trim	0.927982	14569	11433	7120	303	12.33	0.590	nucleoside-diphosphate kinase [EC:2.7.4.6]
+K00944	354.97	domain	all	0.749316	1078	963	1445	318	1.97	0.589	nucleoside-triphosphate--adenylate kinase [EC:2.7.4.10]
+K00946	140.40	full	all	0.995565	6973	6218	3808	478	8.39	0.590	thiamine-monophosphate kinase [EC:2.7.4.16]
+K00948	64.03	full	all	0.998189	15258	11575	5946	409	5.39	0.590	ribose-phosphate pyrophosphokinase [EC:2.7.6.1]
+K00954	77.63	full	all	0.997538	9325	7311	1127	250	7.53	0.590	pantetheine-phosphate adenylyltransferase [EC:2.7.7.3]
+K00963	69.33	domain	all	0.567068	12248	9943	5018	486	5.67	0.590	UTP--glucose-1-phosphate uridylyltransferase [EC:2.7.7.9]
+K00965	37.30	full	all	0.936317	5659	4998	4912	540	9.24	0.590	UDPglucose--hexose-1-phosphate uridylyltransferase [EC:2.7.7.12]
+K00966	325.93	domain	all	0.838786	4531	4016	4758	501	5.89	0.590	mannose-1-phosphate guanylyltransferase [EC:2.7.7.13]
+K00967	208.10	domain	all	0.995953	1748	1608	4175	514	2.89	0.590	ethanolamine-phosphate cytidylyltransferase [EC:2.7.7.14]
+K00968	210.83	domain	all	0.973828	2454	2122	5231	474	4.16	0.590	choline-phosphate cytidylyltransferase [EC:2.7.7.15]
+K00971	237.00	domain	all	0.451153	4110	3649	3305	845	6.75	0.590	mannose-1-phosphate guanylyltransferase [EC:2.7.7.13]
+K00973	234.60	domain	all	0.912220	9861	8671	2371	657	8.44	0.590	glucose-1-phosphate thymidylyltransferase [EC:2.7.7.24]
+K00975	193.87	full	all	0.990099	8332	7033	3223	497	4.68	0.590	glucose-1-phosphate adenylyltransferase [EC:2.7.7.27]
+K00976	348.77	full	all	0.991186	578	568	3161	677	2.21	0.590	fucose-1-phosphate guanylyltransferase [EC:2.7.7.30]
+K00978	154.77	domain	all	0.998976	2258	1954	911	284	1.78	0.589	glucose-1-phosphate cytidylyltransferase [EC:2.7.7.33]
+K00980	123.47	domain	all	0.910033	1627	1359	525	189	4.25	0.590	glycerol-3-phosphate cytidylyltransferase [EC:2.7.7.39]
+K00991	254.50	full	all	0.757057	6667	5689	2919	359	7.64	0.590	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase [EC:2.7.7.60]
+K00992	188.27	full	all	0.968795	2938	2682	1283	307	4.63	0.590	N-acetyl-alpha-D-muramate 1-phosphate uridylyltransferase [EC:2.7.7.99]
+K00995	116.53	full	all	0.864010	10545	8378	7375	314	13.89	0.590	CDP-diacylglycerol---glycerol-3-phosphate 3-phosphatidyltransferase [EC:2.7.8.5]
+K00996	827.50	full	all	0.872059	62	27	544	476	0.85	0.590	undecaprenyl-phosphate galactose phosphotransferase [EC:2.7.8.6]
+K01001	114.97	full	trim	0.977820	1609	1499	3936	742	4.32	0.590	UDP-N-acetylglucosamine--dolichyl-phosphate N-acetylglucosaminephosphotransferase [EC:2.7.8.15]
+K01006	347.87	domain	all	0.998561	4150	3828	5562	1178	4.87	0.590	pyruvate, orthophosphate dikinase [EC:2.7.9.1]
+K01009	214.37	full	all	0.992248	155	132	348	248	1.76	0.591	L-glutamine-phosphate cytidylyltransferase [EC:2.7.7.103]
+K01082	181.57	domain	all	0.893911	6985	6026	4245	419	9.82	0.590	3'(2'), 5'-bisphosphate nucleotidase [EC:3.1.3.7]
+K01087	158.73	domain	trim	0.829974	4791	4278	5390	444	7.74	0.590	trehalose 6-phosphate phosphatase [EC:3.1.3.12]
+K01089	356.07	full	all	0.988563	2019	1670	1425	589	2.60	0.590	imidazoleglycerol-phosphate dehydratase / histidinol-phosphatase [EC:4.2.1.19 3.1.3.15]
+K01099	419.93	full	all	0.987669	1586	1554	8481	902	3.42	0.590	inositol polyphosphate 5-phosphatase INPP5B/F [EC:3.1.3.36]
+K01106	106.27	domain	all	0.994350	980	890	5921	459	2.39	0.590	inositol polyphosphate 5-phosphatase INPP5A [EC:3.1.3.56]
+K01107	189.70	full	all	0.999348	785	763	2038	531	2.76	0.590	inositol polyphosphate 1-phosphatase [EC:3.1.3.57]
+K01109	626.50	full	all	0.999622	1350	1321	5605	1075	2.24	0.590	inositol polyphosphate-4-phosphatase [EC:3.1.3.66]
+K01110	401.63	full	all	0.930048	1716	1454	8181	556	4.75	0.590	phosphatidylinositol-3,4,5-trisphosphate 3-phosphatase and dual-specificity protein phosphatase PTEN [EC:3.1.3.16 3.1.3.48 3.1.3.67]
+K01139	808.10	full	all	0.897398	9566	8018	5341	799	4.87	0.590	GTP diphosphokinase / guanosine-3',5'-bis(diphosphate) 3'-diphosphatase [EC:2.7.6.5 3.1.7.2]
+K01164	151.20	full	all	0.995249	1267	1257	7904	1007	7.80	0.590	ribonuclease P/MRP protein subunit POP1 [EC:3.1.26.5]
+K01208	522.33	full	all	0.720511	2276	2060	4749	638	6.91	0.590	cyclomaltodextrinase / maltogenic alpha-amylase / neopullulanase [EC:3.2.1.54 3.2.1.133 3.2.1.135]
+K01226	803.17	full	all	0.944471	1886	1520	1079	551	1.49	0.590	trehalose-6-phosphate hydrolase [EC:3.2.1.93]
+K01232	454.40	full	all	1.000000	913	694	671	442	0.93	0.590	maltose-6'-phosphate glucosidase [EC:3.2.1.122]
+K01236	429.83	full	all	0.982641	2828	2625	4549	786	4.64	0.590	maltooligosyltrehalose trehalohydrolase [EC:3.2.1.141]
+K01259	123.70	domain	all	0.898230	6102	5454	5174	445	9.41	0.590	proline iminopeptidase [EC:3.4.11.5]
+K01443	131.90	full	all	0.956528	7978	6954	6502	541	6.15	0.590	N-acetylglucosamine-6-phosphate deacetylase [EC:3.5.1.25]
+K01511	374.40	full	all	0.969051	1498	1440	3750	500	2.99	0.590	ectonucleoside triphosphate diphosphohydrolase 5/6 [EC:3.6.1.6]
+K01524	155.90	full	all	0.982059	11780	10198	4861	485	13.67	0.590	exopolyphosphatase / guanosine-5'-triphosphate,3'-diphosphate pyrophosphatase [EC:3.6.1.11 3.6.1.40]
+K01559	539.17	full	trim	0.952104	342	333	582	421	1.20	0.591	3-oxoisoapionate-4-phosphate transcarboxylase/hydrolase [EC:3.7.1.28]
+K01591	133.93	domain	all	0.972929	9550	8214	3127	473	11.36	0.590	orotidine-5'-phosphate decarboxylase [EC:4.1.1.23]
+K01601	308.27	full	trim	0.988587	1494	1276	1780	499	4.10	0.590	ribulose-bisphosphate carboxylase large chain [EC:4.1.1.39]
+K01602	37.90	domain	trim	0.997026	1580	1344	834	212	3.30	0.590	ribulose-bisphosphate carboxylase small chain [EC:4.1.1.39]
+K01609	314.47	domain	all	0.815458	7839	6986	2768	442	8.00	0.590	indole-3-glycerol phosphate synthase [EC:4.1.1.48]
+K01619	38.73	full	all	0.997669	8608	7281	3007	344	8.72	0.590	deoxyribose-phosphate aldolase [EC:4.1.2.4]
+K01621	304.47	full	all	0.998502	2881	2672	3096	1110	2.13	0.590	xylulose-5-phosphate/fructose-6-phosphate phosphoketolase [EC:4.1.2.9 4.1.2.22]
+K01622	102.90	full	all	0.998544	395	345	921	398	1.79	0.590	fructose 1,6-bisphosphate aldolase/phosphatase [EC:4.1.2.13 3.1.3.11]
+K01623	35.30	full	all	0.997071	5785	5107	4547	537	5.58	0.590	fructose-bisphosphate aldolase, class I [EC:4.1.2.13]
+K01624	58.67	full	all	0.856657	11357	9073	3384	608	11.43	0.590	fructose-bisphosphate aldolase, class II [EC:4.1.2.13]
+K01628	212.20	full	all	0.684446	3722	3025	2102	359	11.78	0.590	L-fuculose-phosphate aldolase [EC:4.1.2.17]
+K01629	163.37	full	all	0.994777	928	668	600	278	2.86	0.590	rhamnulose-1-phosphate aldolase [EC:4.1.2.19]
+K01634	371.70	full	all	0.996095	1888	1796	3984	677	3.26	0.590	sphinganine-1-phosphate aldolase [EC:4.1.2.27]
+K01635	240.37	full	all	0.966636	941	708	691	346	2.50	0.590	tagatose 1,6-diphosphate aldolase [EC:4.1.2.40]
+K01636	286.23	full	trim	0.940029	76	59	277	211	0.93	0.590	ribulose 1-phosphate aldolase [EC:4.1.2.-]
+K01656	775.47	full	all	0.927519	48	48	623	491	0.69	0.592	anthranilate synthase / indole-3-glycerol phosphate synthase [EC:4.1.3.27 4.1.1.48]
+K01662	357.40	full	all	0.999258	9914	8760	5496	1000	4.36	0.590	1-deoxy-D-xylulose-5-phosphate synthase [EC:2.2.1.7]
+K01663	373.80	full	all	0.962185	470	461	2049	928	1.50	0.590	imidazole glycerol-phosphate synthase [EC:4.3.2.10]
+K01671	316.20	full	all	0.857983	370	236	420	295	1.67	0.590	sulfofructosephosphate aldolase [EC:4.1.2.57]
+K01693	302.13	full	all	0.765771	6909	5672	1404	304	5.27	0.590	imidazoleglycerol-phosphate dehydratase [EC:4.2.1.19]
+K01728	176.10	full	all	0.951154	6088	5687	11971	502	10.03	0.590	pectate lyase [EC:4.2.2.2]
+K01731	725.23	full	all	0.986395	101	76	629	552	0.83	0.590	pectate disaccharide-lyase [EC:4.2.2.9]
+K01765	340.77	full	all	0.994949	206	199	1681	838	2.21	0.590	inositol-1,3,4-trisphosphate 5/6-kinase [EC:2.7.1.159]
+K01767	154.63	full	all	1.000000	75	72	303	161	1.18	0.590	S-methyl-1-thioxylulose 5-phosphate methylthiotransferase [EC:2.8.4.6]
+K01770	241.20	domain	all	0.705855	6576	5202	1634	285	5.40	0.590	2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase [EC:4.6.1.12]
+K01777	445.60	full	trim	0.814299	1396	1285	988	467	3.91	0.590	proline racemase [EC:5.1.1.4]
+K01783	250.37	full	all	0.956228	12234	9876	2884	420	10.44	0.590	ribulose-phosphate 3-epimerase [EC:5.1.3.1]
+K01788	94.10	full	all	0.961018	2345	1775	878	328	3.17	0.590	N-acylglucosamine-6-phosphate 2-epimerase [EC:5.1.3.9]
+K01792	176.50	full	all	0.985586	4258	3750	5275	560	8.75	0.590	glucose-6-phosphate 1-epimerase [EC:5.1.3.15]
+K01803	23.43	domain	all	0.953278	12753	10592	2761	400	9.07	0.590	triosephosphate isomerase (TIM) [EC:5.3.1.1]
+K01807	113.00	full	all	0.991950	8083	6561	4286	484	8.63	0.590	ribose 5-phosphate isomerase A [EC:5.3.1.6]
+K01808	178.93	domain	trim	0.929522	6863	5751	1317	240	6.17	0.590	ribose 5-phosphate isomerase B [EC:5.3.1.6]
+K01809	44.83	domain	all	0.957561	7622	6656	5395	551	13.23	0.590	mannose-6-phosphate isomerase [EC:5.3.1.8]
+K01810	179.10	domain	all	0.968182	11737	10261	7514	956	9.63	0.590	glucose-6-phosphate isomerase [EC:5.3.1.9]
+K01819	183.63	full	all	0.876025	895	517	306	164	3.36	0.590	galactose-6-phosphate isomerase [EC:5.3.1.26]
+K01823	40.63	full	all	0.769270	6645	5812	3397	371	13.27	0.590	isopentenyl-diphosphate Delta-isomerase [EC:5.3.3.2]
+K01858	67.13	full	all	1.000000	3970	3604	3517	641	3.98	0.590	myo-inositol-1-phosphate synthase [EC:5.5.1.4]
+K01948	2331.50	full	all	0.977950	544	532	2361	1498	0.69	0.589	carbamoyl-phosphate synthase (ammonia) [EC:6.3.4.16]
+K01954	2233.37	full	all	0.919753	39	39	3204	1593	0.75	0.592	carbamoyl-phosphate synthase [EC:6.3.5.5]
+K01955	1467.70	full	all	0.876187	11220	9944	7673	1219	5.20	0.590	carbamoyl-phosphate synthase large subunit [EC:6.3.5.5]
+K01956	527.50	domain	all	0.911553	10234	8817	3930	621	4.04	0.590	carbamoyl-phosphate synthase small subunit [EC:6.3.5.5]
+K01974	213.27	full	all	0.951128	1886	1678	2788	461	5.71	0.590	RNA 3'-terminal phosphate cyclase (ATP) [EC:6.5.1.4]
+K02000	410.70	domain	all	0.997379	5285	4399	2004	586	3.03	0.590	glycine betaine/proline transport system ATP-binding protein [EC:7.6.2.9]
+K02001	273.37	full	all	0.862814	5449	4461	6877	718	7.11	0.590	glycine betaine/proline transport system permease protein
+K02002	146.10	domain	trim	0.889256	8182	7021	4823	591	8.00	0.590	glycine betaine/proline transport system substrate-binding protein
+K02036	268.53	domain	all	0.994587	11084	8536	1924	373	3.46	0.590	phosphate transport system ATP-binding protein [EC:7.3.2.1]
+K02037	260.07	domain	all	0.952944	10224	8451	9474	722	11.17	0.590	phosphate transport system permease protein
+K02038	255.13	domain	all	0.953659	10211	8435	8916	538	10.05	0.590	phosphate transport system permease protein
+K02039	111.87	domain	all	0.976482	9125	7102	1998	362	15.16	0.590	phosphate transport system protein
+K02040	55.67	domain	all	0.994928	13325	11408	9306	488	30.03	0.590	phosphate transport system substrate-binding protein
+K02052	485.77	domain	all	0.427527	8210	7291	3309	488	4.26	0.590	putative spermidine/putrescine transport system ATP-binding protein
+K02053	246.10	domain	all	0.465980	9060	7720	4431	431	11.70	0.590	putative spermidine/putrescine transport system permease protein
+K02054	290.13	domain	all	0.393676	7601	6675	3703	551	11.15	0.590	putative spermidine/putrescine transport system permease protein
+K02055	187.83	domain	all	0.617725	9730	8557	3888	494	16.35	0.590	putative spermidine/putrescine transport system substrate-binding protein
+K02079	499.60	full	all	0.980746	293	209	477	377	1.33	0.589	N-acetylgalactosamine-6-phosphate deacetylase [EC:3.5.1.-]
+K02082	225.50	full	trim	0.998858	1070	875	728	391	2.23	0.590	D-galactosamine 6-phosphate deaminase/isomerase [EC:3.5.99.-]
+K02168	710.73	full	all	0.894899	3569	2991	2611	704	2.63	0.590	choline/glycine/proline betaine transport protein
+K02201	201.27	full	trim	0.546499	735	662	1359	290	4.47	0.590	pantetheine-phosphate adenylyltransferase [EC:2.7.7.3]
+K02227	92.17	domain	all	0.997809	5606	5021	3069	403	8.51	0.590	adenosylcobinamide-phosphate synthase [EC:6.3.1.10]
+K02231	36.47	domain	all	0.960248	4965	4339	3188	302	6.92	0.590	adenosylcobinamide kinase / adenosylcobinamide-phosphate guanylyltransferase [EC:2.7.1.156 2.7.7.62]
+K02398	24.73	domain	all	0.996016	3857	3015	923	164	19.63	0.590	negative regulator of flagellin synthesis FlgM
+K02406	135.00	full	all	0.951602	10362	8978	21009	513	15.04	0.590	flagellin
+K02444	265.47	full	all	0.860730	3640	2653	1100	351	5.88	0.590	DeoR family transcriptional regulator, glycerol-3-phosphate regulon repressor
+K02445	510.33	full	all	0.837033	2077	1412	1131	498	4.99	0.590	MFS transporter, OPA family, glycerol-3-phosphate transporter
+K02467	471.93	full	all	0.991992	430	252	403	322	0.82	0.590	arabinose 5-phosphate isomerase [EC:5.3.1.13]
+K02500	330.60	full	all	0.967913	9009	7567	2230	401	5.26	0.590	imidazole glycerol-phosphate synthase subunit HisF [EC:4.3.2.10]
+K02501	238.37	domain	all	0.921946	8790	7540	1996	354	5.20	0.590	imidazole glycerol-phosphate synthase subunit HisH [EC:4.3.2.10]
+K02523	343.23	domain	all	0.918317	5592	4675	1895	444	7.12	0.590	octaprenyl-diphosphate synthase [EC:2.5.1.90]
+K02556	97.97	full	all	0.999651	7368	5729	1072	390	11.44	0.590	chemotaxis protein MotA
+K02557	144.87	domain	all	0.973750	7348	6166	4062	381	11.68	0.590	chemotaxis protein MotB
+K02564	92.53	domain	trim	0.971908	7306	5998	3074	411	7.32	0.590	glucosamine-6-phosphate deaminase [EC:3.5.99.6]
+K02657	156.00	domain	trim	0.901524	1244	721	491	218	2.93	0.590	twitching motility two-component system response regulator PilG
+K02658	154.07	domain	all	0.811016	1584	1171	875	327	8.43	0.590	twitching motility two-component system response regulator PilH
+K02659	106.40	domain	trim	0.942235	1087	918	696	263	10.92	0.590	twitching motility protein PilI
+K02660	504.53	domain	all	0.920479	1309	1172	3738	734	6.04	0.590	twitching motility protein PilJ
+K02669	478.70	domain	all	0.842247	5305	4560	3857	464	5.09	0.590	twitching motility protein PilT
+K02670	487.90	domain	all	0.998730	2288	1974	1422	453	1.46	0.590	twitching motility protein PilU
+K02819	638.97	domain	all	0.962005	1684	1257	1464	692	2.54	0.591	trehalose PTS system EIIBC or EIIBCA component [EC:2.7.1.201]
+K02851	235.43	full	all	0.970168	5270	4315	5710	521	9.19	0.590	UDP-GlcNAc:undecaprenyl-phosphate/decaprenyl-phosphate GlcNAc-1-phosphate transferase [EC:2.7.8.33 2.7.8.35]
+K02858	352.30	domain	all	0.238044	2672	2079	1792	382	6.81	0.590	3,4-dihydroxy 2-butanone 4-phosphate synthase [EC:4.1.99.12]
+K03077	226.93	domain	trim	0.962052	3651	2834	980	324	5.46	0.590	L-ribulose-5-phosphate 4-epimerase [EC:5.1.3.4]
+K03078	198.90	full	all	0.998439	1105	642	386	216	1.18	0.589	3-dehydro-L-gulonate-6-phosphate decarboxylase [EC:4.1.1.85]
+K03079	143.80	full	trim	0.935752	1725	1287	1097	328	11.70	0.590	L-ribulose-5-phosphate 3-epimerase [EC:5.1.3.22]
+K03084	1374.13	full	all	0.991080	516	507	2838	1494	1.34	0.589	phosphatidylinositol-3,4,5-trisphosphate 5-phosphatase 1 [EC:3.1.3.86]
+K03103	217.83	full	all	0.991285	1882	1841	6082	570	8.26	0.590	multiple inositol-polyphosphate phosphatase / 2,3-bisphosphoglycerate 3-phosphatase [EC:3.1.3.62 3.1.3.80]
+K03146	370.53	full	all	0.999005	540	502	998	434	1.36	0.589	cysteine-dependent adenosine diphosphate thiazole synthase [EC:2.4.2.60]
+K03270	158.43	full	all	0.975677	4230	3460	710	236	4.57	0.590	3-deoxy-D-manno-octulosonate 8-phosphate phosphatase (KDO 8-P phosphatase) [EC:3.1.3.45]
+K03271	129.40	full	all	0.873175	4975	3871	1770	319	10.16	0.590	D-sedoheptulose 7-phosphate isomerase [EC:5.3.1.28]
+K03272	373.43	full	all	0.998077	2786	2345	2449	642	3.18	0.590	D-beta-D-heptose 7-phosphate kinase / D-beta-D-heptose 1-phosphate adenosyltransferase [EC:2.7.1.167 2.7.7.70]
+K03273	157.63	domain	trim	0.972790	4258	3589	1593	372	9.16	0.590	D-glycero-D-manno-heptose 1,7-bisphosphate phosphatase [EC:3.1.3.82 3.1.3.83]
+K03294	458.53	domain	all	0.722877	11386	10049	7181	617	12.22	0.590	basic amino acid/polyamine antiporter, APA family
+K03301	117.40	full	all	0.998965	1779	1453	4197	530	9.93	0.590	ATP:ADP antiporter, AAA family
+K03306	372.53	full	all	0.797714	8327	7047	4199	484	6.25	0.590	inorganic phosphate transporter, PiT family
+K03313	54.40	full	all	0.999569	5276	4642	3896	506	3.22	0.590	Na+:H+ antiporter, NhaA family
+K03314	372.67	full	all	1.000000	1226	922	821	510	0.88	0.590	Na+:H+ antiporter, NhaB family
+K03315	193.47	full	all	0.945338	3082	2646	1804	550	3.29	0.590	Na+:H+ antiporter, NhaC family
+K03316	428.00	domain	all	0.744357	2549	2292	3154	727	11.08	0.590	Na+:H+ antiporter
+K03324	174.13	domain	all	0.997668	4509	3865	3461	669	9.42	0.590	phosphate:Na+ symporter
+K03343	538.13	full	all	0.971296	291	269	694	452	1.42	0.589	putrescine oxidase [EC:1.4.3.10]
+K03386	221.23	domain	all	0.520416	5979	4616	2616	296	4.33	0.590	peroxiredoxin 2/4 [EC:1.11.1.24]
+K03387	350.10	domain	all	0.991371	3148	2602	1059	523	1.40	0.591	NADH-dependent peroxiredoxin subunit F [EC:1.8.1.-]
+K03406	58.73	domain	all	0.777292	56055	51638	61932	522	14.94	0.590	methyl-accepting chemotaxis protein
+K03407	509.20	domain	all	0.900598	8186	7528	15868	777	9.19	0.590	two-component system, chemotaxis family, sensor kinase CheA [EC:2.7.13.3]
+K03408	109.27	full	all	0.821613	10932	8889	13643	333	45.95	0.590	purine-binding chemotaxis protein CheW
+K03409	50.70	domain	trim	0.976978	1552	1283	1115	347	13.03	0.590	chemotaxis protein CheX
+K03410	113.40	domain	trim	0.921473	2037	1697	1766	524	6.62	0.590	chemotaxis protein CheC
+K03411	49.50	full	all	0.991414	3333	2830	1193	234	6.79	0.590	chemotaxis protein CheD [EC:3.5.1.44]
+K03412	206.77	domain	all	0.871905	8635	7619	4528	620	12.15	0.590	two-component system, chemotaxis family, protein-glutamate methylesterase/glutaminase [EC:3.1.1.61 3.5.1.44]
+K03413	135.00	domain	all	0.670325	12091	8970	2255	251	24.00	0.590	two-component system, chemotaxis family, chemotaxis protein CheY
+K03414	48.80	full	all	0.998946	2517	1899	1389	320	6.24	0.590	chemotaxis protein CheZ
+K03415	170.93	domain	all	0.995418	3919	3057	1453	465	4.11	0.590	two-component system, chemotaxis family, chemotaxis protein CheV
+K03447	530.33	full	all	0.962951	623	599	1827	539	2.39	0.591	MFS transporter, OPA family, solute carrier family 37 (glycerol-3-phosphate transporter), member 3
+K03455	678.13	full	trim	0.836089	2489	2237	3886	1045	4.86	0.590	K+:H+ antiporter
+K03463	-	-	-	-	1	1	545	545	0.39	0.595	labda-7,13-dienyl diphosphate synthase [EC:5.5.1.30]
+K03472	486.53	full	all	0.995800	1459	1077	587	340	0.78	0.590	D-erythrose 4-phosphate dehydrogenase [EC:1.2.1.72]
+K03473	281.07	full	all	0.999658	1744	1465	959	418	2.24	0.590	erythronate-4-phosphate dehydrogenase [EC:1.1.1.290]
+K03474	92.37	full	all	0.999778	5281	4501	1128	417	4.45	0.590	pyridoxine 5-phosphate synthase [EC:2.6.99.2]
+K03476	366.47	full	all	1.000000	791	443	411	354	0.73	0.588	L-ascorbate 6-phosphate lactonase [EC:3.1.1.-]
+K03485	350.57	full	all	0.996255	639	404	474	315	1.69	0.590	LacI family transcriptional regulator, trehalose operon repressor
+K03486	213.83	full	all	0.977402	1247	928	501	239	2.96	0.590	GntR family transcriptional regulator, trehalose operon transcriptional repressor
+K03526	90.67	full	all	0.999646	8620	7056	3281	447	2.44	0.590	(E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase [EC:1.17.7.1 1.17.7.3]
+K03527	47.20	full	all	0.944075	8931	7396	4890	464	8.11	0.590	4-hydroxy-3-methylbut-2-en-1-yl diphosphate reductase [EC:1.17.7.4]
+K03537	50.37	full	all	0.986105	1630	1440	1636	224	9.14	0.590	ribonuclease P/MRP protein subunit POP5 [EC:3.1.26.5]
+K03539	31.13	domain	all	0.986129	1670	1558	4537	443	10.59	0.590	ribonuclease P/MRP protein subunit RPP1 [EC:3.1.26.5]
+K03564	157.07	full	all	0.939718	11522	9818	2898	281	11.83	0.590	thioredoxin-dependent peroxiredoxin [EC:1.11.1.24]
+K03606	549.73	full	all	0.979321	654	495	783	468	1.77	0.590	undecaprenyl-phosphate glucose phosphotransferase [EC:2.7.8.31]
+K03621	89.23	domain	all	0.999026	6944	5642	1733	432	4.44	0.590	phosphate acyltransferase [EC:2.3.1.274]
+K03637	55.37	full	all	0.848254	7763	6476	2993	319	7.70	0.590	cyclic pyranopterin monophosphate synthase [EC:4.6.1.17]
+K03692	636.20	full	all	0.992806	219	207	925	731	1.07	0.591	glucosylglycerol-phosphate synthase [EC:2.4.1.213]
+K03708	94.80	full	all	1.000000	1489	1002	388	185	2.01	0.591	transcriptional regulator of stress and heat shock response
+K03731	1199.13	full	all	1.000000	18	14	786	770	0.58	0.592	trehalose 6-phosphate phosphorylase [EC:2.4.1.216]
+K03756	458.70	full	all	1.000000	623	409	833	448	0.89	0.589	putrescine:ornithine antiporter
+K03757	637.53	full	all	0.993827	362	164	569	440	0.83	0.591	cadaverine:lysine antiporter
+K03758	344.33	full	trim	0.997796	3100	2266	1212	558	2.25	0.590	arginine:ornithine antiporter / lysine permease
+K03759	470.37	full	all	0.954060	372	204	619	442	1.22	0.590	arginine:agmatine antiporter
+K03762	450.50	full	all	0.863816	6097	4951	2692	601	6.75	0.590	MFS transporter, MHS family, proline/betaine transporter
+K03781	80.90	domain	all	0.999608	12790	11484	6761	684	6.07	0.590	catalase [EC:1.11.1.6]
+K03782	528.33	full	all	0.999887	4923	4444	2615	1378	1.50	0.591	catalase-peroxidase [EC:1.11.1.21]
+K04042	335.10	full	all	0.992964	8045	6994	2992	675	5.89	0.590	bifunctional UDP-N-acetylglucosamine pyrophosphorylase / glucosamine-1-phosphate N-acetyltransferase [EC:2.7.7.23 2.3.1.157]
+K04063	54.47	full	all	0.997248	9479	7645	883	202	10.04	0.590	lipoyl-dependent peroxiredoxin [EC:1.11.1.28]
+K04068	113.50	full	all	0.958033	3393	2649	1342	258	7.43	0.590	anaerobic ribonucleoside-triphosphate reductase activating protein [EC:1.97.1.4]
+K04120	1053.60	full	all	0.929150	395	387	2196	800	1.11	0.590	ent-copalyl diphosphate synthase [EC:5.5.1.13]
+K04288	500.60	full	all	0.938914	578	470	1628	546	7.15	0.590	sphingosine 1-phosphate receptor 1
+K04290	567.30	full	all	0.982804	704	651	1304	548	3.77	0.590	sphingosine 1-phosphate receptor 3
+K04292	479.23	full	all	0.970476	495	434	943	386	2.86	0.590	sphingosine 1-phosphate receptor 2
+K04293	490.57	full	all	0.990312	515	469	1580	572	2.46	0.590	sphingosine 1-phosphate receptor 4
+K04295	504.37	full	all	0.965614	586	542	1307	508	4.64	0.590	sphingosine 1-phosphate receptor 5
+K04340	575.23	full	all	0.829630	10	10	401	346	0.70	0.588	scyllo-inosamine-4-phosphate amidinotransferase 1 [EC:2.1.4.2]
+K04341	246.20	full	all	1.000000	5	5	607	365	0.83	0.589	dTDP-dihydrostreptose-streptidine-6-phosphate dihydrostreptosyltransferase [EC:2.4.2.27]
+K04564	40.90	domain	all	0.999335	14212	11278	4714	333	8.95	0.590	superoxide dismutase, Fe-Mn family [EC:1.15.1.1]
+K04565	89.03	domain	all	0.741865	6994	5949	4748	309	15.07	0.590	superoxide dismutase, Cu-Zn family [EC:1.15.1.1]
+K04569	190.63	domain	all	0.984080	1069	1019	2323	377	4.51	0.590	copper chaperone for superoxide dismutase
+K04716	483.60	full	all	0.926020	930	898	1983	590	2.88	0.590	sphingosine-1-phosphate phosphatase 1 [EC:3.1.3.-]
+K04717	464.17	domain	trim	0.933163	544	525	1516	439	2.51	0.590	sphingosine-1-phosphate phosphotase 2 [EC:3.1.3.-]
+K04720	319.77	domain	trim	0.843353	1536	1382	1831	454	5.27	0.590	threonine-phosphate decarboxylase [EC:4.1.1.81]
+K04756	78.77	full	all	1.000000	1363	1046	450	240	2.87	0.590	lipoyl-dependent peroxiredoxin subunit D [EC:1.11.1.28]
+K04765	308.97	domain	all	0.757644	3750	3223	1896	365	3.95	0.590	nucleoside triphosphate diphosphatase [EC:3.6.1.9]
+K04769	124.93	full	all	0.996400	914	694	260	180	1.22	0.590	AbrB family transcriptional regulator, stage V sporulation protein T
+K04958	4395.13	full	all	0.914485	1001	985	12183	2880	2.62	0.590	inositol 1,4,5-triphosphate receptor type 1
+K04959	4829.67	full	all	0.967146	513	504	4993	2687	0.58	0.588	inositol 1,4,5-triphosphate receptor type 2
+K04960	3848.37	full	all	0.961697	543	529	9804	2669	3.17	0.590	inositol 1,4,5-triphosphate receptor type 3
+K05020	680.47	full	trim	0.489740	2817	2466	1835	584	4.08	0.590	glycine betaine transporter
+K05032	2687.97	full	all	0.957994	578	571	4872	1650	1.31	0.590	ATP-binding cassette subfamily C (CFTR/MRP) member 8
+K05033	2461.10	full	all	0.739672	799	768	6543	2292	2.62	0.590	ATP-binding cassette subfamily C (CFTR/MRP) member 9
+K05040	892.77	domain	trim	0.940279	615	575	3167	775	2.59	0.590	solute carrier family 6 (neurotransmitter transporter, L-proline) member 7
+K05245	591.40	full	all	0.996255	247	134	577	508	0.86	0.591	L-carnitine/gamma-butyrobetaine antiporter
+K05285	186.27	full	all	0.997563	1240	1231	5783	1115	4.78	0.590	GPI ethanolamine phosphate transferase 1 [EC:2.7.-.-]
+K05287	36.20	full	all	0.984697	1219	1126	2123	366	8.05	0.590	GPI ethanolamine phosphate transferase 2/3 subunit F
+K05288	501.23	full	all	0.972989	1283	1271	8501	1203	5.94	0.590	GPI ethanolamine phosphate transferase 3 subunit O [EC:2.7.-.-]
+K05298	647.47	full	all	0.988095	546	509	901	431	0.77	0.588	glyceraldehyde-3-phosphate dehydrogenase (NADP+) (phosphorylating) [EC:1.2.1.13]
+K05310	475.90	full	all	0.990314	1155	1145	6269	950	3.38	0.590	ethanolamine phosphate transferase 2 subunit G [EC:2.7.-.-]
+K05342	922.30	full	all	0.859155	188	183	1357	777	1.15	0.589	alpha,alpha-trehalose phosphorylase [EC:2.4.1.64]
+K05352	356.60	full	all	0.934568	360	201	445	341	1.38	0.589	ribitol-5-phosphate 2-dehydrogenase (NADP+) [EC:1.1.1.405]
+K05353	686.40	full	all	1.000000	30	27	449	347	0.44	0.588	putrescine N-methyltransferase [EC:2.1.1.53]
+K05355	425.23	domain	trim	0.931946	216	209	1262	484	1.83	0.590	hexaprenyl diphosphate synthase [EC:2.5.1.82 2.5.1.83]
+K05356	442.13	full	all	0.988761	486	450	1025	453	1.68	0.590	all-trans-nonaprenyl-diphosphate synthase [EC:2.5.1.84 2.5.1.85]
+K05527	72.70	domain	all	0.606383	3901	2944	582	158	5.68	0.590	BolA family transcriptional regulator, general stress-responsive regulator
+K05537	987.87	full	all	1.000000	3	3	446	446	0.39	0.592	mannosylphosphate transferase [EC:2.7.8.-]
+K05558	71.97	full	all	0.971835	373	346	337	145	2.16	0.590	pyridoxamine 5'-phosphate oxidase family protein
+K05559	1056.50	full	all	0.990815	1447	1319	1782	925	1.81	0.591	multicomponent K+:H+ antiporter subunit A
+K05560	144.80	full	all	0.993740	1458	1042	316	167	2.01	0.590	multicomponent K+:H+ antiporter subunit C
+K05561	518.90	full	all	0.998412	1423	1263	1252	543	1.80	0.590	multicomponent K+:H+ antiporter subunit D
+K05562	150.37	full	trim	0.990926	1451	1222	411	174	3.41	0.590	multicomponent K+:H+ antiporter subunit E
+K05563	97.93	full	trim	0.982369	1487	1066	179	91	2.50	0.626	multicomponent K+:H+ antiporter subunit F
+K05564	120.53	full	all	0.989697	1444	1172	441	173	4.40	0.590	multicomponent K+:H+ antiporter subunit G
+K05565	848.13	full	all	0.543827	2516	2284	4716	962	3.50	0.590	multicomponent Na+:H+ antiporter subunit A
+K05566	91.53	full	trim	0.400182	2605	2150	1298	235	11.88	0.590	multicomponent Na+:H+ antiporter subunit B
+K05567	125.13	full	all	0.695822	3838	3153	1498	262	8.41	0.590	multicomponent Na+:H+ antiporter subunit C
+K05568	392.20	domain	all	0.806441	4831	4315	4794	566	7.88	0.590	multicomponent Na+:H+ antiporter subunit D
+K05569	126.77	full	all	0.672125	3627	3073	1720	294	17.85	0.590	multicomponent Na+:H+ antiporter subunit E
+K05570	83.83	domain	all	0.731180	3371	2779	625	165	15.36	0.590	multicomponent Na+:H+ antiporter subunit F
+K05571	105.97	full	trim	0.751239	3660	3091	1086	175	11.20	0.590	multicomponent Na+:H+ antiporter subunit G
+K05665	2196.47	full	all	0.409501	2243	2230	17685	1777	4.58	0.590	ATP-binding cassette, subfamily C (CFTR/MRP), member 1 [EC:7.6.2.3]
+K05666	2206.13	full	trim	0.934000	595	588	3694	1633	2.66	0.590	ATP-binding cassette, subfamily C (CFTR/MRP), member 2
+K05667	2411.77	full	all	0.719709	801	798	6637	1573	1.91	0.590	ATP-binding cassette, subfamily C (CFTR/MRP), member 3
+K05668	1932.60	domain	all	0.789171	978	946	7316	1526	2.10	0.590	ATP-binding cassette, subfamily C (CFTR/MRP), member 5
+K05669	2232.27	full	all	0.972291	336	333	3579	1648	0.88	0.590	ATP-binding cassette, subfamily C (CFTR/MRP), member 6
+K05670	1723.27	domain	trim	0.893689	267	259	2262	1293	1.36	0.591	ATP-binding cassette, subfamily C (CFTR/MRP), member 13
+K05671	2019.40	full	all	0.967272	143	142	2582	1385	0.91	0.590	ATP-binding cassette, subfamily C (CFTR/MRP), member 11
+K05672	1937.37	full	all	0.875808	472	470	6291	1596	2.94	0.590	ATP-binding cassette, subfamily C (CFTR/MRP), member 12
+K05673	1494.90	full	all	0.902230	3357	3337	22820	2055	5.01	0.590	ATP-binding cassette, subfamily C (CFTR/MRP), member 4
+K05674	1513.53	domain	all	0.961403	1070	1062	6775	1535	2.15	0.590	ATP-binding cassette, subfamily C (CFTR/MRP), member 10
+K05780	230.37	domain	all	0.997092	1433	1205	803	246	1.31	0.589	alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnL [EC:2.7.8.37]
+K05813	322.73	domain	all	0.932187	3977	3381	1799	523	9.93	0.590	sn-glycerol 3-phosphate transport system substrate-binding protein
+K05814	342.10	full	all	0.717365	3710	2989	999	386	4.10	0.590	sn-glycerol 3-phosphate transport system permease protein
+K05815	321.80	domain	all	0.728337	3771	3023	1091	321	3.29	0.590	sn-glycerol 3-phosphate transport system permease protein
+K05816	530.97	full	all	0.393058	3037	2538	1316	413	1.59	0.591	sn-glycerol 3-phosphate transport system ATP-binding protein [EC:7.6.2.10]
+K05845	109.50	domain	trim	0.713962	7025	5833	2824	592	13.82	0.590	osmoprotectant transport system substrate-binding protein
+K05846	175.50	domain	all	0.776785	11383	9241	4953	521	10.76	0.590	osmoprotectant transport system permease protein
+K05847	362.80	domain	all	0.966208	6489	5396	2408	544	3.74	0.590	osmoprotectant transport system ATP-binding protein [EC:7.6.2.9]
+K05874	634.57	domain	all	0.526048	3183	2669	2211	636	3.59	0.590	methyl-accepting chemotaxis protein I, serine sensor receptor
+K05875	645.27	full	trim	0.836624	958	740	986	631	1.99	0.590	methyl-accepting chemotaxis protein II, aspartate sensor receptor
+K05876	611.40	domain	all	0.985436	634	489	836	526	1.84	0.589	methyl-accepting chemotaxis protein III, ribose and galactose sensor receptor
+K05877	725.03	full	all	0.919358	368	286	613	536	1.35	0.590	methyl-accepting chemotaxis protein IV, peptide sensor receptor
+K06041	153.27	domain	all	0.928003	5894	4899	1415	421	3.65	0.590	arabinose-5-phosphate isomerase [EC:5.3.1.13]
+K06123	238.10	domain	all	0.975908	296	293	965	425	4.12	0.590	1-acylglycerone phosphate reductase [EC:1.1.1.101]
+K06140	90.90	domain	trim	0.975981	2774	2119	1054	335	11.10	0.590	regulator of nucleoside diphosphate kinase
+K06144	123.80	full	all	0.998358	709	306	188	111	1.06	0.591	universal stress protein B
+K06149	118.97	domain	trim	0.928154	1809	1099	448	197	5.27	0.590	universal stress protein A
+K06162	137.03	full	all	0.999162	2056	1789	1230	556	5.26	0.590	alpha-D-ribose 1-methylphosphonate 5-triphosphate diphosphatase [EC:3.6.1.63]
+K06163	197.83	full	all	1.000000	1436	1168	640	290	1.04	0.591	alpha-D-ribose 1-methylphosphonate 5-phosphate C-P lyase [EC:4.7.1.1]
+K06164	189.23	full	all	1.000000	1451	1255	1129	395	1.63	0.590	alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnI [EC:2.7.8.37]
+K06165	134.80	full	all	0.845854	1460	1223	962	365	4.35	0.590	alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnH [EC:2.7.8.37]
+K06166	58.40	full	all	0.997878	1413	1178	557	213	5.66	0.590	alpha-D-ribose 1-methylphosphonate 5-triphosphate synthase subunit PhnG [EC:2.7.8.37]
+K06167	153.80	full	all	0.987307	3400	2969	1185	313	5.60	0.590	phosphoribosyl 1,2-cyclic phosphate phosphodiesterase [EC:3.1.4.55]
+K06215	97.97	full	all	0.999436	4366	3546	1247	367	2.09	0.589	pyridoxal 5'-phosphate synthase pdxS subunit [EC:4.3.3.6]
+K06217	212.43	full	all	0.997477	9077	7344	3009	487	3.68	0.590	phosphate starvation-inducible protein PhoH and related proteins
+K06267	97.03	domain	all	0.999120	575	572	4876	945	5.91	0.590	hyaluronan-mediated motility receptor
+K06284	94.67	domain	all	0.956961	1810	1198	433	149	5.20	0.590	AbrB family transcriptional regulator, transcriptional pleiotropic regulator of transition state genes
+K06287	206.13	full	all	0.806565	9454	8179	3140	491	12.25	0.590	nucleoside triphosphate pyrophosphatase [EC:3.6.1.-]
+K06372	46.77	domain	trim	0.769739	270	175	126	60	8.44	0.931	antagonist of SinR
+K06654	361.37	full	all	1.000000	20	20	584	328	0.95	0.589	phosphate system cyclin PHO80
+K06658	-	-	-	-	2	2	317	314	0.43	0.592	phosphate system positive regulatory protein PHO4
+K06720	80.90	full	all	0.997290	1565	1293	414	164	2.86	0.591	L-ectoine synthase [EC:4.2.1.108]
+K06765	1842.13	domain	all	0.934323	460	455	5638	1555	1.72	0.590	deleted in colorectal carcinoma
+K06859	106.17	full	all	0.998878	512	447	589	312	6.44	0.590	glucose-6-phosphate isomerase, archaeal [EC:5.3.1.9]
+K06863	242.17	full	all	1.000000	494	435	659	363	1.73	0.589	5-formaminoimidazole-4-carboxamide-1-(beta)-D-ribofuranosyl 5'-monophosphate synthetase [EC:6.3.4.23]
+K06896	149.17	full	all	0.993737	586	482	866	282	2.95	0.590	maltose 6'-phosphate phosphatase [EC:3.1.3.90]
+K06897	88.73	full	all	0.996957	1612	1484	2192	486	7.14	0.590	7,8-dihydropterin-6-yl-methyl-4-(beta-D-ribofuranosyl)aminobenzene 5'-phosphate synthase [EC:2.5.1.105]
+K06949	94.87	domain	all	0.999517	9552	8279	4241	425	6.09	0.590	ribosome biogenesis GTPase / thiamine phosphate phosphatase [EC:3.6.1.- 3.1.3.100]
+K06981	105.43	full	all	1.000000	748	696	1337	320	4.07	0.590	isopentenyl phosphate kinase [EC:2.7.4.26]
+K06984	145.77	full	all	1.000000	691	645	1187	541	6.10	0.590	beta-ribofuranosylaminobenzene 5'-phosphate synthase [EC:2.4.2.54]
+K07017	255.00	full	trim	0.941164	579	501	875	347	5.32	0.590	ferri-bacillibactin esterase [EC:3.1.-.-]
+K07031	208.90	full	all	0.946294	771	666	896	403	4.63	0.590	D-glycero-alpha-D-manno-heptose-7-phosphate kinase [EC:2.7.1.168]
+K07053	133.97	full	all	0.957710	4945	4398	2974	395	7.66	0.590	3',5'-nucleoside bisphosphate phosphatase [EC:3.1.3.97]
+K07094	268.93	full	all	0.989390	741	571	416	230	2.11	0.590	heptaprenylglyceryl phosphate synthase [EC:2.5.1.-]
+K07106	176.63	domain	all	0.997599	4376	3745	3564	680	7.53	0.590	N-acetylmuramic acid 6-phosphate etherase [EC:4.2.1.126]
+K07144	99.20	full	all	1.000000	323	312	581	236	4.65	0.590	5-(aminomethyl)-3-furanmethanol phosphate kinase [EC:2.7.4.31]
+K07217	220.67	full	trim	0.992708	2320	1927	990	340	3.94	0.590	manganese catalase [EC:1.11.1.6]
+K07221	69.73	full	all	0.999299	1596	1427	3076	448	11.24	0.590	phosphate-selective porin OprO and OprP
+K07228	91.77	domain	all	0.992209	1451	1099	395	180	4.00	0.590	K+:H+ antiporter subunit KhtT
+K07242	82.50	full	all	0.996997	186	163	469	187	3.21	0.590	putative multicomponent Na+:H+ antiporter subunit B
+K07281	229.73	full	trim	0.634602	58	44	404	240	2.07	0.590	1L-myo-inositol 1-phosphate cytidylyltransferase [EC:2.7.7.74]
+K07300	75.93	domain	all	0.995965	5489	4826	8209	570	7.31	0.590	Ca2+:H+ antiporter
+K07301	190.60	domain	all	0.830235	6032	5408	3061	524	12.79	0.590	cation:H+ antiporter
+K07324	340.37	full	all	0.700855	27	18	225	196	0.76	0.592	archaeal flagellin FlaA
+K07325	44.80	full	all	0.956760	738	681	2144	248	5.23	0.590	archaeal flagellin FlaB
+K07570	128.07	domain	trim	0.944536	1102	694	340	156	3.40	0.590	general stress protein 13
+K07589	122.97	domain	all	0.984230	896	536	185	122	1.48	0.590	D-erythro-7,8-dihydroneopterin triphosphate epimerase [EC:5.1.99.7]
+K07636	327.73	domain	all	0.534254	7821	6889	7617	521	13.23	0.590	two-component system, OmpR family, phosphate regulon sensor histidine kinase PhoR [EC:2.7.13.3]
+K07657	305.63	domain	all	0.810573	4798	3330	1558	332	10.26	0.590	two-component system, OmpR family, phosphate regulon response regulator PhoB
+K07659	337.57	domain	all	0.654346	3716	2275	1111	335	6.63	0.590	two-component system, OmpR family, phosphate regulon response regulator OmpR
+K07665	325.60	full	all	0.903911	3238	2286	650	240	4.02	0.590	two-component system, OmpR family, copper resistance phosphate regulon response regulator CusR
+K07692	267.17	full	all	0.844967	761	573	568	266	5.89	0.590	two-component system, NarL family, response regulator DegU
+K07756	227.40	full	all	0.987556	2167	1949	9711	481	3.74	0.590	inositol-hexakisphosphate 5-kinase [EC:2.7.4.21]
+K07766	99.27	full	all	0.990396	3582	2771	3469	242	5.36	0.590	diphosphoinositol-polyphosphate diphosphatase [EC:3.6.1.52]
+K07783	490.60	full	trim	0.856270	1237	769	881	443	2.79	0.590	MFS transporter, OPA family, sugar phosphate sensor protein UhpC
+K07784	524.30	full	all	0.998435	635	320	564	464	1.06	0.590	MFS transporter, OPA family, hexose phosphate transport protein UhpT
+K07991	59.27	full	all	0.992823	458	419	1313	273	7.52	0.590	archaeal preflagellin peptidase FlaK [EC:3.4.23.52]
+K08093	181.03	domain	all	0.767233	1173	956	659	326	7.95	0.590	3-hexulose-6-phosphate synthase [EC:4.1.2.43]
+K08134	942.17	full	all	0.864299	647	626	4251	841	2.73	0.590	procollagen-proline 3-dioxygenase 1 [EC:1.14.11.7]
+K08168	276.43	full	all	0.969639	718	561	1010	482	3.98	0.590	MFS transporter, DHA2 family, metal-tetracycline-proton antiporter
+K08171	417.57	full	all	0.985899	773	718	1346	578	3.10	0.590	MFS transporter, OPA family, solute carrier family 37 (glycerol-6-phosphate transporter), member 4
+K08176	332.80	full	all	0.986478	2701	2511	5619	629	3.85	0.590	MFS transporter, PHS family, inorganic phosphate transporter
+K08177	225.80	domain	trim	0.976514	3033	2510	2281	520	8.82	0.590	MFS transporter, OFA family, oxalate/formate antiporter
+K08193	440.80	domain	all	0.300530	3594	3481	8590	760	7.61	0.590	MFS transporter, ACS family, solute carrier family 17 (sodium-dependent inorganic phosphate cotransporter), other
+K08197	427.53	full	all	0.975509	247	239	2235	1126	2.37	0.590	MFS transporter, SIT family, siderophore-iron:H+ symporter
+K08225	304.60	full	all	0.987295	649	480	783	417	3.25	0.590	MFS transporter, ENTS family, enterobactin (siderophore) exporter
+K08302	391.57	domain	trim	0.697784	1166	838	721	296	2.90	0.590	tagatose 1,6-diphosphate aldolase GatY/KbaY [EC:4.1.2.40]
+K08310	101.73	domain	all	0.964431	1714	1265	488	202	4.98	0.590	dihydroneopterin triphosphate diphosphatase [EC:3.6.1.67]
+K08311	75.47	domain	all	0.916654	4348	3124	1133	285	5.85	0.590	putative (di)nucleoside polyphosphate hydrolase [EC:3.6.1.-]
+K08313	363.27	full	all	0.695810	457	319	301	220	1.26	0.589	fructose-6-phosphate aldolase 1 [EC:4.1.2.-]
+K08314	364.90	full	all	0.917693	326	178	238	220	1.11	0.590	fructose-6-phosphate aldolase 2 [EC:4.1.2.-]
+K08591	72.47	full	all	0.997392	7282	5947	2980	321	9.51	0.590	acyl phosphate:glycerol-3-phosphate acyltransferase [EC:2.3.1.275]
+K08636	829.77	domain	all	0.927192	552	524	2499	812	6.74	0.590	phosphate-regulating neutral endopeptidase [EC:3.4.24.-]
+K08681	81.33	full	all	0.997026	3735	3189	2211	293	3.96	0.590	pyridoxal 5'-phosphate synthase pdxT subunit [EC:4.3.3.6]
+K08726	357.03	full	all	0.786907	760	752	3128	660	5.10	0.590	soluble epoxide hydrolase / lipid-phosphate phosphatase [EC:3.3.2.10 3.1.3.76]
+K08963	273.27	full	all	0.981586	5015	4580	3542	506	4.54	0.590	methylthioribose-1-phosphate isomerase [EC:5.3.1.23]
+K08964	134.13	domain	all	0.831106	2687	2308	2139	327	4.51	0.590	methylthioribulose-1-phosphate dehydratase [EC:4.2.1.109]
+K08965	417.07	full	all	0.996037	450	380	568	404	1.38	0.590	2,3-diketo-5-methylthiopentyl-1-phosphate enolase [EC:5.3.2.5]
+K08966	126.30	full	all	0.996255	636	538	756	240	3.55	0.590	2-hydroxy-3-keto-5-methylthiopentenyl-1-phosphate phosphatase [EC:3.1.3.87]
+K09123	510.13	full	all	1.000000	248	237	1353	610	1.16	0.589	cis-L-3-hydroxyproline dehydratase [EC:4.2.1.171]
+K09248	351.00	full	all	0.945344	111	109	2278	794	5.29	0.590	proline utilization trans-activator
+K09251	515.00	domain	all	0.939295	814	655	1003	552	2.84	0.590	putrescine aminotransferase [EC:2.6.1.82]
+K09470	557.13	full	trim	0.973873	492	350	617	457	1.62	0.590	gamma-glutamylputrescine synthase [EC:6.3.1.11]
+K09471	384.77	domain	all	0.984293	3883	3363	1414	572	5.01	0.590	gamma-glutamylputrescine oxidase [EC:1.4.3.-]
+K09477	838.23	full	all	0.965351	242	119	550	487	0.67	0.592	citrate:succinate antiporter
+K09553	203.60	domain	all	0.988110	1409	1321	3093	692	4.34	0.590	stress-induced-phosphoprotein 1
+K09658	41.00	full	all	0.999404	1027	840	677	159	5.37	0.590	dolichol phosphate-mannose biosynthesis regulatory protein
+K09659	44.13	domain	all	0.996035	1180	1007	603	207	6.31	0.590	dolichol-phosphate mannosyltransferase subunit 3
+K09733	168.87	full	all	1.000000	478	446	748	265	3.23	0.590	(5-formylfuran-3-yl)methyl phosphate synthase [EC:4.2.3.153]
+K09773	306.93	domain	trim	0.934288	5228	3860	1092	371	4.52	0.590	[pyruvate, water dikinase]-phosphate phosphotransferase / [pyruvate, water dikinase] kinase [EC:2.7.4.28 2.7.11.33]
+K09825	155.87	full	all	0.677732	2748	2155	829	211	7.17	0.590	Fur family transcriptional regulator, peroxide stress response regulator
+K10012	360.63	full	all	0.998645	1060	741	576	313	1.24	0.590	undecaprenyl-phosphate 4-deoxy-4-formamido-L-arabinose transferase [EC:2.4.2.53]
+K10047	381.80	domain	all	0.956914	335	314	826	341	1.99	0.590	inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase [EC:3.1.3.25 3.1.3.93]
+K10087	154.60	full	all	0.997394	599	574	1753	505	3.08	0.590	N-acetylglucosamine-1-phosphate transferase, gamma subunit
+K10089	103.97	domain	all	0.988390	964	907	1892	389	8.87	0.590	cation-dependent mannose-6-phosphate receptor
+K10236	325.10	full	all	0.929820	2422	2195	2435	488	8.82	0.590	trehalose/maltose transport system substrate-binding protein
+K10237	368.07	full	all	0.908020	2113	1871	1269	406	2.91	0.590	trehalose/maltose transport system permease protein
+K10238	302.93	full	all	0.965570	2138	1825	945	304	2.21	0.590	trehalose/maltose transport system permease protein
+K10564	190.30	full	all	1.000000	334	287	1306	428	3.62	0.590	chemotaxis protein MotC
+K10565	76.23	full	all	0.992359	308	264	1764	473	14.34	0.590	chemotaxis protein MotD
+K10572	100.43	full	all	0.982536	1131	1071	6123	549	5.87	0.590	inositol-pentakisphosphate 2-kinase [EC:2.7.1.158]
+K10674	314.13	full	all	0.997759	964	895	627	303	1.67	0.589	ectoine hydroxylase [EC:1.14.11.55]
+K10705	696.10	domain	all	0.973948	405	356	1298	472	1.00	0.591	glyceraldehyde-3-phosphate dehydrogenase (phosphorylating), spermatogenic [EC:1.2.1.12]
+K10708	342.13	full	all	0.929236	412	288	478	332	2.85	0.590	fructoselysine 6-phosphate deglycase [EC:3.5.-.-]
+K10793	602.27	domain	all	1.000000	131	121	964	612	0.94	0.589	D-proline reductase (dithiol) PrdA [EC:1.21.4.1]
+K10794	138.93	full	all	0.954210	192	173	595	371	3.06	0.590	D-proline reductase (dithiol) PrdB [EC:1.21.4.1]
+K10795	314.87	full	all	0.966983	97	91	435	253	1.14	0.589	D-proline reductase (dithiol)-stabilizing protein PrdD
+K10796	215.03	full	trim	0.945663	93	79	193	157	0.81	0.589	D-proline reductase (dithiol)-stabilizing protein PrdE
+K10807	1574.60	full	all	0.851101	1792	1673	4323	1214	2.26	0.591	ribonucleoside-diphosphate reductase subunit M1 [EC:1.17.4.1]
+K10808	607.80	full	all	0.835685	2574	2348	3585	417	2.89	0.590	ribonucleoside-diphosphate reductase subunit M2 [EC:1.17.4.1]
+K10960	236.50	full	all	0.999377	874	804	1045	482	1.91	0.590	geranylgeranyl diphosphate/geranylgeranyl-bacteriochlorophyllide a reductase [EC:1.3.1.83 1.3.1.111]
+K11065	128.57	full	all	0.993943	4860	3718	809	259	4.88	0.590	thioredoxin-dependent peroxiredoxin [EC:1.11.1.24]
+K11069	357.87	domain	all	0.519580	6021	5157	4160	652	14.57	0.590	spermidine/putrescine transport system substrate-binding protein
+K11070	286.23	domain	trim	0.510156	5223	4198	2673	685	8.54	0.590	spermidine/putrescine transport system permease protein
+K11071	286.17	domain	all	0.526670	5237	4352	2033	389	5.35	0.590	spermidine/putrescine transport system permease protein
+K11072	491.93	full	all	0.705799	5302	4503	2904	507	2.96	0.590	spermidine/putrescine transport system ATP-binding protein [EC:7.6.2.11]
+K11073	381.77	full	all	0.978528	4121	3348	1055	458	3.59	0.590	putrescine transport system substrate-binding protein
+K11074	333.23	domain	all	0.981319	2437	1768	730	294	1.57	0.590	putrescine transport system permease protein
+K11075	348.40	full	all	0.993409	2378	1833	978	370	1.79	0.589	putrescine transport system permease protein
+K11076	531.53	domain	all	0.962219	2389	1784	1054	400	1.69	0.590	putrescine transport system ATP-binding protein [EC:7.6.2.16]
+K11105	240.33	full	all	0.997853	3242	2802	1881	639	5.15	0.590	potassium/hydrogen antiporter
+K11106	661.93	full	trim	0.959099	556	405	621	483	0.88	0.589	L-tartrate/succinate antiporter
+K11108	209.13	full	all	0.989268	1351	1263	2753	500	3.41	0.590	RNA 3'-terminal phosphate cyclase-like protein
+K11185	334.90	full	all	0.958889	48	39	320	193	0.86	0.589	cytosolic tryparedoxin peroxidase, trypanosomatid typical 2-Cys peroxiredoxin [EC:1.11.1.-]
+K11186	442.30	full	all	1.000000	15	13	226	226	0.45	0.587	mitochondrial tryparedoxin peroxidase, trypanosomatid typical 2-Cys peroxiredoxin [EC:1.11.1.-]
+K11187	227.80	full	all	0.953995	904	844	836	302	3.55	0.590	peroxiredoxin 5 [EC:1.11.1.24]
+K11188	358.70	full	all	0.936956	1278	1122	1903	353	2.44	0.590	peroxiredoxin 6 [EC:1.11.1.7 1.11.1.27 3.1.1.-]
+K11244	91.67	domain	trim	0.993915	253	247	1634	392	6.14	0.590	cell wall integrity and stress response component
+K11354	502.77	full	all	0.968240	1155	1103	5213	934	7.44	0.590	two-component system, chemotaxis family, sensor kinase Cph1 [EC:2.7.13.3]
+K11355	151.80	domain	trim	0.914460	111	91	198	146	1.52	0.590	two-component system, chemotaxis family, response regulator Rcp1
+K11389	637.60	full	all	1.000000	112	110	905	644	1.35	0.590	glyceraldehyde-3-phosphate dehydrogenase (ferredoxin) [EC:1.2.7.6]
+K11394	411.73	domain	trim	0.966314	493	482	2104	523	2.61	0.590	hydroxyproline dehydrogenase [EC:1.5.5.3]
+K11444	274.13	domain	trim	0.988131	448	382	648	332	1.89	0.590	two-component system, chemotaxis family, response regulator WspR [EC:2.7.7.65]
+K11522	339.50	full	trim	0.900921	472	437	1597	509	4.76	0.590	two-component system, chemotaxis family, response regulator PixG
+K11523	163.50	domain	trim	0.837791	293	254	225	120	2.32	0.590	two-component system, chemotaxis family, response regulator PixH
+K11525	484.83	full	all	0.959038	373	343	7127	1113	4.17	0.590	methyl-accepting chemotaxis protein PixJ
+K11526	696.30	domain	all	0.991588	257	240	4262	1039	2.29	0.590	two-component system, chemotaxis family, sensor histidine kinase and response regulator PixL
+K11540	3276.73	full	all	0.986321	821	814	8469	2496	0.93	0.590	carbamoyl-phosphate synthase / aspartate carbamoyltransferase / dihydroorotase [EC:6.3.5.5 2.1.3.2 3.5.2.3]
+K11541	3467.50	full	all	0.994709	195	193	4101	2227	0.69	0.589	carbamoyl-phosphate synthase / aspartate carbamoyltransferase [EC:6.3.5.5 2.1.3.2]
+K11645	286.73	full	all	0.897062	1830	1383	807	305	4.42	0.590	fructose-bisphosphate aldolase, class I [EC:4.1.2.13]
+K11725	238.03	full	all	1.000000	609	593	1715	375	1.65	0.590	phospholysine phosphohistidine inorganic pyrophosphate phosphatase [EC:3.6.1.1 3.1.3.-]
+K11736	746.63	full	all	0.986146	574	331	683	458	1.48	0.590	proline-specific permease ProY
+K11778	336.10	full	all	0.756852	2458	2315	3740	384	6.79	0.590	ditrans,polycis-polyprenyl diphosphate synthase [EC:2.5.1.87]
+K11809	1023.17	full	all	0.978892	490	459	1731	737	0.88	0.591	glucose-1,6-bisphosphate synthase [EC:2.7.1.106]
+K11928	555.63	domain	all	0.736214	3470	2858	2261	568	5.56	0.590	sodium/proline symporter
+K11932	157.57	full	all	0.883313	804	430	305	155	2.20	0.590	universal stress protein G
+K11935	210.50	domain	all	1.000000	621	518	1976	892	6.70	0.590	biofilm PGA synthesis protein PgaA
+K11937	62.63	full	all	0.985722	551	382	409	240	5.06	0.590	biofilm PGA synthesis protein PgaD
+K12148	43.20	full	all	1.000000	615	228	171	144	1.60	0.590	biofilm regulator BssS
+K12151	90.40	full	all	0.882000	697	401	173	85	4.52	0.669	multiple stress resistance protein BhsA
+K12226	662.20	full	all	1.000000	17	13	423	418	0.50	0.588	proline/betaine transport protein TphA
+K12231	467.30	domain	all	0.998680	804	756	9337	2465	1.17	0.590	E3 ubiquitin-protein ligase HECTD1 [EC:2.3.2.26]
+K12232	641.67	domain	all	0.989581	793	772	5470	963	2.81	0.590	E3 ubiquitin-protein ligase HECTD2 [EC:2.3.2.26]
+K12233	580.47	full	all	1.000000	690	633	2764	904	1.59	0.589	E3 ubiquitin-protein ligase HECTD3 [EC:2.3.2.26]
+K12244	272.27	full	all	1.000000	17	17	1099	618	2.01	0.591	[Skp1-protein]-hydroxyproline N-acetylglucosaminyltransferase [EC:2.4.1.229]
+K12251	347.67	domain	all	0.950729	2899	2580	1604	414	6.68	0.590	N-carbamoylputrescine amidase [EC:3.5.1.53]
+K12256	618.77	full	trim	0.866751	1788	1589	1122	506	1.77	0.589	putrescine---pyruvate transaminase [EC:2.6.1.113]
+K12300	622.70	domain	all	0.961075	728	694	3035	587	2.26	0.590	MFS transporter, ACS family, solute carrier family 17 (sodium-dependent inorganic phosphate cotransporter), member 1/2/3/4
+K12301	652.33	domain	all	0.642585	2757	2704	9399	675	5.99	0.590	MFS transporter, ACS family, solute carrier family 17 (sodium-dependent inorganic phosphate cotransporter), member 5
+K12302	658.67	domain	all	0.920793	2348	2070	5575	610	4.44	0.590	MFS transporter, ACS family, solute carrier family 17 (sodium-dependent inorganic phosphate cotransporter), member 6/7/8
+K12303	374.27	domain	all	0.983642	881	836	3277	523	2.20	0.590	MFS transporter, ACS family, solute carrier family 17 (sodium-dependent inorganic phosphate cotransporter), member 9
+K12305	1024.87	full	all	0.915338	581	551	1731	710	1.88	0.590	ectonucleoside triphosphate diphosphohydrolase 4 [EC:3.6.1.6]
+K12337	289.37	domain	trim	0.992248	521	506	4462	1353	3.47	0.590	inositol 1,4,5-triphosphate receptor-associated 1
+K12365	2508.10	full	all	0.984579	530	529	4111	1794	1.18	0.590	phosphatidylinositol-3,4,5-trisphosphate-dependent Rac exchanger 1 protein
+K12366	1021.77	full	all	0.672709	968	815	3323	1091	4.04	0.590	engulfment and cell motility protein 1
+K12503	337.63	full	all	0.982833	1584	1390	849	333	2.25	0.590	short-chain Z-isoprenyl diphosphate synthase [EC:2.5.1.68]
+K12504	420.60	domain	all	0.974977	891	832	1819	482	2.00	0.590	decaprenyl-diphosphate synthase subunit 1 [EC:2.5.1.91]
+K12505	285.20	full	all	0.988314	997	952	2643	476	3.11	0.590	decaprenyl-diphosphate synthase subunit 2 [EC:2.5.1.91]
+K12506	331.37	full	all	0.993323	1716	1570	1573	458	2.63	0.590	2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase / 2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase [EC:2.7.7.60 4.6.1.12]
+K12658	375.63	full	trim	0.992465	1505	1333	775	375	1.55	0.590	4-hydroxyproline epimerase [EC:5.1.1.8]
+K12659	648.40	full	all	1.000000	151	150	2449	1072	1.09	0.591	N-acetyl-gamma-glutamyl-phosphate reductase / acetylglutamate kinase [EC:1.2.1.38 2.7.2.8]
+K12719	-	-	-	-	2	2	501	501	0.39	0.585	L-proline---[L-prolyl-carrier protein] ligase [EC:6.2.1.53]
+K12804	474.10	full	all	0.939556	743	711	2859	510	2.70	0.590	proline-serine-threonine phosphatase interacting protein 1
+K12927	-	-	-	-	1	1	868	868	0.38	0.587	abietadiene/neoabietadiene/copalyl diphosphate synthase [EC:4.2.3.18 4.2.3.132 5.5.1.12]
+K12928	-	-	-	-	1	1	944	944	0.39	0.589	aphidicolan-16beta-ol synthase/syn-copalyl-diphosphate synthase [EC:4.2.3.42 5.5.1.14]
+K12962	83.03	full	all	0.994470	724	457	159	115	2.23	0.590	undecaprenyl phosphate-alpha-L-ara4N flippase subunit ArnE
+K12963	93.53	full	all	0.993664	712	480	343	135	2.21	0.590	undecaprenyl phosphate-alpha-L-ara4N flippase subunit ArnF
+K12970	-	-	-	-	1	1	912	912	0.38	0.589	Murid betaherpesvirus 1 ribonucleoside-diphosphate reductase [EC:1.17.4.1]
+K13014	194.50	full	all	0.998756	1077	802	460	300	2.06	0.590	undecaprenyl phosphate-alpha-L-ara4FN deformylase [EC:3.5.1.-]
+K13024	449.53	full	all	1.000000	2007	1974	17438	1253	1.83	0.590	inositol-hexakisphosphate/diphosphoinositol-pentakisphosphate 1-kinase [EC:2.7.4.24]
+K13057	308.20	full	trim	0.993912	359	325	950	433	2.36	0.590	trehalose synthase [EC:2.4.1.245]
+K13058	601.83	full	all	0.984848	73	70	575	429	0.97	0.588	mannosylfructose-phosphate synthase [EC:2.4.1.246]
+K13084	107.60	domain	all	1.000000	1467	1156	2308	314	2.45	0.590	phosphatidylinositol-4,5-bisphosphate 4-phosphatase [EC:3.1.3.78]
+K13085	204.33	full	all	1.000000	99	62	1566	646	3.78	0.590	phosphatidylinositol-4,5-bisphosphate 4-phosphatase [EC:3.1.3.78]
+K13086	325.63	full	all	0.948718	43	42	351	250	1.20	0.590	mannosylfructose-6-phosphate phosphatase [EC:3.1.3.79]
+K13105	74.20	domain	all	0.995247	998	944	3646	641	7.14	0.590	proline-rich protein PRCC
+K13219	676.83	full	all	0.728139	916	852	6108	638	2.93	0.590	splicing factor, proline- and glutamine-rich
+K13222	524.67	full	all	0.977392	104	91	585	325	0.71	0.591	indole-3-glycerol-phosphate lyase [EC:4.1.2.8]
+K13248	294.87	full	all	0.855382	1680	1569	1818	342	3.89	0.590	pyridoxal phosphate phosphatase PHOSPHO2 [EC:3.1.3.74]
+K13252	418.70	full	all	0.964310	195	141	510	337	1.94	0.589	putrescine carbamoyltransferase [EC:2.1.3.6]
+K13279	418.53	full	trim	0.794326	1307	1089	1284	297	2.55	0.590	peroxiredoxin 1 [EC:1.11.1.24]
+K13421	389.20	full	trim	0.935843	1518	1452	2914	627	3.00	0.590	uridine monophosphate synthetase [EC:2.4.2.10 4.1.1.23]
+K13486	342.50	domain	all	0.987964	554	506	1643	460	3.12	0.590	chemotaxis protein methyltransferase WspC
+K13487	432.43	full	all	0.985157	596	510	1831	645	4.39	0.590	methyl-accepting chemotaxis protein WspA
+K13488	118.00	domain	trim	0.993377	548	454	389	203	4.04	0.590	chemotaxis-related protein WspB
+K13489	140.43	domain	all	0.990157	543	456	592	297	3.50	0.590	chemotaxis-related protein WspD
+K13490	842.63	domain	all	0.991931	553	500	2378	908	1.75	0.589	two-component system, chemotaxis family, sensor histidine kinase and response regulator WspE
+K13491	390.30	full	all	0.994736	582	479	503	337	1.36	0.589	two-component system, chemotaxis family, response regulator WspF [EC:3.1.1.61]
+K13498	401.33	full	all	0.987441	1433	1170	1145	506	2.67	0.590	indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase [EC:4.1.1.48 5.3.1.24]
+K13501	972.30	full	all	0.968006	163	162	2729	851	1.59	0.590	anthranilate synthase / indole-3-glycerol phosphate synthase / phosphoribosylanthranilate isomerase [EC:4.1.3.27 4.1.1.48 5.3.1.24]
+K13506	212.37	full	all	0.998169	2157	1911	4472	588	3.07	0.590	glycerol-3-phosphate O-acyltransferase 3/4 [EC:2.3.1.15]
+K13507	363.77	full	all	0.882896	431	428	4365	1305	5.23	0.590	glycerol-3-phosphate O-acyltransferase / dihydroxyacetone phosphate acyltransferase [EC:2.3.1.15 2.3.1.42]
+K13508	195.77	full	all	1.000000	1696	1609	2910	559	2.09	0.589	glycerol-3-phosphate acyltransferase [EC:2.3.1.15 2.3.1.198]
+K13650	98.90	full	trim	0.946616	252	119	139	86	2.30	0.662	MqsR-controlled colanic acid and biofilm protein A
+K13651	43.93	full	all	0.998138	337	269	230	107	3.42	0.590	motility quorum-sensing regulator / GCU-specific mRNA interferase toxin
+K13654	152.40	full	all	1.000000	259	145	275	219	1.25	0.589	GntR family transcriptional regulator, colanic acid and biofilm gene transcriptional regulator
+K13656	546.67	full	all	0.933302	87	64	622	480	1.47	0.589	undecaprenyl-phosphate glucose phosphotransferase [EC:2.7.8.31]
+K13712	288.77	domain	all	0.998062	541	520	2461	543	2.23	0.590	phosphatidylinositol-4-phosphate 5-kinase-like protein 1 [EC:2.7.1.68]
+K13783	523.80	full	all	0.969433	2247	2173	5888	634	2.62	0.590	MFS transporter, OPA family, solute carrier family 37 (glycerol-3-phosphate transporter), member 1/2
+K13787	298.50	full	all	0.837468	3812	3448	3441	482	10.45	0.590	geranylgeranyl diphosphate synthase, type I [EC:2.5.1.1 2.5.1.10 2.5.1.29]
+K13788	565.33	full	all	0.993776	3633	2991	1996	784	3.01	0.590	phosphate acetyltransferase [EC:2.3.1.8]
+K13789	369.93	full	all	0.522273	5747	5079	2959	385	7.81	0.590	geranylgeranyl diphosphate synthase, type II [EC:2.5.1.1 2.5.1.10 2.5.1.29]
+K13810	951.03	full	all	0.984279	243	227	1314	945	1.33	0.591	transaldolase / glucose-6-phosphate isomerase [EC:2.2.1.2 5.3.1.9]
+K13821	606.73	domain	all	0.995224	4738	4300	6558	1216	4.20	0.590	RHH-type transcriptional regulator, proline utilization regulon repressor / proline dehydrogenase / delta 1-pyrroline-5-carboxylate dehydrogenase [EC:1.5.5.2 1.2.1.88]
+K13831	308.20	full	all	0.923988	176	165	666	425	2.36	0.590	3-hexulose-6-phosphate synthase / 6-phospho-3-hexuloisomerase [EC:4.1.2.43 5.3.1.27]
+K13910	137.43	domain	all	0.896940	39	35	315	161	1.17	0.591	salivary acidic proline-rich phosphoprotein 1/2
+K13911	142.83	domain	trim	0.582322	25	19	571	228	1.00	0.589	basic salivary proline-rich protein 1/2
+K13923	278.03	full	all	0.996337	241	138	248	210	0.86	0.591	phosphate propanoyltransferase [EC:2.3.1.222]
+K13924	615.50	full	all	0.987452	1613	1574	16910	1333	5.17	0.590	two-component system, chemotaxis family, CheB/CheR fusion protein [EC:2.1.1.80 3.1.1.61]
+K13937	459.07	full	all	0.998282	582	579	2122	953	1.87	0.590	hexose-6-phosphate dehydrogenase [EC:1.1.1.47 3.1.1.31]
+K13967	385.37	full	trim	0.890638	86	47	666	512	1.35	0.591	N-acetylmannosamine-6-phosphate 2-epimerase / N-acetylmannosamine kinase [EC:5.1.3.9 2.7.1.60]
+K14041	-	-	-	-	1	1	873	873	0.38	0.593	levopimaradiene/copalyl diphosphate synthase [EC:4.2.3.32 5.5.1.12]
+K14042	-	-	-	-	1	1	867	867	0.38	0.588	isopimara-7,15-diene synthase /copalyl diphosphate synthase [EC:4.2.3.44 5.5.1.12]
+K14043	1128.63	full	all	0.956815	59	56	1169	772	0.82	0.592	syn-copalyl-diphosphate synthase [EC:5.5.1.14]
+K14052	359.83	full	all	0.999432	1086	883	1069	467	1.47	0.589	putrescine importer
+K14055	147.23	domain	all	0.998697	1993	1534	866	388	8.40	0.590	universal stress protein E
+K14061	144.53	domain	all	0.607796	953	655	272	141	3.60	0.590	universal stress protein F
+K14064	176.57	full	all	0.992665	397	206	187	140	1.14	0.590	universal stress protein C
+K14065	308.37	full	all	1.000000	86	8	146	142	0.40	0.592	universal stress protein D
+K14066	423.17	full	all	0.985737	335	321	1631	617	2.71	0.590	geranyl diphosphate synthase [EC:2.5.1.1]
+K14080	382.70	full	trim	0.862845	219	189	673	337	3.48	0.590	[methyl-Co(III) methanol/glycine betaine-specific corrinoid protein]:coenzyme M methyltransferase [EC:2.1.1.246 2.1.1.377]
+K14136	199.40	full	all	0.999286	845	703	815	347	2.49	0.590	decaprenyl-phosphate phosphoribosyltransferase [EC:2.4.2.45]
+K14153	440.87	full	all	0.899400	784	740	2789	624	5.47	0.590	hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase [EC:2.7.1.49 2.7.4.7 2.5.1.3]
+K14154	442.77	full	all	0.997375	195	192	1915	738	1.66	0.590	thiamine-phosphate diphosphorylase / hydroxyethylthiazole kinase [EC:2.5.1.3 2.7.1.50]
+K14171	173.43	full	trim	0.944784	192	182	332	171	1.47	0.590	alkyl hydroperoxide reductase 1 [EC:1.11.1.24]
+K14202	254.77	full	all	0.888889	34	6	251	245	0.71	0.592	chemotaxis inhibitory protein
+K14215	488.63	full	all	0.983740	191	130	339	297	0.65	0.591	trans,polycis-decaprenyl diphosphate synthase [EC:2.5.1.86]
+K14258	566.03	domain	all	0.782844	913	886	3456	575	5.24	0.590	facilitated trehalose transporter
+K14286	778.17	domain	all	0.690887	905	884	2529	558	2.07	0.590	ethanolamine-phosphate phospho-lyase [EC:4.2.3.2]
+K14415	290.10	full	all	0.996347	4818	4262	3910	717	4.91	0.590	tRNA-splicing ligase RtcB (3'-phosphate/5'-hydroxy nucleic acid ligase) [EC:6.5.1.8]
+K14430	382.70	full	all	0.974543	253	250	4002	1069	2.43	0.590	phosphate transporter
+K14522	106.97	full	trim	0.991453	119	117	916	328	5.65	0.590	ribonuclease P/MRP protein subunit POP3 [EC:3.1.26.5]
+K14523	85.57	domain	all	0.991802	632	609	1863	361	7.03	0.590	ribonucleases P/MRP protein subunit RPP38 [EC:3.1.26.5]
+K14524	121.00	full	all	1.000000	19	19	277	160	1.48	0.590	ribonuclease P/MRP protein subunit POP6 [EC:3.1.26.5]
+K14525	52.77	full	all	0.999621	1470	1318	2166	293	5.49	0.590	ribonucleases P/MRP protein subunit RPP25 [EC:3.1.26.5]
+K14526	73.27	full	all	1.000000	131	129	934	283	3.73	0.590	ribonuclease P/MRP protein subunit POP7 [EC:3.1.26.5]
+K14527	66.47	full	all	0.995848	741	605	856	270	5.82	0.590	ribonuclease P/MRP protein subunit RPP20 [EC:3.1.26.5]
+K14528	69.10	full	all	0.985645	106	103	409	180	3.68	0.590	ribonuclease P/MRP protein subunit POP8 [EC:3.1.26.5]
+K14530	80.67	domain	all	0.896982	1002	974	4011	642	18.80	0.590	ribonucleases P/MRP protein subunit RPP40 [EC:3.1.26.5]
+K14531	73.80	full	trim	0.924603	40	34	325	186	2.65	0.590	ribonuclease MRP protein subunit SNM1
+K14532	103.20	full	all	1.000000	83	83	832	233	3.40	0.590	ribonuclease MRP protein subunit RMP1
+K14576	-	-	-	-	-	-	-	-	-	-	small nucleolar RNA MRP
+K14640	293.83	domain	all	0.970836	2267	2150	4131	677	4.32	0.590	solute carrier family 20 (sodium-dependent phosphate transporter)
+K14643	1057.23	full	all	0.909929	486	446	2350	777	1.58	0.590	ectonucleoside triphosphate diphosphohydrolase 7 [EC:3.6.1.-]
+K14652	366.47	full	all	0.988144	8647	7449	4575	565	5.78	0.590	3,4-dihydroxy 2-butanone 4-phosphate synthase / GTP cyclohydrolase II [EC:4.1.99.12 3.5.4.25]
+K14653	291.93	full	all	1.000000	58	54	299	231	0.83	0.588	2-amino-5-formylamino-6-ribosylaminopyrimidin-4(3H)-one 5'-monophosphate deformylase [EC:3.5.1.102]
+K14654	234.97	domain	trim	0.731241	766	680	955	310	7.94	0.590	2,5-diamino-6-(ribosylamino)-4(3H)-pyrimidinone 5'-phosphate reductase [EC:1.1.1.302]
+K14683	121.20	domain	all	0.992809	2254	2169	6309	955	4.25	0.590	solute carrier family 34 (sodium-dependent phosphate cotransporter)
+K15098	-	-	-	-	1	1	598	598	0.38	0.596	bornyl diphosphate synthase [EC:5.5.1.8]
+K15102	197.20	domain	all	0.992857	2709	2521	3633	756	5.49	0.590	solute carrier family 25 (mitochondrial phosphate transporter), member 3
+K15108	280.90	domain	trim	0.964680	1375	1297	2469	417	4.04	0.590	solute carrier family 25 (mitochondrial thiamine pyrophosphate transporter), member 19
+K15190	135.70	full	all	0.997950	1255	1219	7216	610	4.24	0.590	7SK snRNA methylphosphate capping enzyme [EC:2.1.1.-]
+K15422	420.57	full	all	0.957215	301	292	1172	478	1.65	0.590	3'(2'), 5'-bisphosphate nucleotidase / inositol polyphosphate 1-phosphatase [EC:3.1.3.7 3.1.3.57]
+K15463	100.37	full	all	0.998703	395	388	3069	668	4.36	0.590	tRNA A64-2'-O-ribosylphosphate transferase [EC:2.4.2.-]
+K15510	364.00	full	trim	0.989097	741	641	517	333	1.39	0.591	coenzyme F420-dependent glucose-6-phosphate dehydrogenase [EC:1.1.98.2]
+K15521	318.20	full	all	0.959155	1805	1647	3578	670	10.09	0.590	D-inositol-3-phosphate glycosyltransferase [EC:2.4.1.250]
+K15529	113.80	full	all	1.000000	103	95	748	352	3.48	0.590	ADP-ribose 1''-phosphate phosphatase [EC:3.1.3.84]
+K15669	239.07	full	all	0.915868	284	240	760	422	2.19	0.590	D-glycero-alpha-D-manno-heptose 1-phosphate guanylyltransferase [EC:2.7.7.71]
+K15781	313.20	full	trim	0.991658	365	289	1007	529	1.92	0.591	putative phosphoserine phosphatase / 1-acylglycerol-3-phosphate O-acyltransferase [EC:3.1.3.3 2.3.1.51]
+K15782	167.03	full	all	0.993251	504	448	342	162	1.47	0.590	Lrp/AsnC family transcriptional regulator, regulator of ectoine-degradation genes
+K15783	350.13	full	all	0.998781	879	822	653	392	1.77	0.590	ectoine hydrolase [EC:3.5.4.44]
+K15887	-	-	-	-	1	1	303	303	0.38	0.586	(2Z,6Z)-farnesyl diphosphate synthase [EC:2.5.1.92]
+K15888	330.33	domain	all	0.928349	446	401	574	300	1.88	0.590	tritrans,polycis-undecaprenyl-diphosphate synthase [geranylgeranyl-diphosphate specific] [EC:2.5.1.89]
+K15909	1294.27	full	all	0.944749	811	804	6472	1414	2.43	0.590	phosphatidylinositol-3,4,5-trisphosphate 5-phosphatase 2 [EC:3.1.3.86]
+K15915	297.77	domain	trim	0.871731	230	202	351	202	1.16	0.590	undecaprenyl phosphate N,N'-diacetylbacillosamine 1-phosphate transferase [EC:2.7.8.36]
+K15916	233.07	full	all	0.968139	255	245	705	350	4.60	0.590	glucose/mannose-6-phosphate isomerase [EC:5.3.1.9 5.3.1.8]
+K15987	880.23	full	all	0.936743	3426	3236	4881	804	3.51	0.590	K(+)-stimulated pyrophosphate-energized sodium pump [EC:7.2.3.1]
+K16011	565.70	domain	all	0.613981	3138	2808	1942	572	3.94	0.590	mannose-1-phosphate guanylyltransferase / mannose-6-phosphate isomerase [EC:2.7.7.13 5.3.1.8]
+K16019	729.70	full	all	0.878307	14	11	517	450	0.58	0.592	3,4-Dideoxy-4-amino-D-arabino-heptulosonate 7-phosphate synthase
+K16054	473.87	full	all	0.988586	323	313	1544	656	1.67	0.590	methylthioribulose 1-phosphate dehydratase / enolase-phosphatase E1 [EC:4.2.1.109 3.1.3.77]
+K16055	746.87	full	all	0.926532	3198	3084	10626	929	5.15	0.590	trehalose 6-phosphate synthase/phosphatase [EC:2.4.1.15 3.1.3.12]
+K16090	589.37	full	all	0.987294	2565	2307	3791	744	5.20	0.590	catecholate siderophore receptor
+K16148	304.60	full	all	0.946308	1376	1228	2334	534	7.05	0.590	alpha-maltose-1-phosphate synthase [EC:2.4.1.342]
+K16184	68.67	full	all	1.000000	475	438	1621	340	4.00	0.590	proline-rich AKT1 substrate 1
+K16217	267.17	full	all	0.998073	272	259	437	286	1.28	0.589	geranyl diphosphate 2-C-methyltransferase [EC:2.1.1.255]
+K16305	361.73	full	all	0.995781	138	122	498	304	1.12	0.589	fructose-bisphosphate aldolase / 6-deoxy-5-ketofructose 1-phosphate synthase [EC:4.1.2.13 2.2.1.11]
+K16306	323.60	full	all	0.896368	512	455	446	265	2.29	0.590	fructose-bisphosphate aldolase / 2-amino-3,7-dideoxy-D-threo-hept-6-ulosonate synthase [EC:4.1.2.13 2.2.1.10]
+K16322	599.80	full	all	0.984264	1193	772	802	488	1.00	0.591	low-affinity inorganic phosphate transporter
+K16371	592.70	full	trim	0.906805	959	738	780	429	1.61	0.590	D-tagatose-1,6-bisphosphate aldolase subunit GatZ/KbaZ
+K16627	217.13	domain	all	0.966909	604	563	1045	355	3.48	0.590	superoxide dismutase, Cu-Zn family [EC:1.15.1.1]
+K16881	505.33	full	all	0.992620	825	750	1840	1034	3.16	0.590	mannose-1-phosphate guanylyltransferase / phosphomannomutase [EC:2.7.7.13 5.4.2.8]
+K16913	156.60	full	all	0.997481	599	594	4563	909	5.88	0.590	proline-, glutamic acid- and leucine-rich protein 1
+K17105	168.13	domain	all	0.935688	503	463	884	383	9.51	0.590	geranylgeranylglycerol-phosphate geranylgeranyltransferase [EC:2.5.1.42]
+K17195	266.03	full	trim	0.977528	411	272	286	228	1.58	0.590	D-allulose-6-phosphate 3-epimerase [EC:5.1.3.-]
+K17237	325.77	full	all	1.000000	181	164	837	455	2.48	0.590	inositol-phosphate transport system substrate-binding protein
+K17238	284.57	full	all	1.000000	176	158	572	303	1.25	0.591	inositol-phosphate transport system permease protein
+K17239	241.40	domain	trim	1.000000	179	155	469	285	1.21	0.590	inositol-phosphate transport system permease protein
+K17240	488.33	domain	all	0.802576	181	169	512	358	1.17	0.590	inositol-phosphate transport system ATP-binding protein
+K17311	350.80	full	all	0.979798	59	48	645	448	1.22	0.591	trehalose transport system substrate-binding protein
+K17312	318.77	full	all	0.989247	61	48	326	277	0.88	0.590	trehalose transport system permease protein
+K17313	287.80	domain	all	0.945520	62	46	335	267	0.92	0.590	trehalose transport system permease protein
+K17314	478.90	full	all	1.000000	40	28	361	325	0.63	0.588	trehalose transport system ATP-binding protein
+K17415	65.13	full	trim	0.995305	106	66	474	181	4.23	0.590	small subunit ribosomal protein MRP21
+K17440	75.00	domain	trim	0.940699	166	150	436	190	4.48	0.590	large subunit ribosomal protein MRP49
+K17468	494.57	full	all	0.963188	146	112	449	369	1.14	0.589	D-glucosaminate-6-phosphate ammonia-lyase [EC:4.3.1.29]
+K17487	238.83	full	all	1.000000	31	29	338	233	1.07	0.590	7,8-dihydroneopterin 2',3'-cyclic phosphate phosphodiesterase [EC:3.1.4.56]
+K17588	2496.07	full	all	0.962171	508	494	4145	1718	1.03	0.591	phosphatidylinositol 3,4,5-trisphosphate-dependent Rac exchanger 2 protein
+K17811	373.67	full	all	0.974359	51	21	647	500	1.58	0.590	halimadienyl-diphosphate synthase [EC:5.5.1.16]
+K17849	1647.70	full	all	0.998259	582	574	8771	4238	1.95	0.590	E3 ubiquitin-protein ligase HECTD4 [EC:2.3.2.26]
+K17851	617.67	full	all	1.000000	11	11	371	363	0.52	0.591	D-proline dehydrogenase [EC:1.5.99.13]
+K17884	173.87	full	trim	0.910256	477	423	703	345	3.64	0.590	archaetidylinositol phosphate synthase [EC:2.7.8.39]
+K18105	521.83	full	all	0.868404	54	53	431	345	1.39	0.590	RNA 3'-terminal phosphate cyclase (GTP) [EC:6.5.1.5]
+K18113	-	-	-	-	1	1	802	802	0.38	0.587	miltiradiene synthase / copalyl diphosphate synthase [EC:4.2.3.131 5.5.1.12]
+K18116	1781.33	full	all	0.888889	5	5	799	778	0.42	0.592	beta-phellandrene synthase (neryl-diphosphate-cyclizing) [EC:4.2.3.51]
+K18237	281.37	full	all	0.916216	309	288	746	370	2.69	0.590	ribose 1,5-bisphosphate isomerase [EC:5.3.1.29]
+K18317	358.13	full	all	0.889894	21	19	269	250	0.71	0.587	carboxymethylproline synthase [EC:2.3.1.226]
+K18318	517.10	full	all	0.903030	17	15	409	380	0.88	0.592	carbapenem biosynthesis protein, putative proline dehydrogenase [EC:1.5.-.-]
+K18384	488.80	full	all	0.832642	705	687	1322	405	2.39	0.590	trans-L-3-hydroxyproline dehydratase [EC:4.2.1.77]
+K18385	416.97	full	all	0.969697	14	14	388	336	0.73	0.592	geranylgeranyldiphosphate transferase
+K18390	-	-	-	-	1	1	438	438	0.37	0.590	dimethylallyldiphosphate transferase
+K18391	-	-	-	-	2	2	453	453	0.40	0.589	dimethylallyldiphosphate transferase [EC:2.5.1.-]
+K18394	-	-	-	-	1	1	788	788	0.39	0.589	dimethylallyldiphosphate transferase
+K18396	-	-	-	-	1	1	439	439	0.38	0.585	dimethylallyldiphosphate transferase [EC:2.5.1.-]
+K18445	144.53	full	all	0.958333	30	27	197	134	1.24	0.590	diadenosine hexaphosphate hydrolase (ATP-forming) [EC:3.6.1.61]
+K18457	389.43	full	all	0.953305	417	371	721	319	1.92	0.590	L-proline amide hydrolase [EC:3.5.1.101]
+K18533	318.80	full	all	0.994071	590	588	8769	1834	4.59	0.590	adenylate/nucleoside-diphosphate kinase [EC:2.7.4.3 2.7.4.6]
+K18583	343.13	full	all	0.517460	17	15	333	251	1.30	0.589	carboxymethylproline synthase [EC:2.3.1.226]
+K18649	375.37	full	trim	0.931643	253	233	762	347	1.48	0.590	inositol-phosphate phosphatase / L-galactose 1-phosphate phosphatase / histidinol-phosphatase [EC:3.1.3.25 3.1.3.93 3.1.3.15]
+K18652	297.87	full	all	0.991453	86	60	383	349	1.14	0.590	glucose-6-phosphate 3-dehydrogenase [EC:1.1.1.361]
+K18653	447.57	full	all	0.984127	87	65	512	440	1.00	0.590	3-dehydro-glucose-6-phosphate---glutamate transaminase [EC:2.6.1.104]
+K18654	277.27	full	all	1.000000	137	107	365	282	1.29	0.591	kanosamine-6-phosphate phosphatase [EC:3.1.3.92]
+K18690	265.70	full	all	1.000000	9	8	212	203	0.71	0.591	mevalonate-3-phosphate-5-kinase [EC:2.7.1.186]
+K18693	173.53	domain	all	0.974660	2745	2525	5577	371	5.38	0.590	diacylglycerol diphosphate phosphatase / phosphatidate phosphatase [EC:3.6.1.75 3.1.3.4]
+K18704	442.40	domain	trim	0.818572	370	227	2347	630	6.73	0.590	CDP-ribitol ribitolphosphotransferase / teichoic acid ribitol-phosphate polymerase [EC:2.7.8.14 2.7.8.47]
+K18751	101.33	full	all	0.936762	641	497	553	179	3.52	0.590	proline-rich nuclear receptor coactivator 2
+K18774	132.60	full	all	0.979638	483	450	1005	471	3.53	0.590	proline-rich nuclear receptor coactivator 1
+K18851	170.00	domain	all	0.998376	1864	1538	2041	406	4.44	0.590	diacylglycerol O-acyltransferase / trehalose O-mycolyltransferase / mycolyltransferase Ag85 [EC:2.3.1.20 2.3.1.122 2.3.1.-]
+K18978	566.97	domain	all	0.991111	127	112	569	503	1.13	0.591	glyceraldehyde-3-phosphate dehydrogenase [NAD(P)+] [EC:1.2.1.90]
+K18985	1322.43	full	all	0.940345	541	409	2262	960	1.64	0.591	engulfment and cell motility protein 2
+K19177	136.53	full	all	0.971572	1008	936	1867	477	7.14	0.590	dehydrodolichyl diphosphate syntase complex subunit NUS1 [EC:2.5.1.87]
+K19241	1130.67	full	all	0.973891	519	494	2532	834	1.34	0.590	engulfment and cell motility protein 3
+K19243	282.87	full	all	0.871818	213	198	582	270	2.41	0.590	NAD+ dependent glucose-6-phosphate dehydrogenase [EC:1.1.1.388]
+K19265	306.63	full	all	0.997496	3674	3203	1149	384	2.54	0.590	L-glyceraldehyde 3-phosphate reductase [EC:1.1.1.-]
+K19334	90.27	full	all	0.997748	670	443	276	154	2.74	0.590	biofilm protein TabA
+K19336	340.67	full	all	0.980606	329	211	315	237	1.46	0.590	cyclic-di-GMP-binding biofilm dispersal mediator protein
+K19353	280.07	full	all	0.979729	715	579	1860	717	5.88	0.590	heptose-I-phosphate ethanolaminephosphotransferase [EC:2.7.8.-]
+K19417	255.67	full	all	0.984127	74	32	188	153	0.80	0.589	XRE family transcriptional regulator, biofilm formation regulator
+K19430	568.40	full	all	0.994555	309	278	484	384	0.78	0.588	pyridoxal phosphate-dependent aminotransferase EpsN [EC:2.6.1.-]
+K19433	266.27	full	all	1.000000	73	50	263	240	0.83	0.590	TasA anchoring/assembly protein
+K19448	1530.33	full	all	1.000000	11	11	1380	1042	0.65	0.588	Simplexvirus ribonucleoside-diphosphate reductase large subunit [EC:1.17.4.1]
+K19449	109.30	domain	all	0.942744	479	369	284	119	3.09	0.590	XRE family transcriptional regulator, master regulator for biofilm formation
+K19504	216.07	full	all	0.971989	344	222	885	423	3.79	0.590	glucoselysine-6-phosphate deglycase
+K19510	350.20	full	all	0.982915	442	330	477	337	2.56	0.590	fructoselysine-6-phosphate deglycase
+K19551	228.43	domain	all	1.000000	89	64	474	227	0.92	0.592	pectate lyase C [EC:4.2.2.2 4.2.2.10]
+K19571	-	-	-	-	1	1	850	850	0.38	0.592	levopimaradiene/neoabietadiene/copalyl diphosphate synthase [EC:4.2.3.32 4.2.3.132 5.5.1.12]
+K19581	322.53	full	all	0.974854	1782	1523	3704	579	4.25	0.590	lipid phosphate phosphatase-related protein type 1/2/5
+K19582	324.90	full	all	0.997165	1312	1236	5029	814	1.86	0.590	lipid phosphate phosphatase-related protein type 3/4
+K19648	483.37	domain	all	0.288499	19	19	424	349	1.81	0.589	D-arabitol-phosphate dehydrogenase [EC:1.1.1.301]
+K19688	125.70	full	all	1.000000	320	126	142	127	1.03	0.590	biofilm regulator BssR
+K19712	80.83	full	trim	0.997151	390	351	735	241	4.76	0.590	adenosylcobinamide-phosphate guanylyltransferase [EC:2.7.7.62]
+K19733	240.60	full	all	1.000000	35	25	274	245	1.19	0.590	LuxR family transcriptional regulator, quorum-sensing system regulator SinR
+K19769	325.17	full	all	1.000000	3	3	163	159	0.44	0.593	stress-induced protein 1
+K19777	46.67	full	trim	0.952868	424	262	379	167	8.28	0.590	acid stress chaperone HdeA
+K19778	55.27	full	all	0.962504	465	220	337	140	4.56	0.590	acid stress chaperone HdeB
+K19786	136.53	full	all	0.985263	135	135	1774	545	5.15	0.590	inositol-pentakisphosphate 2-kinase [EC:2.7.1.158]
+K19793	438.57	full	all	0.978100	77	70	439	382	1.00	0.591	(5-formylfuran-3-yl)methyl phosphate transaminase [EC:2.6.1.108]
+K19835	-	-	-	-	1	1	499	499	0.38	0.587	terpentedienyl-diphosphate synthase [EC:5.5.1.15]
+K19885	-	-	-	-	1	1	1013	1013	0.39	0.593	dichlorochromopyrrolate synthase / catalase [EC:1.21.98.2 1.11.1.6]
+K19956	312.37	full	all	0.995461	462	329	784	414	1.93	0.590	L-sorbose 1-phosphate reductase [EC:1.1.1.-]
+K19965	168.60	full	all	0.986667	47	38	242	171	1.28	0.589	dihydroneopterin triphosphate pyrophosphohydrolase [EC:3.6.1.67]
+K19974	179.80	full	all	1.000000	34	31	367	273	2.02	0.590	2-epi-5-epi-valiolone 7-phosphate 2-epimerase [EC:5.1.3.35]
+K20011	396.30	full	all	0.917322	852	764	1135	327	1.91	0.590	peroxiredoxin 3 [EC:1.11.1.24 1.11.1.25]
+K20115	365.40	full	all	0.976059	245	236	1300	406	1.53	0.590	[pyruvate, phosphate dikinase]-phosphate phosphotransferase / [pyruvate, phosphate dikinase] kinase [EC:2.7.4.27 2.7.11.32]
+K20124	464.03	full	all	0.966718	527	496	1611	423	2.21	0.590	proline-serine-threonine phosphatase interacting protein 2
+K20149	363.23	full	all	1.000000	11	11	298	290	0.73	0.588	proline 3-hydroxylase [EC:1.14.11.28]
+K20265	184.47	domain	all	0.989203	1874	1358	2149	589	8.05	0.590	glutamate:GABA antiporter
+K20278	318.53	domain	all	0.985872	836	823	5433	952	5.37	0.590	inositol polyphosphate 5-phosphatase INPP5E [EC:3.1.3.36]
+K20370	1327.03	full	all	1.000000	165	155	1667	1153	1.00	0.589	phosphoenolpyruvate carboxykinase (diphosphate) [EC:4.1.1.38]
+K20411	110.90	full	all	0.988157	1240	1174	3447	492	4.78	0.590	proline-rich protein 5
+K20424	255.23	full	all	0.934722	51	43	841	526	1.72	0.590	2-epi-valiolone-7-phosphate 1-reductase [EC:1.1.1.-]
+K20426	380.03	full	all	1.000000	16	14	609	508	1.51	0.589	1-epi-valienol-7-phosphate kinase [EC:2.7.-.-]
+K20427	479.33	full	all	1.000000	30	28	436	368	0.82	0.591	valienol-1-phosphate guanylyltransferase [EC:2.7.7.91]
+K20435	539.27	full	all	0.969697	19	18	693	427	0.99	0.592	validone 7-phosphate aminotransferase [EC:2.6.1.-]
+K20436	549.07	full	all	1.000000	13	12	576	476	0.79	0.589	validamine 7-phosphate valienyltransferase [EC:2.5.1.135]
+K20437	261.30	full	trim	0.565079	24	22	293	226	1.26	0.589	validoxylamine A 7'-phosphate phosphatase [EC:3.1.3.101]
+K20440	-	-	-	-	1	1	293	293	0.39	0.595	salbostatin 6'-phosphate phosphatase [EC:3.1.3.-]
+K20470	783.77	full	all	0.980935	689	606	4189	991	2.09	0.590	trehalose monomycolate/heme transporter
+K20514	-	-	-	-	1	1	1004	1004	0.39	0.592	phyllocladan-16alpha-ol/copalyl diphosphate synthase [EC:4.2.3.45 5.5.1.12]
+K20516	-	-	-	-	1	1	808	808	0.38	0.594	copal-8-ol diphosphate hydratase [EC:4.2.1.133]
+K20518	-	-	-	-	1	1	867	867	0.38	0.587	copal-8-ol diphosphate hydratase / cis-abienol synthase [EC:4.2.1.133 4.2.3.140]
+K20534	332.87	domain	trim	0.746600	4924	4302	2228	425	7.66	0.590	polyisoprenyl-phosphate glycosyltransferase [EC:2.4.-.-]
+K20591	-	-	-	-	1	1	418	418	0.38	0.589	pyridoxal phosphate-dependent aminotransferase [EC:2.6.1.-]
+K20657	1147.00	full	all	0.922078	14	14	1055	959	0.90	0.590	ent-copalyl diphosphate/ent-kaurene synthase [EC:5.5.1.13 4.2.3.19]
+K20718	745.63	domain	trim	0.995923	500	487	1681	960	0.78	0.592	LRR receptor-like serine/threonine-protein kinase ERECTA [EC:2.7.11.1]
+K20782	233.13	full	all	0.999280	741	696	2060	509	3.14	0.590	hydroxyproline O-arabinosyltransferase [EC:2.4.2.58]
+K20790	220.20	domain	all	0.966968	955	883	2153	323	4.00	0.590	nucleoside diphosphate kinase homolog 5
+K20843	632.57	domain	all	0.962653	1063	1021	2720	786	3.21	0.590	hydroxyproline O-galactosyltransferase 2/3/4/5/6 [EC:2.4.1.-]
+K20854	406.33	full	all	0.992763	585	559	1205	415	1.68	0.589	hydroxyproline O-galactosyltransferase HPGT [EC:2.4.1.-]
+K20859	268.50	full	trim	0.940470	137	123	442	277	1.99	0.591	phosphoribosyl 1,2-cyclic phosphate 1,2-diphosphodiesterase [EC:3.1.4.57]
+K20918	187.47	full	all	0.613290	290	237	522	289	5.20	0.590	LuxR family transcriptional regulator, positive regulator of biofilm formation
+K20919	515.07	full	all	0.993711	110	82	515	445	0.97	0.589	sigma-54 dependent transcriptional regulator, positive regulator of biofilm formation
+K20952	1437.53	full	all	0.962963	25	15	1097	949	0.71	0.590	rugosity and biofilm structure modulator C
+K20953	262.30	full	all	1.000000	22	13	369	269	0.90	0.590	rugosity and biofilm structure modulator A
+K20967	799.17	full	all	0.862491	819	811	3027	639	1.61	0.590	GTP 3',8-cyclase / cyclic pyranopterin monophosphate synthase [EC:4.1.99.22 4.6.1.17]
+K20977	235.80	domain	trim	0.991765	668	613	1404	567	4.96	0.590	two-component system, HptB-dependent secretion and biofilm response regulator
+K20978	76.00	full	all	0.959329	783	630	321	139	5.76	0.590	HptB-dependent secretion and biofilm anti anti-sigma factor
+K20979	1002.13	domain	all	0.888889	6	6	634	586	0.61	0.589	geranyl diphosphate diphosphatase [EC:3.1.7.11]
+K20986	273.80	full	all	0.845299	27	23	233	150	0.55	0.592	geranyl diphosphate phosphohydrolase [EC:3.6.1.68]
+K21013	316.50	domain	all	0.925895	368	364	1282	440	3.59	0.590	farnesyl diphosphate phosphatase [EC:3.1.3.-]
+K21014	66.60	full	all	0.996997	406	338	1011	368	9.00	0.590	trehalose 2-sulfotransferase [EC:2.8.2.37]
+K21030	295.50	full	trim	0.758319	436	264	376	235	2.52	0.591	D-ribitol-5-phosphate cytidylyltransferase [EC:2.7.7.40]
+K21031	207.37	full	all	0.995090	620	611	2497	475	2.42	0.590	D-ribitol-5-phosphate cytidylyltransferase [EC:2.7.7.40]
+K21054	769.27	full	all	0.791222	289	246	789	503	1.96	0.590	D-erythritol 1-phosphate dehydrogenase [EC:1.1.1.402]
+K21056	249.83	full	all	0.977753	48	47	429	296	1.38	0.590	alpha-D-ribose-1-phosphate 5-kinase (ADP) [EC:2.7.1.212]
+K21060	475.13	full	trim	0.976919	271	260	665	420	1.38	0.590	D-hydroxyproline dehydrogenase [EC:1.5.99.-]
+K21061	315.70	full	all	0.995512	744	672	1389	731	3.00	0.590	D-hydroxyproline dehydrogenase subunit beta [EC:1.5.99.-]
+K21071	352.37	domain	trim	0.889748	4405	3982	2011	520	5.39	0.590	ATP-dependent phosphofructokinase / diphosphate-dependent phosphofructokinase [EC:2.7.1.11 2.7.1.90]
+K21138	270.00	full	all	0.823524	944	848	1352	282	5.92	0.590	guanosine-3',5'-bis(diphosphate) 3'-pyrophosphohydrolase [EC:3.1.7.2]
+K21151	-	-	-	-	1	1	403	403	0.39	0.595	presqualene diphosphate synthase [EC:2.5.1.103]
+K21219	376.70	full	trim	0.905556	386	348	1015	462	3.02	0.590	hydroxymethylpyrimidine kinase / phosphomethylpyrimidine kinase / thiamine-phosphate diphosphorylase [EC:2.7.1.49 2.7.4.7 2.5.1.3]
+K21220	229.13	full	trim	0.852531	105	81	274	189	2.33	0.590	thiamine-phosphate diphosphorylase [EC:2.5.1.3]
+K21250	60.13	full	all	1.000000	161	158	1000	206	3.12	0.590	proline-rich acidic protein 1
+K21268	400.77	full	all	1.000000	46	31	295	280	0.61	0.592	hexaprenyl diphosphate synthase [EC:2.5.1.82]
+K21273	498.80	full	all	0.917460	95	90	334	267	0.60	0.588	trans,polycis-polyprenyl diphosphate synthase [EC:2.5.1.88]
+K21274	195.03	full	all	1.000000	12	12	155	139	0.74	0.590	hexaprenyl diphosphate synthase small subunit [EC:2.5.1.83]
+K21275	500.97	full	all	1.000000	13	12	326	322	0.57	0.591	hexaprenyl diphosphate synthase large subunit [EC:2.5.1.83]
+K21279	600.03	full	all	1.000000	26	25	357	346	0.57	0.592	3-deoxy-D-glycero-D-galacto-nononate 9-phosphate synthase [EC:2.5.1.132]
+K21285	271.47	domain	all	0.962942	402	309	924	406	5.43	0.590	teichoic acid glycerol-phosphate primase [EC:2.7.8.44]
+K21289	939.97	full	all	0.987212	705	675	3715	1190	2.20	0.590	phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit gamma [EC:2.7.1.153]
+K21303	961.80	full	all	1.000000	4	4	423	423	0.38	0.588	UDP-GalNAc:undecaprenyl-phosphate GalNAc-1-phosphate transferase [EC:2.7.8.40]
+K21304	303.47	full	all	1.000000	32	32	283	230	0.75	0.589	UDP-N-acetylglucosamine---dolichyl-phosphate N-acetylglucosaminyltransferase [EC:2.4.1.153]
+K21305	507.53	full	all	0.933333	9	9	378	328	0.72	0.592	dolichyl N-acetyl-alpha-D-glucosaminyl phosphate 3-beta-D-2,3-diacetamido-2,3-dideoxy-beta-D-glucuronosyltransferase [EC:2.4.1.335]
+K21344	418.67	domain	all	0.528672	1180	1086	976	411	3.81	0.590	D-glycero-beta-D-manno-heptose-7-phosphate kinase [EC:2.7.1.167]
+K21345	225.57	domain	trim	0.572693	1166	1047	516	227	2.98	0.590	D-glycero-beta-D-manno-heptose 1-phosphate adenylyltransferase [EC:2.7.7.70]
+K21350	668.87	full	all	0.994536	95	94	638	562	0.97	0.590	sucrose 6(F)-phosphate phosphorylase [EC:2.4.1.329]
+K21426	-	-	-	-	1	1	130	130	0.39	0.588	[trehalose-6-phosphate synthase]-L-cysteine S-methyltransferase [EC:2.1.1.318]
+K21443	146.30	full	all	0.986003	254	248	1633	458	4.05	0.590	proline/serine-rich coiled-coil protein 1
+K21453	94.07	domain	all	0.888492	108	48	408	196	4.63	0.590	TetR/AcrR family transcriptional regulator, biofilm operon repressor
+K21500	536.30	full	all	1.000000	71	41	251	250	0.41	0.591	Demerecviridae deoxynucleoside-5'-monophosphate kinase [EC:2.7.4.13]
+K21575	394.20	full	all	0.998509	689	672	1534	685	2.19	0.590	neopullulanase [EC:3.2.1.135]
+K21591	404.30	domain	all	0.477477	111	72	977	426	4.93	0.590	teichoic acid glycerol-phosphate transferase [EC:2.7.8.45]
+K21592	519.13	domain	all	0.925811	33	29	433	386	1.08	0.590	teichoic acid ribitol-phosphate primase [EC:2.7.8.46]
+K21614	278.30	full	all	0.777778	7	6	313	275	1.17	0.590	L-proline cis-4-hydroxylase [EC:1.14.11.56]
+K21615	271.47	full	trim	0.966846	204	187	455	261	2.23	0.590	L-proline 4-hydroxylase [EC:1.14.11.57]
+K21617	561.50	full	all	1.000000	51	51	373	368	0.73	0.589	4-hydroxyproline betaine 2-epimerase [EC:5.1.1.22]
+K21622	621.20	full	all	0.903092	164	152	524	426	0.90	0.592	D-tagatose 6-phosphate 4-epimerase [EC:5.1.3.40]
+K21624	422.20	full	all	0.979466	241	225	442	367	2.14	0.591	cis-L-3-hydroxyproline dehydratase [EC:4.2.1.171]
+K21636	138.90	full	all	0.949267	4198	3507	7851	788	5.64	0.590	ribonucleoside-triphosphate reductase (formate) [EC:1.1.98.6]
+K21678	309.60	domain	all	0.974191	454	374	748	348	2.72	0.590	presqualene diphosphate synthase [EC:2.5.1.103]
+K21680	689.23	full	all	0.933333	12	9	341	341	0.48	0.594	ribulose-5-phosphate 2-dehydrogenase [EC:1.1.1.137]
+K21681	372.53	full	all	0.987903	261	250	732	463	1.31	0.590	ribitol-5-phosphate 2-dehydrogenase (NADP+) / D-ribitol-5-phosphate cytidylyltransferase [EC:1.1.1.405 2.7.7.40]
+K21780	478.30	domain	all	0.956966	178	170	1296	674	2.03	0.590	L-proline---[L-prolyl-carrier protein] ligase [EC:6.2.1.53]
+K21826	444.97	full	all	0.727288	1528	1249	994	399	5.07	0.590	AraC family transcriptional regulator, glycine betaine-responsive activator
+K21832	466.07	full	all	0.907787	967	803	1012	369	1.67	0.590	glycine betaine monooxygenase B [EC:1.14.13.251]
+K21909	281.30	full	all	1.000000	196	145	400	310	1.00	0.591	D-erythrulose 1-phosphate 3-epimerase [EC:5.1.3.38]
+K21910	305.33	domain	trim	0.875997	408	330	412	263	1.28	0.591	L-erythrulose 1-phosphate isomerase [EC:5.3.1.33]
+K21911	223.67	full	all	0.981923	205	141	209	152	0.97	0.590	D-erythrulose 4-phosphate isomerase [EC:5.3.1.34]
+K21976	48.00	full	all	1.000000	408	223	235	124	3.77	0.590	probable RcsB/C two-component-system connector, global regulator of biofilm formation and acid-resistance
+K21989	102.40	full	all	0.998188	5184	4962	17086	914	7.81	0.590	calcium permeable stress-gated cation channel
+K22053	-	-	-	-	1	1	630	630	0.39	0.594	(4S)-beta-phellandrene synthase (geranyl-diphosphate-cyclizing) [EC:4.2.3.52]
+K22101	223.33	full	all	1.000000	23	20	296	173	0.69	0.593	dihydroneopterin triphosphate aldolase (PTPS-III) / 6-pyruvoyltetrahydropterin synthase [EC:4.1.2.60 4.2.3.12]
+K22102	184.07	full	all	0.986667	42	40	129	115	0.82	0.592	dihydroneopterin phosphate aldolase [EC:4.1.2.59]
+K22109	222.07	full	trim	0.757852	463	361	266	184	2.77	0.590	HTH-type transcriptional regulator, glycine betaine synthesis regulator
+K22248	611.53	full	all	0.978704	142	140	1653	735	1.47	0.589	alpha,alpha-trehalose phosphorylase (configuration-retaining) [EC:2.4.1.231]
+K22292	223.63	full	trim	0.964673	1811	1608	711	269	7.47	0.590	N-acetyl-D-muramate 6-phosphate phosphatase [EC:3.1.3.105]
+K22297	134.17	full	all	0.976457	1730	1544	754	216	6.02	0.590	Fur family transcriptional regulator, stress-responsive regulator
+K22301	232.23	full	all	0.619205	272	185	335	181	4.22	0.590	HTH-type transcriptional regulator, osmoprotectant uptake regulator
+K22337	861.47	full	all	1.000000	185	181	2977	1077	1.87	0.590	trehalose 6-phosphate synthase complex regulatory subunit
+K22423	-	-	-	-	1	1	314	314	0.39	0.595	nerylneryl diphosphate synthase [EC:2.5.1.142]
+K22459	916.50	full	trim	0.944780	546	524	1861	695	1.54	0.591	procollagen-proline 3-dioxygenase 2 [EC:1.14.11.7]
+K22460	901.57	full	trim	0.967698	509	496	2475	1013	1.99	0.590	procollagen-proline 3-dioxygenase 3 [EC:1.14.11.7]
+K22462	270.40	full	all	1.000000	69	64	383	283	1.39	0.591	(4-alkanoyl-5-oxo-2,5-dihydrofuran-3-yl)methyl phosphate reductase [EC:1.3.1.113]
+K22468	303.03	domain	all	0.997124	4847	4184	1806	431	2.48	0.590	polyphosphate kinase [EC:2.7.4.34]
+K22489	139.83	full	all	0.805018	637	469	612	260	8.42	0.590	MarR family transcriptional regulator, temperature-dependent positive regulator of motility
+K22522	110.70	domain	all	0.992346	2183	1953	1848	319	2.66	0.590	cytokinin riboside 5'-monophosphate phosphoribohydrolase [EC:3.2.2.-]
+K22539	210.43	full	all	0.986880	642	613	1989	429	3.34	0.590	pectate lyase [EC:4.2.2.2]
+K22544	249.10	full	all	0.977824	1780	1747	12108	607	4.16	0.590	deoxynucleoside triphosphate triphosphohydrolase SAMHD1 [EC:3.1.5.-]
+K22548	470.47	full	all	0.979659	410	346	409	344	1.18	0.590	trans-L-3-hydroxyproline dehydratase [EC:4.2.1.77]
+K22549	406.43	full	all	0.991099	811	737	2508	603	2.22	0.590	D-hydroxyproline dehydrogenase subunit alpha [EC:1.5.99.-]
+K22550	91.80	full	all	0.935709	600	456	335	112	3.43	0.590	D-hydroxyproline dehydrogenase subunit gamma
+K22551	968.93	full	all	0.986150	458	441	892	678	0.93	0.591	N-methyl-L-proline demethylase [EC:1.5.3.-]
+K22598	582.00	full	all	1.000000	3	3	258	257	0.40	0.590	8-demethyl-8-aminoriboflavin-5'-phosphate synthase [EC:2.6.1.114]
+K22699	264.67	domain	all	0.987191	502	436	500	261	2.63	0.590	sulfide-dependent adenosine diphosphate thiazole synthase [EC:2.4.2.59]
+K22708	285.03	domain	all	0.808889	161	119	1285	583	5.76	0.590	poly(ribitol-phosphate) beta-N-acetylglucosaminyltransferase [EC:2.4.1.355]
+K22709	1403.07	full	all	0.878307	13	11	635	634	0.42	0.592	poly(ribitol-phosphate) beta-glucosyltransferase [EC:2.4.1.53]
+K22710	638.17	full	all	0.698834	34	21	685	510	1.78	0.590	poly(ribitol-phosphate) alpha-N-acetylglucosaminyltransferase [EC:2.4.1.70]
+K22795	983.60	full	all	0.896296	43	16	486	468	0.56	0.592	2-O-sulfo trehalose long-chain-acyltransferase [EC:2.3.1.288]
+K22796	296.97	full	all	0.878584	193	139	845	353	3.00	0.590	diacyltrehalose acyltransferase [EC:2.3.1.-]
+K22831	140.60	full	trim	0.988592	134	129	851	302	2.67	0.590	1-acylglycerol-3-phosphate O-acyltransferase [EC:2.3.1.51]
+K22844	190.33	domain	all	0.992840	234	212	1011	360	3.84	0.590	glucosyl-dolichyl phosphate glucuronosyltransferase [EC:2.4.1.356]
+K22904	121.40	domain	all	0.988183	1085	1010	1402	326	4.99	0.590	presqualene diphosphate phosphatase [EC:3.1.3.-]
+K22911	155.20	full	all	0.969420	427	417	2080	738	5.76	0.590	thiamine phosphate phosphatase / amino-HMP aminohydrolase [EC:3.1.3.100 3.5.99.-]
+K22913	415.87	full	all	0.997832	1915	1849	9158	1106	3.53	0.590	phosphatidylinositol 3,5-bisphosphate 5-phosphatase [EC:3.1.3.-]
+K22920	525.07	full	all	1.000000	211	205	1836	873	1.21	0.591	UTP---glucose-1-phosphate uridylyltransferase [EC:2.7.7.9]
+K22928	82.80	full	all	1.000000	567	529	1114	270	3.94	0.590	2'-deoxynucleoside 5'-phosphate N-hydrolase [EC:3.2.2.-]
+K22931	-	-	-	-	1	1	521	521	0.38	0.594	(+)-kolavenyl diphosphate synthase [EC:5.5.1.29]
+K22946	-	-	-	-	2	2	796	796	0.39	0.593	ent-8alpha-hydroxylabd-13-en-15-yl diphosphate synthase [EC:4.2.1.173]
+K22948	1336.47	domain	all	0.672131	5	5	830	790	0.51	0.590	(-)-kolavenyl diphosphate synthase [EC:5.5.1.28]
+K22994	573.17	full	all	1.000000	206	191	3805	1030	2.78	0.590	pectate disaccharide-lyase [EC:4.2.2.9]
+K23042	-	-	-	-	1	1	776	776	0.38	0.589	peregrinol diphosphate synthase [EC:4.2.1.174]
+K23061	287.97	domain	all	0.983695	219	187	314	271	1.74	0.590	hydroxyproline transporter system substrate-binding protein
+K23062	288.23	full	all	1.000000	207	165	261	221	0.74	0.591	hydroxyproline transport system permease protein
+K23063	265.83	full	all	1.000000	206	165	254	218	0.91	0.589	hydroxyproline transport system permease protein
+K23064	402.57	domain	all	0.994203	207	174	263	240	0.69	0.592	hydroxyproline transport system ATP-binding protein [EC:7.4.2.1]
+K23107	359.60	full	all	0.964476	2599	2255	1119	420	4.34	0.590	1-deoxyxylulose-5-phosphate synthase [EC:1.1.-.-]
+K23121	1229.60	full	all	1.000000	178	170	859	790	0.78	0.590	trans-4-hydroxy-L-proline dehydratase [EC:4.2.1.172]
+K23144	413.23	full	all	0.940551	454	418	809	407	3.08	0.590	UDP-N-acetylglucosamine diphosphorylase / glucose-1-phosphate thymidylyltransferase / UDP-N-acetylgalactosamine diphosphorylase / glucosamine-1-phosphate N-acetyltransferase / galactosamine-1-phosphate N-acetyltransferase [EC:2.7.7.23 2.7.7.24 2.7.7.83 2.3.1.157 2.3.1.276]
+K23156	707.30	full	all	0.877549	278	215	687	472	1.05	0.591	mycolipenoyl-CoA---2-(long-chain-fatty acyl)-trehalose mycolipenoyltransferase / long-chain-acyl-CoA---trehalose acyltransferase [EC:2.3.1.278 2.3.1.279]
+K23186	414.90	domain	all	0.816166	3438	3062	1811	739	3.41	0.590	iron-siderophore transport system permease protein
+K23187	357.63	domain	all	0.861179	3490	3119	2404	474	3.61	0.590	iron-siderophore transport system permease protein
+K23188	460.43	domain	all	0.777436	3260	2831	1808	513	2.75	0.590	iron-siderophore transport system ATP-binding protein [EC:7.2.2.17 7.2.2.-]
+K23252	319.50	full	all	1.000000	21	20	571	433	1.35	0.590	dolichol phosphate-mannose mannosyltransferase [EC:2.4.1.-]
+K23253	243.13	full	trim	0.947237	147	95	621	417	2.57	0.590	PucR family transcriptional regulator, proline-responsive transcriptional activator
+K23362	100.33	full	all	0.991299	1572	1538	5077	443	4.68	0.590	ethanolamine phosphate phosphodiesterase [EC:3.1.-.-]
+K23390	148.13	domain	all	0.995885	858	848	8109	1173	8.12	0.590	large proline-rich protein BAG6
+K23395	386.33	full	all	1.000000	18	10	440	360	0.80	0.588	GDP-mannose:di-myo-inositol-1,3'-phosphate beta-1,2-mannosyltransferase [EC:2.4.1.361]
+K23415	934.47	full	all	0.857143	43	12	522	491	0.58	0.591	2'-acyl-2-O-sulfo-trehalose (hydroxy)phthioceranyltransferase [EC:2.3.1.283]
+K23416	312.33	full	all	0.804938	71	45	644	364	2.47	0.590	3'-(hydroxy)phthioceranyl-2'-palmitoyl(stearoyl)-2-O-sulfo-trehalose (hydroxy)phthioceranyltransferase [EC:2.3.1.284]
+K23451	277.00	full	all	1.000000	197	195	2155	638	2.36	0.590	dihydrosphingosine 1-phosphate phosphatase [EC:3.1.3.-]
+K23541	36.30	domain	all	0.980467	4504	4004	5414	389	11.56	0.590	Ca2+/H+ antiporter, TMEM165/GDT1 family
+K23677	163.57	full	all	0.991142	2327	2207	6417	604	5.20	0.590	MFS transporter, Spinster family, sphingosine-1-phosphate transporter
+K23684	242.47	full	all	0.986751	204	186	504	311	0.99	0.590	dolichol-phosphate hexosyltransferase [EC:2.4.1.-]
+K23753	359.77	full	all	0.995914	957	856	1307	543	2.16	0.590	AMP-polyphosphate phosphotransferase [EC:2.7.4.33]
+K23778	104.17	full	all	0.976523	744	561	672	240	5.27	0.590	TetR/AcrR family transcriptional regulator, regulator of biofilm formation and stress response
+K23856	289.53	full	all	0.817988	236	229	561	279	1.67	0.590	peroxiredoxin [EC:1.11.1.24]
+K23896	86.17	full	trim	0.994911	467	394	1040	249	2.31	0.590	proline-rich transmembrane protein 1
+K23897	182.57	full	all	0.996997	527	503	1864	432	3.95	0.590	proline-rich transmembrane protein 2
+K23992	196.50	full	trim	0.900325	97	89	827	445	3.87	0.590	1L-myo-inositol 1-phosphate cytidylyltransferase / CDP-L-myo-inositol myo-inositolphosphotransferase [EC:2.7.7.74 2.7.8.34]
+K23998	514.97	full	all	0.997732	231	223	1562	530	0.96	0.589	pyridoxal 5'-phosphate synthase / NAD(P)H-hydrate epimerase [EC:1.4.3.5 5.1.99.6]
+K24105	98.27	domain	trim	0.950933	415	377	979	349	5.54	0.590	mutual gliding-motility protein MglA
+K24119	234.23	full	trim	0.991939	3594	2313	484	257	3.05	0.590	NADH-dependent peroxiredoxin subunit C [EC:1.11.1.26]
+K24120	173.60	full	trim	0.974856	1066	912	531	258	3.79	0.590	mycoredoxin-dependent peroxiredoxin [EC:1.11.1.29]
+K24126	231.00	full	all	0.991311	1442	1041	465	314	2.54	0.591	lipoyl-dependent peroxiredoxin subunit C [EC:1.11.1.28]
+K24129	151.93	full	all	0.966523	549	489	515	231	5.00	0.590	glutaredoxin-dependent peroxiredoxin [EC:1.11.1.25]
+K24130	347.10	full	all	1.000000	27	19	362	325	0.83	0.588	glutaredoxin-dependent peroxiredoxin [EC:1.11.1.25]
+K24136	323.07	full	all	0.985871	819	628	332	244	0.69	0.588	glutathione-dependent peroxiredoxin [EC:1.11.1.27]
+K24137	346.60	domain	trim	0.960351	236	224	655	290	0.99	0.589	glutaredoxin/glutathione-dependent peroxiredoxin [EC:1.11.1.25 1.11.1.27]
+K24138	210.20	full	trim	0.909372	1998	1682	364	165	1.73	0.589	glutaredoxin/glutathione-dependent peroxiredoxin [EC:1.11.1.25 1.11.1.27]
+K24140	225.70	full	all	0.985708	282	248	812	286	1.37	0.590	glutaredoxin-dependent peroxiredoxin [EC:1.11.1.25]
+K24157	255.67	full	all	0.994241	538	437	353	179	0.97	0.591	thioredoxin-dependent peroxiredoxin [EC:1.11.1.24]
+K24158	308.80	domain	all	0.964950	2282	1957	572	223	2.10	0.590	thioredoxin-dependent peroxiredoxin [EC:1.11.1.24]
+K24160	156.43	domain	all	0.995478	2208	2103	5229	1241	6.77	0.590	sodium/hydrogen antiporter
+K24163	371.13	full	all	0.986700	5682	4749	4038	1072	5.79	0.590	monovalent cation/hydrogen antiporter
+K24221	669.97	full	all	1.000000	240	230	1326	664	0.89	0.590	type I inositol polyphosphate 5-phosphatase IP5P1/2 [EC:3.1.3.56]
+K24222	401.83	full	all	0.994503	1583	1550	5969	618	2.30	0.590	inositol polyphosphate 5-phosphatase INPP5J/K [EC:3.1.3.56]
+K24268	644.17	full	all	0.933333	123	115	577	419	1.10	0.590	3-oxoisoapionate-4-phosphate decarboxylase [EC:4.1.1.121]
+K24269	358.47	domain	all	0.467949	36	34	256	218	1.07	0.589	5-deoxyribulose 1-phosphate aldolase [EC:4.1.2.62]
+K24346	107.37	full	all	1.000000	82	57	158	131	1.31	0.591	flagellar motility protein FlgQ
+K24446	731.57	full	all	1.000000	115	102	595	489	0.71	0.589	arginine/ornithine antiporter
+K24668	813.93	domain	all	0.987654	49	43	940	520	0.68	0.592	neryl diphosphate diphosphatase [EC:3.1.7.13]
+K24873	364.33	full	all	0.976560	792	590	566	320	1.89	0.590	heptaprenyl diphosphate synthase component 2 [EC:2.5.1.30]
+K25035	350.07	full	all	1.000000	112	108	615	374	1.56	0.591	S-methyl-5-thioribulose 1-phosphate isomerase [EC:5.3.3.23]
+K25059	107.43	domain	all	0.992187	1167	1151	3933	477	5.52	0.590	replication stress response regulator SDE2
+K25061	-	-	-	-	1	1	274	274	0.39	0.594	uridine-5'-phosphate dioxygenase [EC:1.14.11.49]
+K25109	336.80	full	all	0.765228	1084	905	2103	446	5.91	0.590	iron-siderophore transport system substrate-binding protein
+K25110	413.27	domain	all	0.866440	809	677	525	337	2.05	0.590	iron-siderophore transport system permease protein
+K25111	383.57	domain	all	0.873742	820	689	721	427	1.87	0.590	iron-siderophore transport system permease protein
+K25130	415.37	domain	trim	0.851737	748	613	703	270	1.47	0.591	iron-siderophore transport system ATP-binding protein [EC:7.2.2.-]
+K25151	228.77	domain	all	0.562839	1979	1819	4697	725	11.99	0.590	gliding motility-associated transport system permease protein
+K25152	341.83	domain	trim	0.961549	2073	1954	1439	446	3.47	0.590	gliding motility-associated transport system ATP-binding protein
+K25153	163.23	full	all	0.789307	1971	1876	5685	705	14.58	0.590	gliding motility-associatede transport system auxiliary component
+K25191	157.50	domain	all	1.000000	713	678	1361	315	2.17	0.590	RNA 5'-monophosphate methyltransferase [EC:2.1.1.-]
+K25211	413.43	full	all	1.000000	73	32	327	318	0.75	0.589	hexose phosphate transport regulatory protein HptA
+K25220	536.00	full	trim	0.319207	127	120	770	478	4.77	0.590	glycine betaine---corrinoid protein Co-methyltransferase [EC:2.1.1.376]
+K25221	462.33	full	all	0.962963	17	16	314	306	0.71	0.588	[methyl-Co(III) glycine betaine-specific corrinoid protein]---tetrahydrofolate methyltransferase [EC:2.1.1.378]
+K25224	488.63	full	trim	0.993466	898	843	484	333	0.72	0.590	glyceraldehyde-3-phosphate dehydrogenase (arsenate-transferring) [EC:1.2.1.107]
+K25282	206.33	domain	all	0.955500	2321	1939	1238	387	5.45	0.590	iron-siderophore transport system substrate-binding protein
+K25283	160.17	domain	trim	0.983058	2119	1744	1196	727	2.70	0.590	iron-siderophore transport system permease protein
+K25284	240.33	domain	all	0.985101	2115	1691	916	400	1.89	0.590	iron-siderophore transport system permease protein
+K25285	304.43	domain	trim	0.979549	2135	1702	717	291	1.63	0.590	iron-siderophore transport system ATP-binding protein [EC:7.2.2.-]
+K25286	267.47	domain	all	0.714060	3267	2986	2210	538	10.47	0.590	iron-siderophore transport system substrate-binding protein
+K25314	585.33	domain	trim	0.995885	249	242	1682	1037	1.74	0.591	fucokinase / fucose-1-phosphate guanylyltransferase [EC:2.7.1.52 2.7.7.30]
+K25315	2404.57	full	all	1.000000	15	14	1232	1224	0.49	0.592	arabinokinase / fucokinase / arabinose-1-phosphate guanylyltransferase / fucose-1-phosphate guanylyltransferase [EC:2.7.1.- 2.7.7.- 2.7.1.52 2.7.7.30]
+K25435	422.23	full	all	0.977343	503	497	3411	791	2.07	0.590	putative bifunctional nucleoside triphosphate pyrophosphatase / methyltransferase [EC:3.6.1.- 2.1.1.-]
+K25518	480.80	full	all	0.978233	276	257	653	432	1.68	0.589	anhydromevalonate phosphate decarboxylase [EC:4.1.1.126]
+K25520	206.60	full	all	0.977778	26	21	207	173	0.73	0.589	prenyl-diphosphate phosphatase [EC:3.6.1.76]
+K25602	353.10	full	all	0.957377	250	178	427	307	1.52	0.590	D-tagatose-1-phosphate kinase [EC:2.7.1.234]
+K25617	483.27	full	all	0.930878	297	197	430	316	0.79	0.591	lipoteichoic acid polyisoprenyl-phosphate beta-N-acetylglucosaminyltransferase [EC:2.4.-.-]
+K25618	536.70	full	all	0.516667	33	13	325	314	0.97	0.589	lipoteichoic acid polyisoprenyl-phosphate galactosyltransferase [EC:2.4.-.-]
+K25651	251.67	full	all	0.953841	79	65	654	291	1.34	0.590	teichoic acid ribitol-phosphate transferase
+K25658	463.70	full	all	1.000000	38	15	231	229	0.41	0.593	choline-phosphate cytidylyltransferase [EC:2.7.7.15]
+K25669	478.27	full	all	0.933333	13	10	391	335	0.79	0.590	poly(ribitiol-phosphate) beta-1,3-N-acetylglucosaminyltransferase [EC:2.4.1.-]
+K25721	112.80	domain	all	0.670182	45	44	1294	356	1.59	0.590	basic salivary proline-rich protein 3/4
+K25723	208.97	full	all	0.874603	26	23	184	134	1.05	0.591	proline-rich protein 4
+K25887	653.30	full	all	0.952381	13	12	586	505	0.76	0.589	undecaprenyl-phosphate glucose phosphotransferase [EC:2.7.8.31]
+K25921	281.60	full	all	0.455197	3	3	299	283	0.62	0.591	geranylfarnesylglycerol-phosphate geranylfarnesyltransferase [EC:2.5.1.156]
+K25932	929.63	full	all	1.000000	10	10	495	485	0.46	0.595	phenyl-phosphate phosphatase/carboxylase subunit alpha [EC:4.1.1.123]
+K25933	907.73	full	all	1.000000	9	9	473	472	0.46	0.591	phenyl-phosphate phosphatase/carboxylase subunit beta [EC:4.1.1.123]
+K25934	111.80	full	all	1.000000	9	9	88	85	0.73	0.668	phenyl-phosphate phosphatase/carboxylase subunit gamma [EC:4.1.1.123]
+K25935	296.83	full	all	0.802381	11	11	193	176	0.79	0.589	phenyl-phosphate phosphatase/carboxylase subunit delta [EC:4.1.1.123]
+K25939	425.70	full	all	0.962770	585	528	1076	412	1.57	0.590	4-oxoproline reductase [EC:1.1.1.104]
+K26032	1067.93	full	all	0.975206	148	123	755	608	0.74	0.589	Straboviridae anaerobic ribonucleoside-triphosphate reductase [EC:1.1.98.6]
+K26039	1327.60	full	all	1.000000	183	147	831	750	0.57	0.587	Straboviridae ribonucleoside-diphosphate reductase subunit alpha [EC:1.17.4.1]
+K26117	321.20	full	all	1.000000	513	513	6900	1890	4.55	0.590	Treslin
+K26208	267.43	domain	all	0.947218	149	139	691	312	3.00	0.590	alpha-D-ribose-1-phosphate 5-kinase (ATP) [EC:2.7.1.239]
+K26210	296.40	full	all	0.898776	49	47	309	232	1.76	0.589	ribulose-1,5-bisphosphate 5-phosphatase [EC:3.1.3.109]
+K26247	574.93	full	all	1.000000	331	303	889	453	0.65	0.593	proline transporter
+K26477	-	-	-	-	-	-	-	-	-	-	small nucleolar RNA MRP
+K26520	165.40	full	all	0.995940	467	368	1236	410	2.12	0.590	proline-rich protein 7
+K26619	2079.53	full	all	1.000000	6	6	2452	2175	0.92	0.590	Peropuvirus RNA-directed RNA polymerase
+K26721	236.73	domain	all	0.885714	11	11	150	146	0.66	0.592	Mimiviridae glucosamine 6-phosphate N-acetyltransferase
+K26730	341.70	domain	all	0.889315	2603	2315	3514	1096	8.72	0.590	Na+:H+ antiporter
+K26731	276.23	full	all	0.972894	5424	5129	12744	1047	9.14	0.590	K+:H+ antiporter
+K26732	266.40	domain	all	0.986591	1513	1281	1206	480	2.72	0.589	K+:H+ antiporter subunit KhtU
+K26733	124.73	full	all	1.000000	62	31	129	105	0.90	0.588	K+:H+ antiporter modulator KhtS
+K26734	413.47	full	all	0.988183	671	638	4662	1139	4.57	0.590	colorectal mutant cancer protein
+K26735	488.40	full	all	0.856866	4555	3974	6230	781	6.80	0.590	K+:H+ antiporter
+K26847	889.17	full	all	0.570707	8	8	503	484	0.82	0.588	proline betaine --- corrinoid protein Co-methyltransferase [EC:2.1.1.388]
+K27043	107.33	full	all	0.998633	1435	1100	765	250	3.50	0.590	XRE family transcriptional regulator, stress-response regulator
+K27244	313.57	full	all	1.000000	538	529	3184	746	1.82	0.590	dolichyl-phosphate-mannose-protein mannosyltransferase [EC:2.4.1.109]
+K27290	60.00	full	all	1.000000	162	147	517	102	1.78	0.590	small subunit ribosomal protein MRP10
+K27308	291.60	full	all	0.963343	126	113	398	221	1.16	0.589	trehalose dimycolate hydrolase
+K27359	297.77	full	all	1.000000	141	103	475	281	0.97	0.591	trehalose dimycolate hydrolase
+K27489	429.53	full	all	1.000000	3	3	209	208	0.41	0.588	N-hydroxyputrescine acetyltransferase [EC:2.3.1.316]
+K27501	462.50	full	all	0.996937	1437	1312	1969	513	1.62	0.590	putrescine/cadaverine/1,3-diaminopropane N-hydroxylase [EC:1.14.13.252 1.14.13.-]
+K27602	-	-	-	-	1	1	398	398	0.38	0.593	geranyl-pyrophosphate---olivetolic acid geranyltransferase [EC:2.5.1.102]
+K27606	-	-	-	-	2	2	766	754	0.54	0.590	hexaprenyl diphosphate synthase / talaropentaene synthase [EC:2.5.1.158 4.2.3.220]
+K27607	-	-	-	-	1	1	698	698	0.39	0.587	hexaprenyl diphosphate synthase / macrophomene synthase [EC:2.5.1.158 4.2.3.221]
+K27636	-	-	-	-	1	1	881	881	0.38	0.592	ent-copalyl diphosphate/ent-kaurene/ent-beyerene synthase [EC:5.5.1.13 4.2.3.19 4.2.3.229]
+K27681	193.63	full	all	0.996098	1330	1158	1046	289	2.58	0.590	phosphatidylinositol phosphate synthase [EC:2.7.8.-]
+K27699	55.10	full	all	0.792857	950	666	2034	338	3.19	0.590	HUWE1-associated protein modifying stress responses 1
+K27700	474.07	full	all	0.986667	138	115	394	276	0.71	0.590	HUWE1-associated protein modifying stress responses 2
+K27909	130.13	domain	all	0.986083	1633	1528	1781	342	6.72	0.590	ceramide-1-phosphate transfer protein
+K27992	824.10	domain	all	0.760943	16	16	750	610	1.00	0.591	Phycodnaviridae/Mimiviridae glucosamine--fructose-6-phosphate aminotransferase
+K28028	555.67	full	all	0.954708	172	171	2172	782	2.17	0.590	MFS transporter, DHA1 family, putrescine transporter
+K28125	320.43	full	all	1.000000	52	37	360	300	1.00	0.589	D-glucosamine-6-phosphate 4-epimerase [EC:5.1.3.42]
+K28131	387.93	full	all	0.956364	43	36	342	290	0.84	0.591	geranylfarnesyl diphosphate synthase [EC:2.5.1.81]
+K28192	205.17	domain	trim	0.948971	432	313	473	218	1.89	0.589	glucosamine-1-phosphate N-acetyltransferase [EC:2.3.1.157]
+K28198	174.33	full	all	1.000000	165	158	531	189	1.40	0.590	germinal center-associated signaling and motility protein
+K28322	545.63	full	all	0.600000	5	5	342	305	0.53	0.593	D-xylulose 5-phosphate:acyl-carrier protein glycolyltransferase system subunit alpha [EC:2.3.1.330]
+K28323	1043.93	full	all	1.000000	4	4	758	713	0.55	0.590	D-xylulose 5-phosphate:acyl-carrier protein glycolyltransferase system subunit beta [EC:2.3.1.330]
+K28324	-	-	-	-	1	1	338	338	0.39	0.594	D-xylulose 5-phosphate:acyl-carrier protein glycolyltransferase system subunit beta [EC:2.3.1.330]
+K28325	-	-	-	-	1	1	386	386	0.41	0.587	D-xylulose 5-phosphate:acyl-carrier protein glycolyltransferase system subunit beta [EC:2.3.1.330]
+K28331	25.93	full	all	0.899565	1063	880	1902	167	4.06	0.590	small proline-rich protein
+K28428	704.27	full	all	1.000000	586	585	9487	2178	1.50	0.590	proline-rich protein 12
+K28465	338.53	full	all	1.000000	133	89	598	388	1.42	0.589	mannose-6-phosphate isomerase [EC:5.3.1.8]
+K28477	522.90	full	all	1.000000	96	77	430	386	0.91	0.590	glycerol-3-phosphate oxidase [EC:1.1.3.21]
+K28539	74.70	domain	all	0.997211	375	357	1228	364	5.43	0.590	endothelial cell-specific chemotaxis regulator
+K28660	506.40	full	all	0.969697	312	288	463	387	0.77	0.589	UTP---glucose-1-phosphate uridylyltransferase [EC:2.7.7.9]
+K28697	325.10	full	all	1.000000	27	23	265	224	0.68	0.590	hydroxyputrescine acyltransferase [EC:2.3.1.-]
+K28699	847.83	full	all	1.000000	18	7	406	388	0.41	0.595	hydroxy-succinyl-putrescine oxygenase [EC:1.14.13.-]
+K28708	412.97	full	all	1.000000	21	10	201	201	0.45	0.587	hydroxyputrescine acyltransferase [EC:2.3.1.-]
+K28810	33.40	domain	trim	0.932880	575	235	152	77	6.22	0.734	spo0E family aspartyl-phosphate phosphatase
+K28811	474.93	full	all	1.000000	526	520	4665	1409	2.27	0.591	inositol 1,4,5-triphosphate receptor associated 2
+K28864	1324.23	domain	all	0.965362	68	60	990	678	0.49	0.592	metal-phytosiderophore transporter
