@@ -1,0 +1,269 @@
+accession	organism_name	geo_loc_name	host	saline_discovery_terms_found	environmental_terms_found
+GCF_001884185.1	Bacillus albus	China: South China Sea		sea	
+GCF_002042895.1	Bacillus altitudinis	Southern Ocean: Indian Sector		ocean	
+GCF_006007905.1	Bacillus altitudinis	not collected		ocean	sediment
+GCF_024262145.1	Bacillus altitudinis	Philippines: Palawan		mangrove	soil
+GCF_030122945.1	Bacillus altitudinis	India: Kochi, Kerala		marine	sediment
+GCF_030348255.1	Bacillus altitudinis	Denmark: Jyllinge harbor		marine	
+GCF_030645085.1	Bacillus altitudinis	Atlantic Ocean: Knipovich seamount	Geodia barretti	marine;ocean	
+GCF_031854405.1	Bacillus altitudinis	India: West Bengal, Sundarban,Jambu island		mangrove	soil
+GCF_033790805.1	Bacillus altitudinis	Ireland: North Atlantic		marine;ocean	
+GCF_036553745.1	Bacillus altitudinis	India: salt farm of CSIR-CSMCRI, Bhavnagar, Gujrat	missing	salt	soil
+GCF_047444915.1	Bacillus altitudinis	Bangladesh		mangrove	soil;forest
+GCF_057444915.1	Bacillus altitudinis	Thailand		sea water;sea;mangrove	water
+GCF_947488875.1	Bacillus altitudinis	China		seawater;marine	water;plant
+GCF_947497955.1	Bacillus altitudinis	China		seawater;marine	water;plant
+GCF_018128635.1	Bacillus altitudinis A23-8	Indian Ocean		marine;marine sediment;ocean	sediment
+GCF_018128575.1	Bacillus altitudinis C101	Arctic Ocean		ocean	sediment
+GCF_018128525.1	Bacillus altitudinis C16B11	Pacific Ocean		marine;ocean	water
+GCF_018128625.1	Bacillus altitudinis MN12	Pacific Ocean		marine;marine sediment;ocean	sediment
+GCF_001866745.1	Bacillus amyloliquefaciens	Thailand: Bankajao, Samut Prakan		mangrove	soil;plant
+GCF_002024555.1	Bacillus amyloliquefaciens	Algeria: Ain Baida-Ouargla		salt;salt lake	water;lake
+GCF_003312895.1	Bacillus amyloliquefaciens	China		marine	sediment
+GCF_008534375.1	Bacillus amyloliquefaciens	China: Fujian, Xiapu Sea		sea	
+GCF_009933355.1	Bacillus amyloliquefaciens	India: Ramanathapuram, Tamil Nadu	Algae	marine	
+GCF_022833015.1	Bacillus amyloliquefaciens	Arctic Ocean		ocean	sediment
+GCF_030520205.1	Bacillus amyloliquefaciens	China:huanghai		ocean	
+GCF_044878445.1	Bacillus amyloliquefaciens	Atlantic Ocean		ocean	
+GCF_000465655.1	Bacillus amyloliquefaciens EGD-AQ14	India: Gujarat, Kuchch		saline	rhizosphere;plant
+GCF_022359775.1	Bacillus atrophaeus	Bolivia: Salar de Uyuni		hypersaline	
+GCF_000264395.1	Bacillus atrophaeus C89	China: South China Sea	Dysidea avara	sea	
+GCF_001307105.1	Bacillus australimaris	China		sea	sediment
+GCF_018200265.1	Bacillus australimaris	India		marine;coastal	water
+GCF_037104725.1	Bacillus bruguierae	China: Fujian		marine;marine sediment	sediment
+GCF_020524035.2	Bacillus carboniphilus	China:Shenzhen		mangrove	rhizosphere;sediment
+GCF_027706145.1	Bacillus changyiensis	China:Changyi		coastal	
+GCF_027988015.1	Bacillus changyiensis	China:Changyi		coastal	
+GCF_014764715.1	Bacillus crepusculi	Atlantic Ocean	sponge	marine;ocean	
+GCF_052059885.1	Bacillus daqingensis	China		saline;salt;sodic soil	soil
+GCF_012955605.1	Bacillus fonticola	China: South China Sea		sea;marine	
+GCF_000712615.1	Bacillus gaemokensis	missing		sea	sediment
+GCF_048270625.1	Bacillus haimaensis	China: South China Sea		sea;marine;marine sediment	sediment
+GCF_004006435.1	Bacillus halotolerans	China: Inner Mongolia		salt	soil;rhizosphere
+GCF_002914545.1	Bacillus halotolerans	Mexico: San Luis Potosi, Santo Domingo		saline	soil
+GCF_016773235.1	Bacillus halotolerans	Spain: Formentera, Pityuses, Balearic Islands		sea	soil;rhizosphere;plant
+GCF_029588905.1	Bacillus halotolerans	Pakistan		salt	
+GCF_030718045.1	Bacillus halotolerans	France: Rade de Villefranche-sur-Mer		seawater;marine	
+GCF_047782635.1	Bacillus halotolerans	Italy: Gulf of Naples, Canyon Dohrn		sea	
+GCF_034427495.1	Bacillus inaquosorum	China: Jiaozhou Bay		coastal	soil
+GCF_050312195.1	Bacillus inaquosorum	Mexico: Coahuila, Cuatro Cienegas		hypersaline	sediment
+GCF_055597285.1	Bacillus inaquosorum	United Arab Emirates		hypersaline	
+GCF_057369635.1	Bacillus inaquosorum	United Arab Emirates		hypersaline;marine	sediment
+GCF_979912685.1	Bacillus infantis	Greece	Frankenia sp.	sea;coastal	
+GCF_004146125.1	Bacillus infantis	Philippines:Philippine Rise		marine;marine sediment	sediment
+GCF_020171945.1	Bacillus infantis	China:Shenzhen		mangrove	rhizosphere;sediment
+GCF_020172065.1	Bacillus infantis	China:Shenzhen		mangrove	rhizosphere;sediment
+GCF_000473245.1	Bacillus infantis NRRL B-14911	USA:Gulf of Mexico		ocean	
+GCF_037201805.1	Bacillus kandeliae	China: Fujian	sediment	marine;marine sediment	sediment
+GCF_003583315.1	Bacillus licheniformis	India	Sargassum polycystum	marine	
+GCF_007830795.1	Bacillus licheniformis	missing		seawater	
+GCF_007832195.1	Bacillus licheniformis	missing		marine	
+GCF_007832215.1	Bacillus licheniformis	missing		salt;salt marsh	
+GCF_014673515.1	Bacillus licheniformis	Turkey: Izmir		salt;saltern	
+GCF_017338795.1	Bacillus licheniformis	South Korea: 86, Jungnim 3-ro, Gwangdo-myeon, Tongyeong-si, Gyeongsangnam-do		seawater	
+GCF_039831905.1	Bacillus licheniformis	Pakistan: Khewra Salt Mine		salt	
+GCF_057368675.1	Bacillus licheniformis	Turkey: Trabzon		sea	soil
+GCF_000258125.2	Bacillus licheniformis WX-02	China: Hubei Province		salt	soil
+GCF_022808645.1	Bacillus litorisediminis	China		mangrove	
+GCF_022808785.1	Bacillus litorisediminis	China		mangrove	
+GCF_001884105.1	Bacillus luti	Pacific Ocean		ocean	
+GCF_000712595.1	Bacillus manliponensis	missing		sea	sediment
+GCF_001644195.2	Bacillus marinisedimentorum	China: the coastal area of Weihai		marine;marine sediment;coastal	sediment
+GCF_001884045.1	Bacillus mobilis	Indian Ocean		ocean	
+GCF_047301015.1	Bacillus mojavensis	China:Qingdao		sea	water
+GCF_001884135.1	Bacillus nitratireducens	Pacific Ocean		ocean	
+GCF_001884025.1	Bacillus pacificus	Pacific Ocean		seawater;ocean	
+GCF_027477615.1	Bacillus pacificus	India: Kanyakumari Coast		marine;marine sediment	sediment
+GCF_029193565.1	Bacillus pacificus	Pakistan: Salt Range Kohat		salt	
+GCF_033345485.1	Bacillus pacificus	China		seawater	
+GCF_002026335.1	Bacillus paralicheniformis	Algeria: Ain Baida-Ouargla		salt;salt lake	water;lake
+GCF_004282815.1	Bacillus paralicheniformis	Poland: Stargard		brine	
+GCF_015953145.1	Bacillus paralicheniformis	India: Arabian Sea		sea	sediment
+GCF_018324505.1	Bacillus paralicheniformis	Saudi Arabia:Red Sea		seawater;sea;marine	
+GCF_018324565.1	Bacillus paralicheniformis	Saudi Arabia:Red Sea		seawater;sea;marine	
+GCF_019931595.1	Bacillus paralicheniformis	Mexico		hypersaline	soil
+GCF_030123025.1	Bacillus paralicheniformis	India: Kochi, Kerala		marine	sediment
+GCF_035985545.1	Bacillus paralicheniformis	China:Qingdao	missing	seawater	sediment
+GCF_042466445.1	Bacillus paralicheniformis	Thailand: Pak Banane district, Nakhonsithammarat province		marine	
+GCF_046537605.1	Bacillus paralicheniformis	China: Sea duck farm, Beihai		sea;marine	soil;pond
+GCF_048146425.1	Bacillus paralicheniformis	India: Arabian Sea		sea	sediment
+GCF_057369605.1	Bacillus paralicheniformis	United Arab Emirates		hypersaline;marine	sediment
+GCF_001884235.1	Bacillus paramycoides	China: South China Sea		sea	
+GCF_001883995.1	Bacillus paranthracis	Pacific Ocean		ocean	
+GCF_015693885.1	Bacillus paranthracis	China: Guangxi		marine	soil
+GCF_021249305.1	Bacillus paranthracis	China:Shanghai		ocean	
+GCF_049942375.1	Bacillus paranthracis	India: Andaman and Nicobar islands		sea;marine	sediment
+GCF_001884065.1	Bacillus proteolyticus	Pacific Ocean		ocean	
+GCF_014489355.1	Bacillus pumilus	Ukraine		sea	
+GCF_018128705.1	Bacillus pumilus	China: Yellow Sea		sea;marine;marine sediment	sediment
+GCF_018128715.1	Bacillus pumilus	Arctic Ocean		marine;marine sediment;ocean	sediment
+GCF_018128785.1	Bacillus pumilus	Atlantic Ocean		ocean	sediment
+GCF_030717805.1	Bacillus pumilus	USA:Kentucky		salt;marine	sediment
+GCF_033843665.1	Bacillus pumilus	Ireland: North Atlantic		marine;ocean	
+GCF_040779305.1	Bacillus pumilus	Mexico: Yavaros, Sonora		saline	sediment
+GCF_041431275.1	Bacillus pumilus	Arctic Ocean:North of Greenland		seawater;ocean	
+GCF_056519325.1	Bacillus pumilus	Antarctica		seawater;ocean	
+GCF_056519875.1	Bacillus pumilus	Antarctica		seawater;sea	
+GCF_057196605.1	Bacillus pumilus	USA: Isle of Palms, South Carolina		marine;ocean	water
+GCF_947494295.1	Bacillus pumilus	China		seawater;marine	water;plant
+GCF_947495355.1	Bacillus pumilus	China		seawater;marine	water;plant
+GCF_018128745.1	Bacillus pumilus DW2J2	China: offshore		marine	
+GCF_018128685.1	Bacillus pumilus sxm20-2	Indian Ocean		marine;marine sediment;ocean	sediment
+GCF_000444805.1	Bacillus safensis	Brazil		mangrove	
+GCF_001895885.1	Bacillus safensis	South Korea: Seongsan-ri, Jeju Island		marine	
+GCF_002077215.1	Bacillus safensis	Brazil: Paranagua		mangrove	soil
+GCF_002744235.1	Bacillus safensis	Mexico: Sonora, Bahia de Lobos		saline	sediment
+GCF_018128805.1	Bacillus safensis	China:South Sea		sea	sediment
+GCF_018128825.1	Bacillus safensis	Arctic Ocean		ocean	water
+GCF_018128845.1	Bacillus safensis	China:South Sea		sea	sediment
+GCF_018128855.1	Bacillus safensis	Pacific Ocean:Bering Sea		sea;ocean	sediment
+GCF_018128865.1	Bacillus safensis	Arctic Ocean		ocean	sediment
+GCF_020524595.1	Bacillus safensis	China:Shenzhen		mangrove	rhizosphere;sediment
+GCF_030122965.1	Bacillus safensis	India: Kochi, Kerala		marine	sediment
+GCF_030123005.1	Bacillus safensis	India: Kochi, Kerala		marine	sediment
+GCF_030159195.1	Bacillus safensis	Japan		sea	
+GCF_030159215.1	Bacillus safensis	Japan		sea	
+GCF_030718025.1	Bacillus safensis	France: Rade de Villefranche-sur-Mer		seawater;marine	
+GCF_037055295.1	Bacillus safensis	Philippines:Mariana Trench		sea	mud
+GCF_041725795.1	Bacillus safensis	South Africa: KwaZulu-Natal		seawater	
+GCF_052976745.1	Bacillus safensis	China:Qingdao		seawater	
+GCF_055179655.1	Bacillus safensis	Bangladesh: Bagerhat, Dublar Char		mangrove	sediment
+GCF_000444215.1	Bacillus safensis VK	India		saline	rhizosphere;plant
+GCF_049177075.1	Bacillus salacetis	China: Yellow sea		sea;marine	
+GCF_003944835.1	Bacillus salinus	South Korea: Shinan		salt	
+GCF_004358205.1	Bacillus salipaludis	China:Tianjin		saline	soil
+GCF_002850535.1	Bacillus siamensis	Indian Ocean		sea;ocean	sediment;mud
+GCF_025643715.1	Bacillus siamensis	China:ocean	Coral	ocean	
+GCF_001742425.1	Bacillus solimangrovi	South Korea	mangrove soil	mangrove	soil
+GCF_004634445.1	Bacillus sp. 005/A4HT-01/001	Singapore	Geodia sp.	marine	
+GCF_004634455.1	Bacillus sp. 007/AIA-02/001	Singapore	Coelocarteria singaporensis	marine	
+GCF_001999205.1	Bacillus sp. 275	South Korea: Gangwha island		coastal	sediment
+GCF_023161785.1	Bacillus sp. 2CMS4F	Portugal: Algarve	Coral	sea	
+GCF_044324725.1	Bacillus sp. 3G2	China:Fujian	Takifugu oblongus	marine;ocean	
+GCF_001884125.1	Bacillus sp. 4048	Pacific Ocean		ocean	
+GCF_053851875.1	Bacillus sp. A015	China:Aksu		saline	soil
+GCF_009932115.1	Bacillus sp. AIIW2	India		seawater;sea water;sea	water
+GCF_053903065.1	Bacillus sp. AK031	Saudi Arabia: Thwual	Avicennia marina	marine;coastal	soil;root
+GCF_053903085.1	Bacillus sp. AK124	Saudi Arabia: Thwual	Avicennia marina	marine;coastal	soil;rhizosphere;root;plant
+GCF_053903075.1	Bacillus sp. AK128	Saudi Arabia: Thwual	Avicennia marina	marine;coastal	soil;rhizosphere;root;plant
+GCF_053903095.1	Bacillus sp. AK130	Saudi Arabia: Thwual	Avicennia marina	marine;coastal	soil;rhizosphere;root;plant
+GCF_022832475.1	Bacillus sp. B19-2	China: Hong Kong		marine	
+GCF_004367815.1	Bacillus sp. BH2	Algeria: Oran	Tamarix aphylla	coastal	
+GCF_005938125.1	Bacillus sp. BHET2	United Kingdom: Plymouth Sound		seawater	
+GCF_020662085.1	Bacillus sp. BRTN	India: Baratang island, Andaman and Nicobar		sea	mud
+GCF_054509685.1	Bacillus sp. C-3-6	China: Zhangzhou, Jiulong River tributary		mangrove	sediment;river;wetland
+GCF_030519405.1	Bacillus sp. C28GYM-DRY-1	Atlantic Ocean: Carter seamount	Hexactinellid	ocean	
+GCF_022748145.1	Bacillus sp. CCB-MMP212	Malaysia: Matang Mangrove Perak		mangrove	sediment
+GCF_001293645.1	Bacillus sp. CHD6a	not collected		sea water;sea	water
+GCF_011082085.1	Bacillus sp. Cs-700	China: South China Sea		sea;marine;marine sediment;coastal	sediment
+GCF_049310945.1	Bacillus sp. DJP31	Antarctica: Don Juan Pond Basin, Wright Valley		saline;brine;marine	sediment;lake;pond
+GCF_022808615.1	Bacillus sp. FJAT-47783	China		mangrove	
+GCF_037104745.1	Bacillus sp. FJAT-53060	China: Fujian		marine;marine sediment	sediment
+GCF_001482475.1	Bacillus sp. G1(2015b)	Malaysia: Penang		seawater;sea water;sea	water
+GCF_001482495.1	Bacillus sp. G3(2015)	Malaysia: Penang		seawater;sea water;sea	water
+GCF_055825275.1	Bacillus sp. GS3m_15504	Tunisia: Gabes	Plant	coastal	soil;rhizosphere;plant
+GCF_051842975.1	Bacillus sp. Hm123	China		marine	
+GCF_056173625.1	Bacillus sp. iso_77	USA: Califronia, Bodega Bay	Zostera marina	marine	sediment;plant
+GCF_001884145.1	Bacillus sp. L27	China: South China Sea		sea	
+GCF_002201875.1	Bacillus sp. MD-5	Arctic Ocean		ocean	sediment
+GCF_009759805.1	Bacillus sp. ms-22	China: Chiu-lung River		mangrove	soil;river
+GCF_000815295.1	Bacillus sp. MSP13	India: Rann of Kutch, Gujarat		salt	pond
+GCF_000815365.1	Bacillus sp. MSP5.4	India: Rann of Kutch, Gujarat		salt	pond
+GCF_001884225.1	Bacillus sp. N35-10-4	China: South China Sea		sea	
+GCF_001884205.1	Bacillus sp. NH11B	China: South China Sea		sea	
+GCF_002998165.1	Bacillus sp. NMCN6	China: Tibet, Lake Namtso, Nagqu		salt;salt lake	soil;lake
+GCF_000465465.2	Bacillus sp. NSP9.1	India		salt	
+GCF_017303275.1	Bacillus sp. NTK034	Pacific Ocean: Hawaii (USA)		ocean	water
+GCF_017303315.1	Bacillus sp. NTK071	Atlantic Ocean: United States northeast coast		seawater;ocean;coastal	water
+GCF_017303375.1	Bacillus sp. NTK074B	Atlantic Ocean: United States northeast coast		seawater;ocean;coastal	water
+GCF_001884215.1	Bacillus sp. P14-1	Indian Ocean		seawater;ocean	
+GCF_003316765.1	Bacillus sp. P14.5	Mexico: Cuatro Cienegas Coahuila		saline;marine	sediment;water;pond
+GCF_033989415.1	Bacillus sp. PBL-C9	Malaysia: Pantai Batu Laut, Selangor		seawater;marine	mud
+GCF_000815145.1	Bacillus sp. Pc3	Antarctica:Weddell Sea		seawater;sea;ocean;coastal	
+GCF_042466195.1	Bacillus sp. R86525	Sweden: Tjarno	Ulva lacinulata	seawater;marine	
+GCF_020165985.1	Bacillus sp. RAR_GA_16	Viet Nam	Rhizophora apiculata	mangrove	plant
+GCF_020165935.1	Bacillus sp. RAR_M1_44	Viet Nam	Rhizophora apiculata	mangrove	plant
+GCF_030164735.1	Bacillus sp. RB3	Malaysia: Carey Island		mangrove	soil;rhizosphere;plant
+GCF_016757495.1	Bacillus sp. RHF6	Spain: Formentera, Pityuses, Balearic Islands		sea	soil;rhizosphere;plant
+GCF_016757475.1	Bacillus sp. RHFS10	Spain: Formentera, Pityuses, Balearic Islands		sea	soil;rhizosphere;plant
+GCF_020165915.1	Bacillus sp. RSS_NA_20	Viet Nam	Rhizophora stylosa	mangrove	plant
+GCF_000981385.1	Bacillus sp. SA1-12	India: Thamaraikulam, Kanyakumari		saltern;solar saltern	sediment
+GCF_000465445.1	Bacillus sp. SB47	India: Gujarat		salt	
+GCF_000469135.2	Bacillus sp. SB49	India: the Little Rann of Kutch, Gujarat		salt	
+GCF_048285595.1	Bacillus sp. SBS7	USA:Rhode Island		sea water;sea	water
+GCF_055790705.1	Bacillus sp. SC4	Portugal: Corroios Marshland, southern margin of the Tagus River estuary		saline;salt;salt marsh;marine	sediment;water;river
+GCF_046536015.1	Bacillus sp. SIMBA_154	Spain: Cadiz	Ulva ohnoi	marine;coastal	water;pond
+GCF_018588585.1	Bacillus sp. SM2101	Indian Ocean		ocean	
+GCF_047608225.1	Bacillus sp. SW14	United Arab Emirates		coastal;mangrove	sediment
+GCF_024494465.1	Bacillus sp. V3B	Spain		saltern	pond
+GCF_037414915.1	Bacillus sp. XZ-5	missing	soft coral	ocean	
+GCF_030268125.1	Bacillus sp. YKCMOAS1	Japan		sea	
+GCF_037120725.1	Bacillus spongiae	South Korea: Jeju-do	marine sponge	marine	
+GCF_037024155.1	Bacillus spongicola	South Korea: Jeju-do	marine sponge	marine	
+GCF_020524495.1	Bacillus stratosphericus	China:Shenzhen		mangrove	rhizosphere;sediment
+GCF_000735115.1	Bacillus subtilis	China: Guangxi Zhuang Autonomous Region		marine	
+GCF_000982455.1	Bacillus subtilis	Thailand		seawater	
+GCF_005234095.1	Bacillus subtilis	China: Shanghai, The East China Sea		seawater;sea	
+GCF_008831405.1	Bacillus subtilis	China: Chiu-lung River		mangrove	sediment;river
+GCF_013186645.1	Bacillus subtilis	Bangladesh		marine	
+GCF_016774345.1	Bacillus subtilis	Spain: Formentera, Pityuses, Balearic Islands		sea	soil;rhizosphere;plant
+GCF_019969135.1	Bacillus subtilis	Indian Ocean		marine;ocean	water
+GCF_023518255.2	Bacillus subtilis	Bangladesh: Saint Martin's Island		marine	
+GCF_024262185.1	Bacillus subtilis	Philippines: Palawan		mangrove	soil
+GCF_025426155.1	Bacillus subtilis	Pacific Ocean: Western Pacific Ocean		marine;ocean	sediment
+GCF_030519455.1	Bacillus subtilis	Atlantic Ocean: Vema fracture zone	Hexactinellid	ocean	
+GCF_036231745.1	Bacillus subtilis	Viet Nam: Hai Phong		sea	
+GCF_038762065.1	Bacillus subtilis	China:Xisha District		sea	
+GCF_038898345.1	Bacillus subtilis	Brazil: SaoPaulo		mangrove	water
+GCF_039939295.1	Bacillus subtilis	Southern Ocean: Antarctica		ocean	water
+GCF_041862035.1	Bacillus subtilis	South Africa: kwazulu natal		seawater;marine;marine sediment	sediment
+GCF_055698885.1	Bacillus subtilis	Indian Ocean		sea;ocean	mud
+GCF_056490885.1	Bacillus subtilis	China: Yunnan Province		salinity	sediment
+GCF_056665445.1	Bacillus subtilis	Ecuador: Huaquillas		mangrove	
+GCF_947493205.1	Bacillus subtilis	China		seawater;marine	water;plant
+GCF_004328925.1	Bacillus subtilis subsp. subtilis	China: East China Sea	missing	seawater;sea	field
+GCF_009996815.1	Bacillus subtilis subsp. subtilis	India: Kolkata		marine;marine sediment	sediment
+GCF_014298115.1	Bacillus subtilis subsp. subtilis	Turkey: Black sea		sea	
+GCF_051851495.1	Bacillus subtilis subsp. subtilis	Italy: Solfatara, Naples	missing	sea water;sea	water
+GCF_001884035.1	Bacillus tropicus	China: South China Sea		sea	
+GCF_020524665.1	Bacillus tropicus	China:Shenzhen		mangrove	rhizosphere;sediment
+GCF_002811125.1	Bacillus vallismortis	India: Tuticorin, Tamilnadu		saltern	
+GCF_023955395.1	Bacillus vallismortis	Brazil: Northeast Brazilian mangrove		mangrove	soil;rhizosphere;mud
+GCF_965276365.1	Bacillus vallismortis	Pakistan		salt	soil
+GCF_001692115.1	Bacillus velezensis	China: Tianjin		marine	water
+GCF_001857985.1	Bacillus velezensis	China		sea	sediment
+GCF_002747285.1	Bacillus velezensis	Pacific Ocean		sea;ocean	sediment
+GCF_011784665.1	Bacillus velezensis	USA: Smyrna, DE		sea	soil;agricultural
+GCF_013201465.1	Bacillus velezensis	China: Zhejiang		coastal	soil;rhizosphere;forest
+GCF_014842935.1	Bacillus velezensis	China: Xiamen		sea water;sea	water
+GCF_019801565.1	Bacillus velezensis	China:Shenzhen		sea	sediment
+GCF_020176675.1	Bacillus velezensis	China:Shenzhen		sea	sediment
+GCF_022816825.1	Bacillus velezensis	India: Kerala		marine;marine sediment	sediment
+GCF_026620225.1	Bacillus velezensis	Atlantic Ocean: Santos Basin		ocean	water
+GCF_029691445.1	Bacillus velezensis	China:Qinzhou		sea;mangrove	
+GCF_033809795.1	Bacillus velezensis	Pacific Ocean		sea;marine;ocean	sediment
+GCF_035969425.1	Bacillus velezensis	Spain		marine	water
+GCF_039769825.1	Bacillus velezensis	China: Binhai New Area, Tianjin		saline	soil
+GCF_040427075.1	Bacillus velezensis	China:Zhanjiang		seawater	
+GCF_041154605.1	Bacillus velezensis	Viet Nam:Khanh Hoa, Cam Ranh sea	Carcinoscorpius rotundicauda	sea	
+GCF_045865105.1	Bacillus velezensis	Viet Nam:Khanh Hoa, Cam Ranh sea	Carcinoscorpius rotundicauda	sea	
+GCF_046118705.1	Bacillus velezensis	Croatia: Adriatic sea, Brac island	Dicentrarchus labrax	sea	
+GCF_048567385.1	Bacillus velezensis			marine	water
+GCF_049841375.1	Bacillus velezensis	China: Zhanjiang		marine	
+GCF_051970235.1	Bacillus velezensis	Spain		sea water;sea;coastal	water
+GCF_052783145.1	Bacillus velezensis	China: Shanxi, Yuncheng		salt;salt lake	lake
+GCF_056665435.1	Bacillus velezensis	Ecuador: Huaquillas		mangrove	
+GCF_057198295.1	Bacillus velezensis	Mexico: Chihuahua, Chihuahua City		saline	compost;plant;agricultural
+GCF_947491905.1	Bacillus velezensis	China		seawater;marine	water;plant
+GCF_947500315.1	Bacillus velezensis	China		seawater;marine	water;plant
+GCF_949790305.1	Bacillus velezensis	France		sea	
+GCF_979914115.1	Bacillus velezensis	Greece	Tetraena alba	coastal	
+GCF_979914865.1	Bacillus velezensis	Greece	Atriplex halimus	coastal	
+GCF_001889165.1	Bacillus weihaiensis	China: Weihai, Shandong		marine	
+GCF_008807735.1	Bacillus wiedmannii	China: East China sea	Alvinocaris longirostris	sea	
+GCF_020035475.1	Bacillus wiedmannii	China: Qinghai, Caka Salt Lake		salt;salt lake	water;lake
+GCF_000300535.1	Bacillus xiamenensis	China	Tenualosa reevesii	sea	
+GCF_003966255.1	Bacillus yapensis	Pacific Ocean		ocean	sediment
+GCF_005280205.1	Bacillus yapensis	Pacific Ocean		sea;ocean	sediment
+GCF_037104695.1	Bacillus yunxiaonensis	China: Fujian		marine;marine sediment	sediment
+GCF_000715205.1	Bacillus zhangzhouensis	China: Zhangzhou city, Fujian province		seawater	

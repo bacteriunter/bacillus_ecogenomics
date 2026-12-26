@@ -1,0 +1,2 @@
+analysis	genomes	species	positive_pcoa_axes	negative_pcoa_axes	negative_inertia_fraction	patristic_distance_scale	alpha_scaled	alpha_original_units	log_alpha	df_environment	df_residual	SS_environment_GLS	SS_residual_GLS	pseudo_F	partial_R2	p_value	bootstrap_replicates	seed
+Phylogenetic multivariate GLS	112	12	99	10	0.0003595248914367898	0.6595029796	83160.93189262316	126096.37024393992	11.328532947929162	1	99	0.009758755656055218	1.1545950475518496	0.8367581447694379	0.00838126317719659	0.702	999	42

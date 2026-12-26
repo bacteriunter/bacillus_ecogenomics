@@ -1,0 +1,7 @@
+Screening_stage	Records	Unique_KOs
+Initial target panel		39
+Raw HMM hits	84204.0	39
+KOfam threshold filtering	4126.0	23
+Best assignment per protein	4080.0	23
+Mapping to Panaroo clusters	4065.0	23
+Final statistical comparison		23

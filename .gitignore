@@ -15,3 +15,6 @@ __pycache__/
 *.swp
 .DS_Store
 Thumbs.db
+
+# Original pangenome matrix required for revision analyses
+!05_pangenome/panaroo_output/gene_presence_absence.Rtab

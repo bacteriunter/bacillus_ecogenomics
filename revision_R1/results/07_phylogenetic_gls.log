@@ -1,0 +1,38 @@
+Calculating patristic distances...
+Positive PCoA axes: 99
+Negative PCoA axes: 10
+Negative inertia fraction: 0.0003595248914367898
+Estimating phylogenetic correlation...
+Running parametric bootstrap...
+Bootstrap: 100/999
+Bootstrap: 200/999
+Bootstrap: 300/999
+Bootstrap: 400/999
+Bootstrap: 500/999
+Bootstrap: 600/999
+Bootstrap: 700/999
+Bootstrap: 800/999
+Bootstrap: 900/999
+
+=== PHYLOGENETIC GLS RESULTS ===
+analysis                   Phylogenetic multivariate GLS
+genomes                                              112
+species                                               12
+positive_pcoa_axes                                    99
+negative_pcoa_axes                                    10
+negative_inertia_fraction                        0.00036
+patristic_distance_scale                        0.659503
+alpha_scaled                                83160.931893
+alpha_original_units                       126096.370244
+log_alpha                                      11.328533
+df_environment                                         1
+df_residual                                           99
+SS_environment_GLS                              0.009759
+SS_residual_GLS                                 1.154595
+pseudo_F                                        0.836758
+partial_R2                                      0.008381
+p_value                                            0.702
+bootstrap_replicates                                 999
+seed                                                  42
+
+Results saved in: /home/bacte/bacillus_ecogenomics/revision_R1/results

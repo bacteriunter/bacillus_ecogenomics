@@ -1,0 +1,3 @@
+Analysis	Genomes	Species	Saline genomes	Non-saline proxy genomes	Pseudo-F	Marginal R2	Explained variation (%)	P-value	Permutations	Permutation strata
+Original dataset	112	12	56	56	0.028328845653053922	0.0002574686533028546	0.02574686533028546	0.901	999	Species
+Strict metadata sensitivity	41	7	14	27	0.3385597788567975	0.0086063084352865	0.8606308435286499	0.614	999	Species

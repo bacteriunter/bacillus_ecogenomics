@@ -1,0 +1,34 @@
+Parameter	Value
+Genomes	112
+Species	12
+Reduced model	Species
+Full model	Species + environment
+Positive PCoA axes	99
+Negative PCoA axes	10
+Negative inertia fraction	0.0003595248914367898
+Negative inertia (%)	0.035952489143678976
+Covariance function	Exponential patristic correlation
+Patristic distance scaling factor	0.6595029796
+Correlation decay parameter (scaled)	83160.93189262316
+Correlation decay parameter (original units)	126096.37024393992
+Environment df	1
+Residual df	99
+Environment SS (GLS)	0.009758755656055218
+Residual SS (GLS)	1.1545950475518496
+Environment MS (GLS)	0.009758755656055218
+Residual MS (GLS)	0.01166257623789747
+Pseudo-F	0.8367581447694379
+Partial R2	0.00838126317719659
+Explained residual variation (%)	0.8381263177196591
+Bootstrap P-value	0.702
+Parametric bootstrap replicates	999
+Random seed	42
+Within-species genome pairs	476
+Minimum within-species patristic distance	9.656e-07
+Median within-species patristic distance	0.011796072500000001
+Maximum estimated within-species correlation	0.8853620203212776
+Mean estimated within-species correlation	0.009467622126708552
+Median estimated within-species correlation	0.0
+Pairs with correlation > 0.01	6
+Pairs with correlation > 0.10	5
+Pairs with correlation > 0.50	5

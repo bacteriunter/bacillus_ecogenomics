@@ -1,0 +1,113 @@
+accession	biosample_accession	species_clean	strain	environment_group	salinity_tier	isolation_source	env_broad_scale	env_local_scale	env_medium	local_environmental_context	sample_type	geo_loc_name	host	host_biosample	host_tissue_sampled	cur_land_use	biosample_title	project_name	tier_a_hits	tier_b_hits
+GCF_001191605.1	SAMN02905161	Bacillus altitudinis		non_saline		soil						China								
+GCF_001548215.1	SAMD00032095	Bacillus altitudinis		non_saline			Farmland	Field	Soil			Japan:Tokyo, Fuchu	Oryza sativa	Oryza sativa				Genome analysis of Bacillus pumilus TUAT1 isolated from the field of Tokyo Univerisity of Agriculture and Technology		
+GCF_013131835.1	SAMN11964575	Bacillus altitudinis		non_saline		jute-retting water					pure culture	India: West Bengal								
+GCF_019311265.1	SAMN19549426	Bacillus altitudinis		non_saline		Dye pond					whole organism	Nigeria: Lagos								
+GCF_030011555.1	SAMN34046341	Bacillus altitudinis		non_saline		peat soil samples					Whole organism	Malaysia								
+GCF_001596755.1	SAMN04555582	Bacillus amyloliquefaciens		non_saline		grape skin	plant	plain	air			China:Xinjiang	grape	grape						
+GCF_014854735.1	SAMN09217686	Bacillus amyloliquefaciens		non_saline		soil					whole organism	China								
+GCF_018502525.1	SAMN19091683	Bacillus amyloliquefaciens		non_saline		Natural soil					mixed culture	China:Shanghai								
+GCF_030517795.1	SAMN36418717	Bacillus amyloliquefaciens		non_saline		pigeon manure	pigeon farm	soil	pigeon manure			China	pigeon	pigeon						
+GCF_035600155.1	SAMN39183109	Bacillus amyloliquefaciens		non_saline		soil					pure bacterial culture	Serbia: Donje Vidovo								
+GCF_018417515.1	SAMN18011241	Bacillus halotolerans		non_saline		mixed forest with bamboo	temperate broadleaf forest biome [ENVO:01000202]	forest ecosystem [ENVO:01001243] | mixed forest [ENVO:01000431]	forest soil [ENVO:00002261]			USA: Arkansas, Arkadelphia								
+GCF_024706235.1	SAMN29005956	Bacillus halotolerans		non_saline		rhizospheric soil					rhizospheric soil	Peru	Phaseolus vulgaris	Phaseolus vulgaris						
+GCF_030123205.1	SAMN34374967	Bacillus halotolerans		non_saline		rhizosphere soil					bacterial isolate	China: Longnan, Gansu Province								
+GCF_040900605.1	SAMN39853689	Bacillus halotolerans		non_saline		soil					mixed culture	China:Shenyang								
+GCF_051788185.1	SAMN50046656	Bacillus halotolerans		non_saline		soil					mixed culture	China:Xinjiang								
+GCF_019598985.1	SAMN20567150	Bacillus inaquosorum		non_saline		Rhizospheric soil from Cenchrus ciliaris	ENVO:00010483	ENVO:01000814	ENVO:00001989			Pakistan: Cholistan desert, Bahawalpur	Cenchrus ciliaris	Cenchrus ciliaris						
+GCF_030128945.2	SAMN35027563	Bacillus inaquosorum		non_saline		soil					whole organism	Mexico: Reynosa								
+GCF_045834105.1	SAMN38037954	Bacillus inaquosorum		non_saline			Desert		Dry soil			Mexico: Nuevo Leon, Mina.								
+GCF_051487605.1	SAMN19781423	Bacillus inaquosorum		non_saline		root nodules	Desert	Dry land	Soil			Saudi Arabia: Jizan	Indigofera argentea Burm.f.	Indigofera argentea Burm.f.						
+GCF_007831245.1	SAMN05583294	Bacillus licheniformis		non_saline				water well				missing								
+GCF_007831665.1	SAMN05583271	Bacillus licheniformis		non_saline				Soil isolate				Denmark: Hvidovre								
+GCF_051810305.1	SAMN50276522	Bacillus licheniformis		non_saline		plant root samples					pure culture	China: Nanjing								
+GCF_055754835.1	SAMN46967967	Bacillus licheniformis		non_saline		Germina					aquaculture probiotics	Bangladesh: Bagerhat								
+GCF_057178125.1	SAMN57473760	Bacillus licheniformis		non_saline							Water	USA	Environment	Environment						
+GCF_003858675.1	SAMN10475056	Bacillus pacificus		non_saline		mine soil					single cell	China: Guangdong Province								
+GCF_013284485.1	SAMN15003255	Bacillus pacificus		non_saline		soil from tomato plant					soil sample	Viet Nam: Hoai Duc, Ha Noi								
+GCF_036543265.1	SAMN39838304	Bacillus pacificus		non_saline			soil	soil	soil			Turkey: Trabzon								
+GCF_047345785.1	SAMN46377608	Bacillus pacificus		non_saline		soil					Soil	Bangladesh: Pabna								
+GCF_007830945.1	SAMN05583216	Bacillus paralicheniformis		non_saline				garden soil				missing								
+GCF_007831395.1	SAMN05583284	Bacillus paralicheniformis		non_saline				Soil				USA: Pennsylvania								
+GCF_020042645.1	SAMN13510061	Bacillus paralicheniformis		non_saline		soil					Mixed culture	Pakistan: Karak								
+GCF_026672655.1	SAMN22170321	Bacillus paralicheniformis		non_saline		endophytic isolate from medicinal plant					Whole organisms	India: Himalayan Mountain Ranges, Arunachal Pradesh	medicinal plant	medicinal plant						
+GCF_029590455.1	SAMN33788273	Bacillus paralicheniformis		non_saline		soil					mixed culture	China:Shandong								
+GCF_020535425.1	SAMN14228080	Bacillus pumilus		non_saline		sod-podzolic soil						Belarus								
+GCF_029222365.1	SAMN33442706	Bacillus pumilus		non_saline		soil					culture	Greece								
+GCF_038736375.1	SAMN13290890	Bacillus pumilus		non_saline		Decayed wood	Middle boreal forest				Whole organism	Norway:Trondheim, Bymarka								
+GCF_049534475.1	SAMN44109745	Bacillus pumilus		non_saline		soil					microbial culture	Lithuania	Prunus domestica	Prunus domestica						
+GCF_053877955.1	SAMN53626511	Bacillus pumilus		non_saline			soil	Forest Park	soil			USA								
+GCF_027497635.1	SAMN23574915	Bacillus safensis		non_saline		soil					bacterial isolate	Guatemala: Cubilhuitz								
+GCF_029930515.1	SAMN34340091	Bacillus safensis		non_saline		rhizosperic soil	anthropogenic terrestrial biome	ENVO:01000348	ENVO:00001998			Romania: Iasi	Zea mays	Zea mays						
+GCF_046566865.1	SAMN29249360	Bacillus safensis		non_saline		production water from oil reservoir					production water	Brazil								
+GCF_053291865.1	SAMN50033526	Bacillus safensis		non_saline		Cypress rhizosphere soil					pure culture	China:Beijing								
+GCF_056777025.1	SAMN54765072	Bacillus safensis		non_saline		soil treated with glyphosate, other pesticides, fungicides, insecticides, water-soluble fertilizers	terrestrial biome	agricultural field	soil			Serbia: Smederevska Palanka								
+GCF_002142595.1	SAMN06808294	Bacillus subtilis		non_saline		rhizospheric soil	Olive rhizosphere				bacterial culture	Algeria: Tlemcen								
+GCF_020859605.1	SAMN22603050	Bacillus subtilis		non_saline		activated sludge from wastewater treatment plant	Wastewater treatment plant	Activated Sludge	Wastewater			China: Fuzhou								
+GCF_041537785.1	SAMN43297759	Bacillus subtilis		non_saline		soil					mixed culture	China: Inner Mongolia								
+GCF_055754995.1	SAMN46967960	Bacillus subtilis		non_saline		Fipromix					aquaculture probiotics	Bangladesh: Bagerhat								
+GCF_905319145.1	SAMEA8103451	Bacillus subtilis		non_saline		garden soil						United Kingdom								
+GCF_004116955.1	SAMN08222596	Bacillus vallismortis		non_saline		soil					single cell	USA								
+GCF_040784915.1	SAMN42317403	Bacillus vallismortis		non_saline		soil					mixed culture	China: Shangdong								
+GCF_043673665.1	SAMN42679596	Bacillus vallismortis		non_saline			Endophytic	Plant Rhizosphere	Soil			Pakistan: Hawke's Bay Beach, Karachi	Arthrocaulon macrostachyum	Arthrocaulon macrostachyum						
+GCF_028752855.1	SAMN23481428	Bacillus velezensis		non_saline			Agricultural field	Tea plant soil	Soil			India: Diphu, Assam								
+GCF_029504255.1	SAMN31439201	Bacillus velezensis		non_saline								USA: River Falls, WI	not applicable							
+GCF_043754615.1	SAMN44270593	Bacillus velezensis		non_saline		soil					mixed culture	China:Beijing								
+GCF_054903475.1	SAMN54531394	Bacillus velezensis		non_saline		soil					mixed culture	China: Hubei Province								
+GCF_977019115.1	SAMEA120476353	Bacillus velezensis		non_saline		Dong Thap						Viet Nam								
+GCF_002042895.1	SAMN05726035	Bacillus altitudinis		saline	tier_b_saline_associated						Bacteria	Southern Ocean: Indian Sector								ocean
+GCF_018128525.1	SAMN14531921	Bacillus altitudinis		saline	tier_b_saline_associated	Bottom water					marine bottom water	Pacific Ocean								marine;ocean
+GCF_018128635.1	SAMN14556211	Bacillus altitudinis		saline	tier_b_saline_associated	marine sediment					marine sediment	Indian Ocean								marine;marine sediment;ocean
+GCF_031854405.1	SAMN37434491	Bacillus altitudinis		saline	tier_b_saline_associated	mangrove soil					single cell	India: West Bengal, Sundarban,Jambu island								mangrove
+GCF_057444915.1	SAMN58653309	Bacillus altitudinis		saline	tier_b_saline_associated		Mangrove biome	Shoreline	Sea water			Thailand								sea water;sea;mangrove
+GCF_000465655.1	SAMN02469682	Bacillus amyloliquefaciens		saline	tier_a_high_confidence	saline desert plant rhizosphere						India: Gujarat, Kuchch							saline	
+GCF_001866745.1	SAMN05920291	Bacillus amyloliquefaciens		saline	tier_b_saline_associated	rhizophere soil of mangrove	Rhizobacteria				single cell	Thailand: Bankajao, Samut Prakan								mangrove
+GCF_002024555.1	SAMN06190352	Bacillus amyloliquefaciens		saline	tier_a_high_confidence	salt lake	Salty African lake	Lake	Water			Algeria: Ain Baida-Ouargla							salt lake	
+GCF_003312895.1	SAMN09428134	Bacillus amyloliquefaciens		saline	tier_b_saline_associated		Marine	3601m	Marine-sediment			China								marine
+GCF_030520205.1	SAMN36466485	Bacillus amyloliquefaciens		saline	tier_b_saline_associated	Ocean					pure culture	China:huanghai								ocean
+GCF_002914545.1	SAMN05846291	Bacillus halotolerans		saline	tier_a_high_confidence		01000219	Env_00000309 (depression)	Soil (ENVO:00001998)			Mexico: San Luis Potosi, Santo Domingo				saline seeps			saline	
+GCF_004006435.1	SAMN09095924	Bacillus halotolerans		saline	needs_manual_review	dry salty rhizosphere soil of maize	salt, drought and high temperature	plain	soil			China: Inner Mongolia								
+GCF_016773235.1	SAMN17389612	Bacillus halotolerans		saline	tier_b_saline_associated		mediterranean biome [ENVO:01001833]	environment associated with a plant part or small plant [ENVO:01001057]|rhizosphere environment [ENVO:01000999]|soil environment [ENVO:01001044]	sea coast [ENVO:00000303]|shoreline [ENVO:00000486]			Spain: Formentera, Pityuses, Balearic Islands								sea
+GCF_030718045.1	SAMN36795734	Bacillus halotolerans		saline	tier_b_saline_associated		plastic in seawater	polylactic acid plastic	plastic in seawater			France: Rade de Villefranche-sur-Mer								marine;seawater
+GCF_047782635.1	SAMN45906782	Bacillus halotolerans		saline	tier_b_saline_associated	deep-sea sediments	deep-sea	submarine canyon	deep-sea sediments			Italy: Gulf of Naples, Canyon Dohrn								sea
+GCF_034427495.1	SAMN38703111	Bacillus inaquosorum		saline	tier_b_saline_associated	coastal mudflats					soil	China: Jiaozhou Bay								coastal
+GCF_050312195.1	SAMN48318886	Bacillus inaquosorum		saline	tier_a_high_confidence		hypersaline sediments	hypersaline sediments	Hypersaline sediment			Mexico: Coahuila, Cuatro Cienegas							hypersaline	
+GCF_055597285.1	SAMN55899252	Bacillus inaquosorum		saline	tier_a_high_confidence		Hypersaline biome	Interrtidal	Sediments			United Arab Emirates							hypersaline	
+GCF_057369635.1	SAMN58229083	Bacillus inaquosorum		saline	tier_a_high_confidence		Hypersaline	Shoreline	Sediment			United Arab Emirates							hypersaline	marine
+GCF_000258125.2	SAMN02469900	Bacillus licheniformis		saline	needs_manual_review	soil from Yingcheng Salt Mine						China: Hubei Province								
+GCF_003583315.1	SAMN09932323	Bacillus licheniformis		saline	tier_b_saline_associated	Marine					Pure culture	India	Sargassum polycystum	Sargassum polycystum						marine
+GCF_007830795.1	SAMN05583221	Bacillus licheniformis		saline	tier_b_saline_associated			seawater, 1964				missing								seawater
+GCF_017338795.1	SAMN14217608	Bacillus licheniformis		saline	tier_b_saline_associated	seawater					Seawater sample	South Korea: 86, Jungnim 3-ro, Gwangdo-myeon, Tongyeong-si, Gyeongsangnam-do								seawater
+GCF_057368675.1	SAMN57915450	Bacillus licheniformis		saline	tier_b_saline_associated		Village soil	soil	soil			Turkey: Trabzon								sea
+GCF_001884025.1	SAMN05231547	Bacillus pacificus		saline	tier_b_saline_associated	seawater					Pure culture	Pacific Ocean								seawater;ocean
+GCF_027477615.1	SAMN16200492	Bacillus pacificus		saline	tier_b_saline_associated	marine sediment	Marine Sediment				sediment	India: Kanyakumari Coast								marine;marine sediment
+GCF_029193565.1	SAMN33627856	Bacillus pacificus		saline	needs_manual_review	Salt range					Mixed culture	Pakistan: Salt Range Kohat								
+GCF_033345485.1	SAMN37976415	Bacillus pacificus		saline	tier_b_saline_associated	seawater	biome [ENVO:000000428]	shoreline [ENVO:00000486]	environmental material [ENVO:00010483]			China								seawater
+GCF_002026335.1	SAMN06190353	Bacillus paralicheniformis		saline	tier_a_high_confidence	water-salt lake	Salty African lake	Lake	Water			Algeria: Ain Baida-Ouargla							salt lake	
+GCF_015953145.1	SAMN15196594	Bacillus paralicheniformis		saline	tier_b_saline_associated	Deep sea sediment					single cell	India: Arabian Sea								sea
+GCF_019931595.1	SAMN20057200	Bacillus paralicheniformis		saline	tier_a_high_confidence		hypersaline soil	hypersaline soil	soil			Mexico							hypersaline	
+GCF_048146425.1	SAMN46891314	Bacillus paralicheniformis		saline	tier_b_saline_associated	Seamount Sediment					sediments of Seamount	India: Arabian Sea								sea
+GCF_057369605.1	SAMN58225906	Bacillus paralicheniformis		saline	tier_a_high_confidence		Hypersaline	Shoreline	Sediment			United Arab Emirates							hypersaline	marine
+GCF_014489355.1	SAMN15902829	Bacillus pumilus		saline	tier_b_saline_associated	Black sea sediments						Ukraine								sea
+GCF_018128685.1	SAMN14558169	Bacillus pumilus		saline	tier_b_saline_associated	marine sediment					marine sediment	Indian Ocean								marine;marine sediment;ocean
+GCF_018128715.1	SAMN14563283	Bacillus pumilus		saline	tier_b_saline_associated	marine sediment					marine sediment	Arctic Ocean								marine;marine sediment;ocean
+GCF_040779305.1	SAMN35624284	Bacillus pumilus		saline	tier_a_high_confidence	saline sediment	Estuarine biome				Saline sediment	Mexico: Yavaros, Sonora							saline	
+GCF_057196605.1	SAMN56691321	Bacillus pumilus		saline	tier_b_saline_associated	Marine					Ocean water	USA: Isle of Palms, South Carolina								marine;ocean
+GCF_000444805.1	SAMN02471694	Bacillus safensis		saline	tier_b_saline_associated	mangrove swamp						Brazil								mangrove
+GCF_002077215.1	SAMN06030516	Bacillus safensis		saline	tier_b_saline_associated	mangrove soil					Single cell	Brazil: Paranagua								mangrove
+GCF_018128845.1	SAMN14564658	Bacillus safensis		saline	tier_b_saline_associated	sediment					sediment	China:South Sea								sea
+GCF_020524595.1	SAMN21557930	Bacillus safensis		saline	tier_b_saline_associated		Mangrove rhizosphere sediment	offshore	sediment			China:Shenzhen								mangrove
+GCF_030159195.1	SAMD00550386	Bacillus safensis		saline	tier_b_saline_associated		deep sea sand	deep sea	sand			Japan								sea
+GCF_000735115.1	SAMN02903909	Bacillus subtilis		saline	tier_b_saline_associated	marine sand from Beihai						China: Guangxi Zhuang Autonomous Region								marine
+GCF_000982455.1	SAMN03112592	Bacillus subtilis		saline	tier_b_saline_associated	seawater						Thailand								seawater
+GCF_019969135.1	SAMN20065942	Bacillus subtilis		saline	tier_b_saline_associated	300m depth water	Ocean				300m depth water	Indian Ocean								marine;ocean
+GCF_036231745.1	SAMN39525863	Bacillus subtilis		saline	tier_b_saline_associated	sea weed					whole organism	Viet Nam: Hai Phong								sea
+GCF_041862035.1	SAMN43377932	Bacillus subtilis		saline	tier_b_saline_associated	marine sediment	seawater biome				whole organism	South Africa: kwazulu natal								marine;marine sediment;seawater
+GCF_002811125.1	SAMN07692404	Bacillus vallismortis		saline	tier_a_high_confidence	saltern sediments					Monoculture	India: Tuticorin, Tamilnadu							saltern	
+GCF_023955395.1	SAMN19341386	Bacillus vallismortis		saline	tier_b_saline_associated		mangrove biome [ENVO:01000181]|estuarine biome [ENVO:01000020]	Rhizophora mangle rhizosphere	estuarine mud [ENVO:00002160]			Brazil: Northeast Brazilian mangrove								mangrove
+GCF_965276365.1	SAMEA116997867	Bacillus vallismortis		saline	needs_manual_review		Terrestrial biome		soil	salt		Pakistan						Whole Genome Sequencing of Drought and Salt-Tolerant Bacteria Isolated from Khewra, Pakistan.		
+GCF_001692115.1	SAMN05375008	Bacillus velezensis		saline	tier_b_saline_associated		water	marine aquaculture system	water			China: Tianjin								marine
+GCF_022816825.1	SAMN27018952	Bacillus velezensis		saline	tier_b_saline_associated		Marine biome	shoreline	Marine sediment			India: Kerala								marine;marine sediment
+GCF_033809795.1	SAMN38109483	Bacillus velezensis		saline	tier_b_saline_associated	deep sea sediment	ENVO:01000048				sediment	Pacific Ocean								marine;sea;ocean
+GCF_045865105.1	SAMD00654047	Bacillus velezensis		saline	tier_b_saline_associated						microbe	Viet Nam:Khanh Hoa, Cam Ranh sea	Carcinoscorpius rotundicauda	Carcinoscorpius rotundicauda	ovary					sea
+GCF_979914115.1	SAMEA118781417	Bacillus velezensis		saline	tier_b_saline_associated		coastal dune (ENVO:00000416)		endophyte (ECOCORE:00000046)	leaf (PO:0025034)		Greece	Tetraena alba	Tetraena alba				Bacilli endophytes from plants with different lifestyles		coastal

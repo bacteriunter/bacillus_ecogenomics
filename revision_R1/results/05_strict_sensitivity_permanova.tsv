@@ -1,0 +1,2 @@
+analysis	genomes	species	factor	strata	F	R2	R2_percent	p_value	permutations
+strict_metadata_sensitivity	41	7	strict_classification	species_clean	0.3385597788567975	0.0086063084352865	0.8606308435286499	0.614	999

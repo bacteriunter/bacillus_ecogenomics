@@ -1,0 +1,2 @@
+n_genomes	pangenome_clusters	core_99	core_100	soft_core	shell	cloud	relaxed_core_90	accessory_clusters	singleton_clusters	core_99_pct	core_100_pct	relaxed_core_90_pct	accessory_pct	mean_clusters_per_genome
+112	32222	46	43	0	11507	20669	237	32176	7633	0.142760	0.133449	0.735522	99.857240	4064.571429
